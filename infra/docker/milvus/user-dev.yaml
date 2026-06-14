@@ -1,0 +1,15 @@
+# Milvus 2.4.x — dev override config
+# Disables memory-mapped file I/O for compatibility with Windows (WSL2)
+# and macOS Docker Desktop, where mmap on container volumes is unreliable.
+#
+# This file is mounted ONLY in docker-compose.dev.yaml.
+# Production (docker-compose.yaml) runs without this file so mmap stays
+# enabled for memory-efficient serving of large vector collections.
+
+queryNode:
+  mmap:
+    mmapEnabled: false
+
+dataCoord:
+  segment:
+    enableMmap: false

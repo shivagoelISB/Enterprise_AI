@@ -1,0 +1,4 @@
+# Promptfoo local cache and results
+.promptfoo/
+results/
+node_modules/

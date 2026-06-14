@@ -1,0 +1,221 @@
+# ============================================================
+# Enterprise AI Platform — Developer Laptop Override
+#
+# Usage:
+#   docker compose -f docker-compose.yaml -f docker-compose.dev.yaml \
+#     --env-file .env up -d
+#
+# Or simply: make dev-up
+#
+# Optional add-ons (pass via --profile):
+#   --profile llm         include Ollama
+#   --profile monitoring  include OTel, Prometheus, Grafana, Attu
+# ============================================================
+
+# Override networks to allow host access to published ports during development.
+# Production keeps internal: true to block external egress.
+networks:
+  ai_internal:
+    internal: false
+  ai_observability:
+    internal: false
+
+services:
+
+  # ----------------------------------------------------------
+  # API — single worker + live reload + read-write src mount
+  # ----------------------------------------------------------
+  api:
+    build:
+      args:
+        APP_ENV: development
+    command: >
+      uvicorn src.api.main:app
+      --host 0.0.0.0
+      --port 8000
+      --reload
+      --reload-dir /app/src
+    environment:
+      APP_ENV: development
+      LLM_BASE_URL: http://ollama:11434   # Ollama container (use host.docker.internal if running Ollama natively on host)
+      LLM_TIMEOUT: "600"                 # qwen2.5:3b on CPU with ~1400-token prompt observed at ~5 min; 600s gives a safety margin
+      LLM_MAX_TOKENS: "320"              # bounded gen time on 3b @ ~4.4 tok/s = ~75s max
+      RAG_MAX_CONTEXT_CHARS: "3000"      # ~3 small chunks; keeps prefill at ~750 tokens (~40s @ 20 tok/s)
+      RAG_TOP_K: "3"                     # fewer chunks = shorter prefill on dev CPU. Eval judge focuses on grounding, not breadth.
+      RAG_MIN_RELEVANCE_SCORE: "0.4"     # 0.55 default was over-strict on small dev corpus — gated real hits as "no context"
+    volumes:
+      - ./src:/app/src                  # read-write for live reload
+      - ./tests:/app/tests
+      - ./evals:/app/evals              # eval dataset for /api/evals/tests endpoint
+      - ${MODELS_DIR:-./models}:/models:ro   # pre-downloaded ML models (whisper, pyannote, embeddings)
+    mem_limit: 1536m
+    cpus: 1.0
+
+  # ----------------------------------------------------------
+  # Worker — single Celery process
+  # ----------------------------------------------------------
+  worker:
+    build:
+      args:
+        APP_ENV: development
+    command: >
+      sh -c "
+      celery -A src.services.tasks worker --loglevel=info --concurrency=2 -Q celery --hostname=worker-main@%h &
+      celery -A src.services.tasks worker --loglevel=info --concurrency=1 -Q enrichment --hostname=worker-enrichment@%h
+      "
+    environment:
+      APP_ENV: development
+      MEETING_INTELLIGENCE_ENABLED: "false"   # meeting tasks go to worker-meeting
+      LLM_BASE_URL: http://ollama:11434
+      ENRICHMENT_ENABLED: "false"             # disabled on dev — GPU machine only
+      LLM_TIMEOUT: "30"                       # short timeout so any stray LLM calls fail fast
+    volumes:
+      - ./src:/app/src:ro                    # pick up src/workers/ and other changes without rebuild
+      - ./evals:/app/evals                    # promptfoo config + results (read/write)
+      - ${MODELS_DIR:-./models}:/models:ro   # pre-downloaded ML models
+    mem_limit: 3g
+    cpus: 1.0
+
+  # ----------------------------------------------------------
+  # PostgreSQL — tuned for low memory
+  # ----------------------------------------------------------
+  postgres:
+    command: >
+      postgres
+      -c shared_buffers=64MB
+      -c max_connections=20
+      -c effective_cache_size=128MB
+      -c maintenance_work_mem=16MB
+      -c work_mem=4MB
+    mem_limit: 256m
+
+  # ----------------------------------------------------------
+  # Redis — capped memory with LRU eviction
+  # ----------------------------------------------------------
+  redis:
+    command: >
+      redis-server
+      --requirepass ${REDIS_PASSWORD}
+      --save 60 1
+      --maxmemory 100mb
+      --maxmemory-policy allkeys-lru
+    mem_limit: 128m
+
+  # ----------------------------------------------------------
+  # etcd — smaller quota
+  # ----------------------------------------------------------
+  etcd:
+    command: >
+      etcd
+      --advertise-client-urls=http://etcd:2379
+      --listen-client-urls=http://0.0.0.0:2379
+      --data-dir=/etcd
+      --auto-compaction-mode=revision
+      --auto-compaction-retention=1000
+      --quota-backend-bytes=1073741824
+      --snapshot-count=50000
+    mem_limit: 128m
+
+  # ----------------------------------------------------------
+  # Milvus — memory capped + mmap disabled for Windows/macOS dev
+  # ----------------------------------------------------------
+  milvus:
+    mem_limit: 512m
+    cpus: 1.0
+    volumes:
+      - ./infra/docker/milvus/user-dev.yaml:/milvus/configs/user.yaml:ro
+
+  # ----------------------------------------------------------
+  # MinIO — memory capped
+  # ----------------------------------------------------------
+  minio:
+    mem_limit: 512m
+
+  # ----------------------------------------------------------
+  # Elasticsearch — reduced heap (256m vs 512m in prod)
+  # ----------------------------------------------------------
+  elasticsearch:
+    environment:
+      ES_JAVA_OPTS: "-Xms256m -Xmx256m"
+      discovery.type: single-node
+      xpack.security.enabled: "false"
+      cluster.name: enterprise-ai
+    mem_limit: 512m
+
+  # ----------------------------------------------------------
+  # Ollama — opt-in only (profile: llm)
+  # Developers can run Ollama natively on the host instead.
+  # NOTE: the "meeting" profile depends on Ollama for LLM
+  # summarization. When using make dev-up-meeting, both llm
+  # and meeting profile flags are passed automatically.
+  # ----------------------------------------------------------
+  ollama:
+    profiles: [llm]
+    cpus: 1.5
+
+  # ----------------------------------------------------------
+  # Frontend — Vite dev server with HMR (opt-in, profile: frontend)
+  # Normally run on the host with: make frontend
+  # Use this only if you want the frontend inside Docker.
+  # ----------------------------------------------------------
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile.dev
+    image: enterprise-ai/frontend-dev:latest
+    container_name: enterprise_ai_frontend
+    profiles: [frontend]
+    command: npm run dev -- --host 0.0.0.0
+    ports:
+      - "3011:5173"     # Vite dev server (3010 if port free)
+    volumes:
+      - ./frontend:/app
+      - /app/node_modules   # keep container's node_modules
+    environment:
+      VITE_API_BASE_URL: http://api:8000
+    depends_on:
+      - api
+    mem_limit: 512m
+
+  # ----------------------------------------------------------
+  # Monitoring stack — opt-in only (profile: monitoring)
+  # Includes: attu, otel-collector, prometheus, grafana,
+  #           pgadmin, kibana, filebeat, tempo
+  # ----------------------------------------------------------
+  pgadmin:
+    profiles: [monitoring]
+    mem_limit: 512m
+
+  kibana:
+    profiles: [monitoring]
+    mem_limit: 1536m
+
+  attu:
+    profiles: [monitoring]
+
+  otel-collector:
+    profiles: [monitoring]
+
+  prometheus:
+    profiles: [monitoring]
+
+  pushgateway:
+    profiles: [monitoring]
+    mem_limit: 128m
+
+  grafana:
+    profiles: [monitoring]
+
+  tempo:
+    profiles: [monitoring]
+    mem_limit: 512m
+
+  filebeat:
+    profiles: [monitoring]
+    mem_limit: 128m
+
+  # ----------------------------------------------------------
+  # Meeting Worker — disabled on dev (requires NVIDIA GPU)
+  # ----------------------------------------------------------
+  worker-meeting:
+    profiles: [meeting]

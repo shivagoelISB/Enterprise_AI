@@ -1,0 +1,21 @@
+### {{ module_name }}
+
+{% for table in tables %}
+#### `{{ table.name }}`
+
+| Column | Type | Nullable | Default |
+|--------|------|----------|---------|
+{% for col in table.columns %}| {{ col.name }} | {{ col.type }} | {{ 'Yes' if col.nullable else 'No' }} | {{ col.default or '—' }} |
+{% endfor %}
+
+**Primary Key:** {{ table.primary_keys | join(', ') if table.primary_keys else '—' }}
+
+{% if table.foreign_keys %}
+**Foreign Keys:** {% for fk in table.foreign_keys %}`{{ fk.column }}` → `{{ fk.references }}`{% if not loop.last %}, {% endif %}{% endfor %}
+
+{% endif %}
+{% if table.indexes %}
+**Indexes:** {{ table.indexes | length }} ({{ table.indexes | selectattr('unique') | list | length }} unique)
+
+{% endif %}
+{% endfor %}

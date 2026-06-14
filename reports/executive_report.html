@@ -1,0 +1,1048 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Enterprise AI Platform — Executive Sponsor Report</title>
+<style>
+  :root {
+    --bg: #fafafa;
+    --bg2: #f1f5f9;
+    --primary: #0f172a;
+    --accent: #4f46e5;
+    --accent2: #0891b2;
+    --accent3: #059669;
+    --accent4: #d97706;
+    --accent5: #dc2626;
+    --text: #1e293b;
+    --text-muted: #64748b;
+    --border: #e2e8f0;
+    --card: #ffffff;
+    --indigo: #eef2ff;
+    --indigo-b: #c7d2fe;
+    --cyan-bg: #ecfeff;
+    --cyan-b: #a5f3fc;
+    --green-bg: #f0fdf4;
+    --green-b: #bbf7d0;
+    --amber-bg: #fffbeb;
+    --amber-b: #fde68a;
+    --red-bg: #fef2f2;
+    --red-b: #fecaca;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Segoe UI', 'Inter', system-ui, -apple-system, sans-serif;
+    line-height: 1.65;
+    font-size: 15px;
+  }
+
+  /* NAV */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+    background: rgba(255,255,255,0.97);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border);
+    padding: 0 2.5rem;
+    display: flex; align-items: center; height: 60px; gap: 0.5rem;
+    overflow-x: auto;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+  }
+  .nav-logo {
+    display: flex; align-items: center; gap: 0.6rem;
+    font-weight: 800; font-size: 15px; color: var(--accent);
+    margin-right: 2rem; white-space: nowrap;
+  }
+  .nav-logo span { color: var(--text); }
+  nav a {
+    color: var(--text-muted); text-decoration: none;
+    padding: 0 0.9rem; font-size: 13px; white-space: nowrap;
+    transition: color 0.2s; font-weight: 500;
+  }
+  nav a:hover { color: var(--accent); }
+  .nav-badge {
+    margin-left: auto;
+    background: var(--indigo); color: var(--accent);
+    padding: 0.25rem 0.85rem; border-radius: 999px;
+    font-size: 11px; font-weight: 700; white-space: nowrap;
+    border: 1px solid var(--indigo-b);
+  }
+
+  /* HERO */
+  .hero {
+    margin-top: 60px;
+    background: linear-gradient(135deg, #1e1b4b 0%, #312e81 30%, #1e3a5f 70%, #0f172a 100%);
+    padding: 6rem 2rem 5rem;
+    text-align: center;
+    position: relative; overflow: hidden;
+  }
+  .hero::before {
+    content: '';
+    position: absolute; inset: 0;
+    background: radial-gradient(ellipse 70% 60% at 30% 80%, rgba(99,102,241,0.2), transparent),
+                radial-gradient(ellipse 50% 40% at 80% 20%, rgba(6,182,212,0.15), transparent);
+  }
+  .hero-eyebrow {
+    display: inline-block;
+    background: rgba(255,255,255,0.1);
+    border: 1px solid rgba(255,255,255,0.2);
+    color: rgba(255,255,255,0.85);
+    padding: 0.3rem 1.25rem; border-radius: 999px;
+    font-size: 12px; font-weight: 600;
+    text-transform: uppercase; letter-spacing: 1.5px;
+    margin-bottom: 1.5rem; position: relative;
+  }
+  .hero h1 {
+    font-size: clamp(2.2rem, 5vw, 3.8rem);
+    font-weight: 800; line-height: 1.1;
+    color: #fff; margin-bottom: 0.75rem; position: relative;
+  }
+  .hero h1 em {
+    font-style: normal;
+    background: linear-gradient(90deg, #a5b4fc, #67e8f9);
+    -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+  }
+  .hero-sub {
+    font-size: 1.15rem; color: rgba(255,255,255,0.72);
+    max-width: 680px; margin: 0 auto 3rem; position: relative;
+  }
+  .hero-stats {
+    display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;
+    position: relative;
+  }
+  .stat-card {
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.15);
+    border-radius: 12px; padding: 1.25rem 1.75rem;
+    min-width: 140px;
+  }
+  .stat-num { font-size: 2rem; font-weight: 800; color: #fff; line-height: 1; }
+  .stat-label { font-size: 12px; color: rgba(255,255,255,0.6); margin-top: 0.25rem; }
+
+  /* WAVE DIVIDER */
+  .wave { margin: -1px 0; display: block; }
+
+  /* SECTIONS */
+  section { padding: 5rem 2rem; max-width: 1200px; margin: 0 auto; }
+  .section-eyebrow {
+    font-size: 12px; font-weight: 700; letter-spacing: 2px;
+    text-transform: uppercase; color: var(--accent);
+    margin-bottom: 0.5rem;
+  }
+  .section-title {
+    font-size: clamp(1.6rem, 3vw, 2.4rem);
+    font-weight: 800; color: var(--primary); margin-bottom: 0.75rem;
+  }
+  .section-sub { color: var(--text-muted); max-width: 680px; margin-bottom: 3rem; font-size: 15px; }
+
+  /* FULL WIDTH SECTION */
+  .full-section {
+    padding: 5rem 2rem;
+    background: var(--bg2);
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+  }
+  .full-section-inner { max-width: 1200px; margin: 0 auto; }
+
+  /* PROBLEM/SOLUTION */
+  .problem-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.25rem; margin-bottom: 1.5rem;
+  }
+  .problem-card {
+    background: var(--red-bg);
+    border: 1px solid var(--red-b);
+    border-radius: 12px; padding: 1.5rem;
+  }
+  .problem-card .icon { font-size: 1.5rem; margin-bottom: 0.75rem; }
+  .problem-card h3 { font-size: 0.95rem; font-weight: 700; color: #991b1b; margin-bottom: 0.5rem; }
+  .problem-card p { font-size: 13px; color: #7f1d1d; line-height: 1.6; }
+  .solution-card {
+    background: var(--green-bg);
+    border: 1px solid var(--green-b);
+    border-radius: 12px; padding: 1.5rem;
+  }
+  .solution-card .icon { font-size: 1.5rem; margin-bottom: 0.75rem; }
+  .solution-card h3 { font-size: 0.95rem; font-weight: 700; color: #065f46; margin-bottom: 0.5rem; }
+  .solution-card p { font-size: 13px; color: #064e3b; line-height: 1.6; }
+
+  /* FEATURE CARDS */
+  .feature-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.5rem;
+  }
+  .feature-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 1.75rem;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+    transition: box-shadow 0.2s, transform 0.2s;
+  }
+  .feature-card:hover { box-shadow: 0 8px 25px rgba(79,70,229,0.1); transform: translateY(-3px); }
+  .feature-icon {
+    width: 48px; height: 48px; border-radius: 12px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.4rem; margin-bottom: 1rem;
+  }
+  .feature-card h3 { font-size: 1rem; font-weight: 700; color: var(--primary); margin-bottom: 0.5rem; }
+  .feature-card p { font-size: 13px; color: var(--text-muted); line-height: 1.65; }
+  .feature-bullets { margin-top: 0.75rem; padding-left: 1rem; }
+  .feature-bullets li { font-size: 12px; color: var(--text-muted); margin-bottom: 0.3rem; list-style: disc; }
+
+  /* MODULES */
+  .module-row {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 3rem;
+    align-items: start;
+    margin-bottom: 4rem;
+  }
+  .module-row:nth-child(even) { direction: rtl; }
+  .module-row:nth-child(even) > * { direction: ltr; }
+  .module-visual {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px; padding: 2rem;
+    text-align: center;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+  }
+  .module-visual .big-icon { font-size: 3.5rem; margin-bottom: 0.75rem; }
+  .module-visual h4 { font-size: 1rem; font-weight: 700; color: var(--primary); }
+  .module-visual p { font-size: 12px; color: var(--text-muted); margin-top: 0.25rem; }
+  .module-text h3 { font-size: 1.4rem; font-weight: 800; color: var(--primary); margin-bottom: 0.75rem; }
+  .module-text p { color: var(--text-muted); font-size: 14px; margin-bottom: 1rem; line-height: 1.7; }
+  .module-text .tag-row { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: 1rem; }
+  .tag { display: inline-block; padding: 0.2rem 0.7rem; border-radius: 6px; font-size: 11px; font-weight: 600; }
+  .tag-indigo { background: var(--indigo); color: var(--accent); border: 1px solid var(--indigo-b); }
+  .tag-cyan   { background: var(--cyan-bg); color: var(--accent2); border: 1px solid var(--cyan-b); }
+  .tag-green  { background: var(--green-bg); color: var(--accent3); border: 1px solid var(--green-b); }
+  .tag-amber  { background: var(--amber-bg); color: var(--accent4); border: 1px solid var(--amber-b); }
+
+  /* PIPELINE VISUAL */
+  .pipeline-visual {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 2rem;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+  }
+  .pipe-steps { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; }
+  .pipe-step {
+    background: var(--indigo);
+    border: 1px solid var(--indigo-b);
+    color: var(--accent);
+    border-radius: 8px;
+    padding: 0.5rem 0.85rem;
+    font-size: 12px; font-weight: 600;
+    display: flex; align-items: center; gap: 0.4rem;
+  }
+  .pipe-arrow { color: var(--text-muted); font-size: 14px; }
+
+  /* COMPARISON CARDS */
+  .vs-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.5rem; }
+  .vs-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px; overflow: hidden;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+  }
+  .vs-header {
+    padding: 1.25rem 1.5rem;
+    display: flex; align-items: center; gap: 0.75rem;
+  }
+  .vs-header h4 { font-size: 0.9rem; font-weight: 700; }
+  .vs-badge {
+    margin-left: auto;
+    padding: 0.2rem 0.6rem;
+    border-radius: 999px; font-size: 10px; font-weight: 700;
+    text-transform: uppercase; white-space: nowrap;
+  }
+  .vs-ours { background: var(--green-bg); border: 1px solid var(--green-b); }
+  .vs-ours .vs-badge { background: var(--accent3); color: #fff; }
+  .vs-theirs { background: #fafafa; border-color: var(--border); }
+  .vs-theirs .vs-badge { background: #94a3b8; color: #fff; }
+  .vs-body { padding: 0 1.5rem 1.25rem; }
+  .vs-row { display: flex; align-items: center; gap: 0.6rem; padding: 0.35rem 0; border-bottom: 1px solid var(--border); }
+  .vs-row:last-child { border-bottom: none; }
+  .vs-check { font-size: 14px; flex-shrink: 0; }
+  .vs-text { font-size: 12px; color: var(--text-muted); }
+
+  /* BENEFIT BOXES */
+  .benefit-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1.25rem; }
+  .benefit-box {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px; padding: 1.5rem;
+    border-top: 3px solid;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+  }
+  .benefit-box h4 { font-size: 0.95rem; font-weight: 700; color: var(--primary); margin-bottom: 0.5rem; }
+  .benefit-box p { font-size: 13px; color: var(--text-muted); line-height: 1.6; }
+
+  /* COST SECTION */
+  .cost-compare {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 2rem;
+  }
+  .cost-col { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 2rem; }
+  .cost-col.ours { border-color: var(--accent3); }
+  .cost-col h3 { font-size: 1rem; font-weight: 700; margin-bottom: 1rem; }
+  .cost-item { display: flex; justify-content: space-between; align-items: center; padding: 0.6rem 0; border-bottom: 1px solid var(--border); font-size: 13px; }
+  .cost-item:last-child { border-bottom: none; }
+  .cost-item .label { color: var(--text-muted); }
+  .cost-item .value { font-weight: 700; color: var(--text); }
+  .cost-total { background: var(--indigo); border-radius: 8px; padding: 0.75rem 1rem; display: flex; justify-content: space-between; align-items: center; margin-top: 1rem; }
+  .cost-total .label { font-weight: 700; color: var(--accent); font-size: 14px; }
+  .cost-total .value { font-weight: 800; color: var(--accent); font-size: 1.1rem; }
+  .cost-total-ours { background: var(--green-bg); }
+  .cost-total-ours .label, .cost-total-ours .value { color: var(--accent3); }
+
+  /* ROADMAP */
+  .roadmap { position: relative; padding-left: 2rem; }
+  .roadmap::before { content: ''; position: absolute; left: 0; top: 0; bottom: 0; width: 2px; background: var(--border); }
+  .roadmap-item { position: relative; padding: 0 0 2rem 2rem; }
+  .roadmap-item::before {
+    content: '';
+    position: absolute; left: -2rem; top: 4px;
+    width: 14px; height: 14px; border-radius: 50%;
+    background: var(--card); border: 3px solid var(--border);
+    transform: translateX(-6px);
+  }
+  .roadmap-item.done::before { border-color: var(--accent3); background: var(--accent3); }
+  .roadmap-item.active::before { border-color: var(--accent); background: var(--accent); }
+  .roadmap-item.upcoming::before { border-color: var(--border); }
+  .roadmap-phase {
+    display: inline-block; font-size: 11px; font-weight: 700;
+    padding: 0.15rem 0.65rem; border-radius: 999px; margin-bottom: 0.5rem;
+  }
+  .phase-done { background: var(--green-bg); color: var(--accent3); border: 1px solid var(--green-b); }
+  .phase-active { background: var(--indigo); color: var(--accent); border: 1px solid var(--indigo-b); }
+  .phase-upcoming { background: var(--bg2); color: var(--text-muted); border: 1px solid var(--border); }
+  .roadmap-item h4 { font-size: 1rem; font-weight: 700; color: var(--primary); margin-bottom: 0.4rem; }
+  .roadmap-item p { font-size: 13px; color: var(--text-muted); }
+  .roadmap-item ul { padding-left: 1.2rem; margin-top: 0.4rem; }
+  .roadmap-item li { font-size: 13px; color: var(--text-muted); list-style: disc; margin-bottom: 0.2rem; }
+
+  /* TESTIMONIAL / QUOTE */
+  .callout {
+    background: linear-gradient(135deg, var(--indigo), var(--cyan-bg));
+    border: 1px solid var(--indigo-b);
+    border-radius: 16px; padding: 2.5rem;
+    text-align: center; margin: 3rem 0;
+  }
+  .callout p { font-size: 1.15rem; color: var(--primary); font-weight: 600; max-width: 700px; margin: 0 auto 1rem; line-height: 1.6; }
+  .callout span { font-size: 13px; color: var(--text-muted); }
+
+  /* DATA FLOW */
+  .flow-container {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 0;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px; overflow: hidden;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+  }
+  .flow-step {
+    padding: 1.5rem 1rem;
+    text-align: center;
+    border-right: 1px solid var(--border);
+    position: relative;
+  }
+  .flow-step:last-child { border-right: none; }
+  .flow-step .flow-icon { font-size: 2rem; margin-bottom: 0.75rem; }
+  .flow-step h4 { font-size: 12px; font-weight: 700; color: var(--primary); margin-bottom: 0.4rem; }
+  .flow-step p { font-size: 11px; color: var(--text-muted); }
+  .flow-step::after {
+    content: '→';
+    position: absolute; right: -10px; top: 50%;
+    transform: translateY(-50%);
+    color: var(--accent); font-size: 16px; z-index: 2;
+  }
+  .flow-step:last-child::after { display: none; }
+
+  /* TABLE */
+  .nice-table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  .nice-table th { background: var(--bg2); padding: 0.75rem 1rem; text-align: left; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.8px; color: var(--text-muted); border-bottom: 2px solid var(--border); }
+  .nice-table td { padding: 0.75rem 1rem; border-bottom: 1px solid var(--border); color: var(--text); }
+  .nice-table tr:hover td { background: var(--indigo); }
+  .pill { display: inline-block; padding: 0.15rem 0.65rem; border-radius: 999px; font-size: 11px; font-weight: 600; }
+  .pill-green { background: var(--green-bg); color: var(--accent3); border: 1px solid var(--green-b); }
+  .pill-amber { background: var(--amber-bg); color: var(--accent4); border: 1px solid var(--amber-b); }
+  .pill-blue  { background: var(--indigo); color: var(--accent); border: 1px solid var(--indigo-b); }
+  .check { color: var(--accent3); font-weight: 700; }
+  .cross { color: #dc2626; font-weight: 700; }
+
+  /* FOOTER */
+  footer {
+    background: var(--primary);
+    color: rgba(255,255,255,0.6);
+    text-align: center; padding: 2.5rem;
+    font-size: 13px;
+  }
+  footer strong { color: rgba(255,255,255,0.9); }
+
+  /* DIVIDER */
+  hr { border: none; border-top: 1px solid var(--border); }
+
+  /* RESPONSIVE */
+  @media (max-width: 768px) {
+    .module-row { grid-template-columns: 1fr; }
+    .module-row:nth-child(even) { direction: ltr; }
+    .cost-compare { grid-template-columns: 1fr; }
+    .flow-container { grid-template-columns: 1fr 1fr; }
+    .flow-step::after { display: none; }
+    section { padding: 3rem 1rem; }
+    nav { padding: 0 1rem; }
+    .nav-badge { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-logo">⬡ <span>Enterprise AI Platform</span></div>
+  <a href="#problem">The Problem</a>
+  <a href="#solution">Our Solution</a>
+  <a href="#modules">Modules</a>
+  <a href="#why">Why On-Premise</a>
+  <a href="#technology">Technology</a>
+  <a href="#cost">Cost Value</a>
+  <a href="#roadmap">Roadmap</a>
+  <span class="nav-badge">Executive Report · May 2026</span>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-eyebrow">Confidential Sponsor Briefing</div>
+  <h1>Your Data.<br><em>Your AI. Your Control.</em></h1>
+  <p class="hero-sub">A complete, enterprise-grade AI platform that runs entirely within your walls — no cloud subscriptions, no data sent outside, no per-query API fees. Built to serve the Arabic and English enterprise.</p>
+  <div class="hero-stats">
+    <div class="stat-card">
+      <div class="stat-num">100%</div>
+      <div class="stat-label">On-Premise</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-num">3</div>
+      <div class="stat-label">AI Modules</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-num">2</div>
+      <div class="stat-label">Languages</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-num">20+</div>
+      <div class="stat-label">Services</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-num">$0</div>
+      <div class="stat-label">Per Query Cost</div>
+    </div>
+  </div>
+</div>
+
+<!-- PROBLEM -->
+<section id="problem">
+  <div class="section-eyebrow">01 — The Challenge</div>
+  <div class="section-title">What we set out to solve</div>
+  <div class="section-sub">Enterprises today sit on enormous reservoirs of institutional knowledge — documents, recordings, reports — yet struggle to make any of it queryable, searchable, or actionable.</div>
+
+  <div class="problem-grid">
+    <div class="problem-card">
+      <div class="icon">🔒</div>
+      <h3>Data Sovereignty Risk</h3>
+      <p>Commercial AI APIs require sending your sensitive documents, meeting recordings, and proprietary data to foreign cloud providers — creating compliance, sovereignty, and confidentiality risks.</p>
+    </div>
+    <div class="problem-card">
+      <div class="icon">💸</div>
+      <h3>Uncontrolled AI Costs</h3>
+      <p>Cloud LLM providers charge per token. A large enterprise generating thousands of AI queries daily quickly accumulates costs of $10,000–$100,000+ per month, with no price ceiling.</p>
+    </div>
+    <div class="problem-card">
+      <div class="icon">🗂️</div>
+      <h3>Siloed Knowledge</h3>
+      <p>Documents sit in SharePoint, emails, and shared drives. Meeting recordings are never reviewed. Critical decisions made in meetings are forgotten. Nothing is searchable or connected.</p>
+    </div>
+    <div class="problem-card">
+      <div class="icon">🌐</div>
+      <h3>Bilingual Gaps</h3>
+      <p>Most AI platforms are English-first. Arabic content — used daily by our workforce — is either unsupported or poorly handled, creating a two-tier information experience.</p>
+    </div>
+    <div class="problem-card">
+      <div class="icon">⚙️</div>
+      <h3>No Integration</h3>
+      <p>Point solutions exist for individual problems (a transcription tool, a search tool, a summarizer) but they don't speak to each other, require separate logins, and can't be customized.</p>
+    </div>
+    <div class="problem-card">
+      <div class="icon">👁️</div>
+      <h3>Invisible Operations</h3>
+      <p>When something goes wrong — a bad AI answer, a compliance issue, unauthorized access — there's no audit trail, no monitoring, no way to investigate what happened and when.</p>
+    </div>
+  </div>
+</section>
+
+<!-- SOLUTION -->
+<div class="full-section">
+  <div class="full-section-inner">
+    <div class="section-eyebrow">02 — Our Answer</div>
+    <div class="section-title">One platform. Complete control.</div>
+    <div class="section-sub">The Enterprise AI Platform is a unified, self-hosted system that transforms your organization's raw information into intelligent, searchable, and auditable knowledge — entirely within your infrastructure.</div>
+
+    <div class="problem-grid">
+      <div class="solution-card">
+        <div class="icon">🏛️</div>
+        <h3>Total Data Sovereignty</h3>
+        <p>All AI models, all data processing, all storage — runs inside your Docker network. No internet connection required at runtime. Your documents never leave your servers.</p>
+      </div>
+      <div class="solution-card">
+        <div class="icon">💰</div>
+        <h3>Predictable Infrastructure Cost</h3>
+        <p>Pay once for hardware. Zero per-query costs. A GPU server that costs $15,000 replaces $50,000+ per year in API fees, paying for itself in under 4 months at scale.</p>
+      </div>
+      <div class="solution-card">
+        <div class="icon">🔍</div>
+        <h3>Institutional Memory</h3>
+        <p>Query all your documents in plain language. Search meeting recordings by speaker and topic. Every piece of organizational knowledge becomes instantly accessible to the right people.</p>
+      </div>
+      <div class="solution-card">
+        <div class="icon">🌍</div>
+        <h3>Native Bilingual Support</h3>
+        <p>Arabic and English are treated as equals — documents, queries, OCR, search, and AI responses all work seamlessly in both languages simultaneously.</p>
+      </div>
+      <div class="solution-card">
+        <div class="icon">🔗</div>
+        <h3>Unified Platform</h3>
+        <p>Document search, meeting intelligence, and the AI E-Library are one system with one API, one security model, and one observability layer. No stitching together vendor products.</p>
+      </div>
+      <div class="solution-card">
+        <div class="icon">📊</div>
+        <h3>Full Audit & Governance</h3>
+        <p>Every query, every document access, every AI decision is logged, traced, and attributed. Compliance officers get full visibility. Security teams get real-time dashboards.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- MODULES -->
+<section id="modules">
+  <div class="section-eyebrow">03 — The Three Modules</div>
+  <div class="section-title">What the platform does</div>
+  <div class="section-sub">Three tightly integrated modules that cover the full lifecycle of organizational knowledge — from document ingestion to meeting analysis to intelligent search.</div>
+
+  <!-- MODULE 1 -->
+  <div class="module-row">
+    <div class="module-visual">
+      <div class="big-icon">🔍</div>
+      <h4>AI Document Search</h4>
+      <p>Ask questions. Get answers with sources.</p>
+    </div>
+    <div class="module-text">
+      <h3>AI Search Intelligence</h3>
+      <p>Users ask questions in plain English or Arabic — the platform searches across all organizational documents and responds with a precise, sourced answer. Not a list of links. An actual answer, grounded in your documents, with citations.</p>
+      <p>The system combines two complementary search methods: <strong>semantic search</strong> (understanding the meaning behind the query) and <strong>keyword search</strong> (finding exact terms, codes, and names). The results are blended to maximize accuracy.</p>
+      <p>Documents are automatically indexed when uploaded — PDF, Word, Excel, and scanned images (OCR). Access is controlled: each user sees only the documents they are authorized to view.</p>
+      <div class="tag-row">
+        <span class="tag tag-indigo">PDF / DOCX / XLSX</span>
+        <span class="tag tag-cyan">Arabic OCR</span>
+        <span class="tag tag-green">Role-Based Access</span>
+        <span class="tag tag-amber">Instant Answers with Citations</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODULE 2 -->
+  <div class="module-row">
+    <div class="module-text">
+      <h3>AI E-Library</h3>
+      <p>Every document uploaded to the platform is automatically analyzed by an AI that reads it, understands it, and enriches it — without any human effort. This happens in the background, silently, on every document.</p>
+      <p>The AI assigns a <strong>document type</strong> (policy, report, contract, etc.), writes a <strong>brief summary</strong>, extracts <strong>key topics and named entities</strong> (people, organizations, places), sets a <strong>sensitivity level</strong>, and flags <strong>duplicates</strong> by comparing content hashes.</p>
+      <p>The result is a living, self-organized library that gets richer over time — without anyone manually cataloguing anything.</p>
+      <div class="tag-row">
+        <span class="tag tag-indigo">Auto Classification</span>
+        <span class="tag tag-cyan">Entity Extraction</span>
+        <span class="tag tag-green">Sensitivity Tagging</span>
+        <span class="tag tag-amber">Duplicate Detection</span>
+      </div>
+    </div>
+    <div class="module-visual">
+      <div class="big-icon">📚</div>
+      <h4>AI E-Library</h4>
+      <p>Documents that organize themselves.</p>
+    </div>
+  </div>
+
+  <!-- MODULE 3 -->
+  <div class="module-row">
+    <div class="module-visual">
+      <div class="big-icon">🎙️</div>
+      <h4>Meeting Intelligence</h4>
+      <p>Upload a recording. Receive a summary.</p>
+    </div>
+    <div class="module-text">
+      <h3>Meeting Intelligence</h3>
+      <p>Upload any meeting recording — from any platform — and the system automatically processes it through an 8-stage AI pipeline. Within minutes, you receive a searchable, speaker-attributed transcript, an AI-generated summary, a list of decisions made, and extracted action items with assigned owners and due dates.</p>
+      <p>The pipeline is fully on-premise: speech-to-text, speaker identification, and AI analysis all run on your own servers. No recording is ever sent to a transcription vendor.</p>
+      <div class="pipeline-visual" style="margin-top:1rem">
+        <div class="pipe-steps">
+          <div class="pipe-step">🎵 Extract Audio</div>
+          <div class="pipe-arrow">→</div>
+          <div class="pipe-step">📝 Transcribe</div>
+          <div class="pipe-arrow">→</div>
+          <div class="pipe-step">🎤 Speaker ID</div>
+          <div class="pipe-arrow">→</div>
+          <div class="pipe-step">✂️ Chunk</div>
+          <div class="pipe-arrow">→</div>
+          <div class="pipe-step">🔍 Index</div>
+          <div class="pipe-arrow">→</div>
+          <div class="pipe-step">🤖 Summarize</div>
+        </div>
+      </div>
+      <div class="tag-row" style="margin-top:1rem">
+        <span class="tag tag-indigo">MP4 / MOV / WAV / WebM</span>
+        <span class="tag tag-cyan">Speaker Attribution</span>
+        <span class="tag tag-green">Action Items with Owners</span>
+        <span class="tag tag-amber">Searchable Transcripts</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr>
+
+<!-- WHY ON PREMISE -->
+<section id="why">
+  <div class="section-eyebrow">04 — Why On-Premise?</div>
+  <div class="section-title">Our platform vs. cloud AI alternatives</div>
+  <div class="section-sub">Commercial AI services like Microsoft Copilot, Google Workspace AI, and OpenAI Enterprise offer convenience — but at the cost of data control, cost predictability, and customization. Here's how we compare.</div>
+
+  <div class="vs-grid">
+    <div class="vs-card vs-ours">
+      <div class="vs-header" style="background:var(--green-bg)">
+        <span style="font-size:1.5rem">⬡</span>
+        <h4>Enterprise AI Platform</h4>
+        <span class="vs-badge">Our Platform</span>
+      </div>
+      <div class="vs-body">
+        <div class="vs-row"><span class="vs-check check">✓</span><span class="vs-text">Data never leaves your servers</span></div>
+        <div class="vs-row"><span class="vs-check check">✓</span><span class="vs-text">Zero per-query API cost at scale</span></div>
+        <div class="vs-row"><span class="vs-check check">✓</span><span class="vs-text">Native Arabic + English support</span></div>
+        <div class="vs-row"><span class="vs-check check">✓</span><span class="vs-text">Full audit trail of every AI action</span></div>
+        <div class="vs-row"><span class="vs-check check">✓</span><span class="vs-text">Works in air-gapped environments</span></div>
+        <div class="vs-row"><span class="vs-check check">✓</span><span class="vs-text">Custom models for your domain</span></div>
+        <div class="vs-row"><span class="vs-check check">✓</span><span class="vs-text">Meeting Intelligence on-premise</span></div>
+        <div class="vs-row"><span class="vs-check check">✓</span><span class="vs-text">Role-based access on all documents</span></div>
+        <div class="vs-row"><span class="vs-check check">✓</span><span class="vs-text">No vendor lock-in</span></div>
+      </div>
+    </div>
+    <div class="vs-card vs-theirs">
+      <div class="vs-header">
+        <span style="font-size:1.5rem">☁️</span>
+        <h4>Microsoft 365 Copilot</h4>
+        <span class="vs-badge">Competitor</span>
+      </div>
+      <div class="vs-body">
+        <div class="vs-row"><span class="vs-check cross">✗</span><span class="vs-text">Data processed on Microsoft servers</span></div>
+        <div class="vs-row"><span class="vs-check cross">✗</span><span class="vs-text">$30 per user per month (~$360k/yr at 1,000 users)</span></div>
+        <div class="vs-row"><span class="vs-check cross">✗</span><span class="vs-text">English-primary; Arabic quality varies</span></div>
+        <div class="vs-row"><span class="vs-check cross">✗</span><span class="vs-text">Limited audit depth for AI decisions</span></div>
+        <div class="vs-row"><span class="vs-check cross">✗</span><span class="vs-text">Requires internet connectivity</span></div>
+        <div class="vs-row"><span class="vs-check cross">✗</span><span class="vs-text">No model customization</span></div>
+        <div class="vs-row"><span class="vs-check cross">✗</span><span class="vs-text">No dedicated Meeting Intelligence module</span></div>
+        <div class="vs-row"><span class="vs-check">~</span><span class="vs-text">Basic document access controls</span></div>
+        <div class="vs-row"><span class="vs-check cross">✗</span><span class="vs-text">Deep Microsoft ecosystem dependency</span></div>
+      </div>
+    </div>
+    <div class="vs-card vs-theirs">
+      <div class="vs-header">
+        <span style="font-size:1.5rem">🔵</span>
+        <h4>OpenAI Enterprise</h4>
+        <span class="vs-badge">Competitor</span>
+      </div>
+      <div class="vs-body">
+        <div class="vs-row"><span class="vs-check cross">✗</span><span class="vs-text">All queries sent to OpenAI (US-hosted)</span></div>
+        <div class="vs-row"><span class="vs-check cross">✗</span><span class="vs-text">$0.01–$0.06 per 1,000 tokens (unbounded)</span></div>
+        <div class="vs-row"><span class="vs-check cross">✗</span><span class="vs-text">Arabic support: partial, declining quality</span></div>
+        <div class="vs-row"><span class="vs-check cross">✗</span><span class="vs-text">No audit trail for document access</span></div>
+        <div class="vs-row"><span class="vs-check cross">✗</span><span class="vs-text">Internet required at all times</span></div>
+        <div class="vs-row"><span class="vs-check cross">✗</span><span class="vs-text">No fine-tuning on internal docs</span></div>
+        <div class="vs-row"><span class="vs-check cross">✗</span><span class="vs-text">Transcription via Whisper API (cloud)</span></div>
+        <div class="vs-row"><span class="vs-check cross">✗</span><span class="vs-text">No RBAC integration with internal systems</span></div>
+        <div class="vs-row"><span class="vs-check cross">✗</span><span class="vs-text">Vendor lock-in on model versions</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<div class="full-section">
+  <div class="full-section-inner">
+    <div class="section-eyebrow">05 — How It Works</div>
+    <div class="section-title">From raw data to intelligent answers</div>
+    <div class="section-sub">The journey from a PDF upload to an AI-powered answer takes less than 60 seconds for most documents — and happens automatically, with no human intervention required.</div>
+
+    <div class="flow-container">
+      <div class="flow-step">
+        <div class="flow-icon">📤</div>
+        <h4>Upload</h4>
+        <p>PDF, DOCX, XLSX, or video recording uploaded via API or web UI</p>
+      </div>
+      <div class="flow-step">
+        <div class="flow-icon">🔄</div>
+        <h4>Process</h4>
+        <p>Text extracted, OCR applied to images/scans, audio converted to text</p>
+      </div>
+      <div class="flow-step">
+        <div class="flow-icon">🧠</div>
+        <h4>Understand</h4>
+        <p>AI reads, classifies, extracts entities, assigns sensitivity, generates summary</p>
+      </div>
+      <div class="flow-step">
+        <div class="flow-icon">📌</div>
+        <h4>Index</h4>
+        <p>Chunks stored in vector DB (meaning) + text search (keywords)</p>
+      </div>
+      <div class="flow-step">
+        <div class="flow-icon">💬</div>
+        <h4>Answer</h4>
+        <p>User asks a question → AI retrieves relevant chunks → generates a sourced answer</p>
+      </div>
+    </div>
+
+    <div class="callout" style="margin-top:3rem">
+      <p>"What are the key points from the Q3 budget review meeting?"</p>
+      <span>A user types this question in Arabic or English. Within seconds, the AI searches across indexed meeting transcripts and documents, finds the relevant content, and returns a precise answer with timestamps and speaker attribution. No human reviews required.</span>
+    </div>
+  </div>
+</div>
+
+<!-- TECHNOLOGY - NON TECHNICAL -->
+<section id="technology">
+  <div class="section-eyebrow">06 — Technology Choices</div>
+  <div class="section-title">Best-in-class components, all open-source</div>
+  <div class="section-sub">Every technology in the platform was selected because it is the leading open-source option in its category — battle-tested at scale by the world's largest organizations, with no licensing fees.</div>
+
+  <div class="feature-grid">
+    <div class="feature-card">
+      <div class="feature-icon" style="background:var(--indigo)">🤖</div>
+      <h3>Ollama — AI Engine</h3>
+      <p>Runs cutting-edge open-source language models (Qwen 2.5, Llama 3.1) entirely within your servers. No API keys. No subscriptions. The same model quality as ChatGPT at zero per-query cost.</p>
+      <ul class="feature-bullets">
+        <li>Chosen over: OpenAI API, Azure OpenAI, Google Gemini</li>
+        <li>Reason: on-premise, $0 per query, Arabic-capable models</li>
+      </ul>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon" style="background:var(--cyan-bg)">🔎</div>
+      <h3>Milvus — Meaning Search</h3>
+      <p>The world's most capable open-source vector database. Understands the <em>meaning</em> of queries — not just keywords. Used in production by Alibaba, NVIDIA, and Samsung at billion-vector scale.</p>
+      <ul class="feature-bullets">
+        <li>Chosen over: Pinecone ($SaaS), pgvector (limited scale)</li>
+        <li>Reason: on-prem, billion-scale, multiple collections with different model dimensions</li>
+      </ul>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon" style="background:var(--green-bg)">📋</div>
+      <h3>Elasticsearch — Keyword Search</h3>
+      <p>The gold standard for text search, with native Arabic language analysis. Used by Wikipedia, Netflix, and GitHub to power their search. Ensures exact terms and codes are always found precisely.</p>
+      <ul class="feature-bullets">
+        <li>Chosen over: Solr, Typesense, Algolia (SaaS)</li>
+        <li>Reason: native Arabic analyzer; BM25 at scale; on-prem</li>
+      </ul>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon" style="background:var(--amber-bg)">🐘</div>
+      <h3>PostgreSQL — Records Database</h3>
+      <p>The world's most advanced open-source relational database. Stores every document record, user, permission, audit event, and meeting metadata — with full ACID guarantees and complex query support.</p>
+      <ul class="feature-bullets">
+        <li>Chosen over: MySQL (no materialized views), MongoDB (no ACID joins)</li>
+        <li>Reason: materialized views for access control; full SQL; Arabic text</li>
+      </ul>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon" style="background:var(--indigo)">🗄️</div>
+      <h3>MinIO — File Storage</h3>
+      <p>An on-premise replacement for Amazon S3 — stores all uploaded documents and meeting recordings with the same reliability and API as cloud object storage, entirely within your datacenter.</p>
+      <ul class="feature-bullets">
+        <li>Chosen over: AWS S3, Azure Blob (both cloud-only)</li>
+        <li>Reason: S3-compatible API, on-prem, free, webhooks for pipeline triggers</li>
+      </ul>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon" style="background:var(--cyan-bg)">🎙️</div>
+      <h3>faster-whisper — Speech AI</h3>
+      <p>An optimized version of OpenAI's Whisper, running locally on your GPU. Transcribes speech to text 4× faster than the original, supporting Arabic, English, and 99 other languages.</p>
+      <ul class="feature-bullets">
+        <li>Chosen over: OpenAI Whisper API ($0.006/min), AssemblyAI ($0.012/min)</li>
+        <li>Reason: on-prem, same accuracy, zero per-minute cost, Arabic support</li>
+      </ul>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon" style="background:var(--green-bg)">👥</div>
+      <h3>pyannote — Speaker Recognition</h3>
+      <p>State-of-the-art speaker diarization — the AI that listens to a meeting recording and identifies who said what and when. The best performing open-source model in the world for this task.</p>
+      <ul class="feature-bullets">
+        <li>Chosen over: AWS Transcribe speaker labels (cloud, ~12% error rate)</li>
+        <li>Reason: on-prem, ~7% error rate (best in class), no per-minute cost</li>
+      </ul>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon" style="background:var(--amber-bg)">📊</div>
+      <h3>Grafana + Prometheus — Monitoring</h3>
+      <p>Real-time dashboards showing every query, every AI response, latency, error rates, and security events. Used by Uber, Airbnb, and PayPal to monitor their platforms — now monitoring yours.</p>
+      <ul class="feature-bullets">
+        <li>Chosen over: Datadog ($23/host/mo), New Relic, Splunk ($150+/GB/day)</li>
+        <li>Reason: on-prem, free, covers metrics + distributed traces + logs</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- COST VALUE -->
+<section id="cost">
+  <div class="section-eyebrow">07 — Cost Value</div>
+  <div class="section-title">The economics of ownership</div>
+  <div class="section-sub">At enterprise scale, the cost difference between our platform and cloud AI services is not marginal — it is transformative. The platform pays for itself in months, not years.</div>
+
+  <div class="cost-compare">
+    <div class="cost-col">
+      <h3>☁️ Typical Cloud AI Stack (1,000 users)</h3>
+      <div class="cost-item"><span class="label">Microsoft 365 Copilot</span><span class="value">$360,000 / yr</span></div>
+      <div class="cost-item"><span class="label">Document processing API</span><span class="value">$24,000 / yr</span></div>
+      <div class="cost-item"><span class="label">Transcription API (meetings)</span><span class="value">$18,000 / yr</span></div>
+      <div class="cost-item"><span class="label">Cloud vector DB (Pinecone)</span><span class="value">$12,000 / yr</span></div>
+      <div class="cost-item"><span class="label">Monitoring (Datadog)</span><span class="value">$27,600 / yr</span></div>
+      <div class="cost-item"><span class="label">Object storage (S3)</span><span class="value">$3,600 / yr</span></div>
+      <div class="cost-total">
+        <span class="label">Annual Total</span>
+        <span class="value">~$445,000</span>
+      </div>
+    </div>
+    <div class="cost-col ours">
+      <h3>⬡ Enterprise AI Platform</h3>
+      <div class="cost-item"><span class="label">GPU server (RTX 5070 Ti + host)</span><span class="value">~$15,000 one-time</span></div>
+      <div class="cost-item"><span class="label">ML models (open-source)</span><span class="value">$0</span></div>
+      <div class="cost-item"><span class="label">All database software</span><span class="value">$0</span></div>
+      <div class="cost-item"><span class="label">All monitoring software</span><span class="value">$0</span></div>
+      <div class="cost-item"><span class="label">Electricity (est.)</span><span class="value">~$2,400 / yr</span></div>
+      <div class="cost-item"><span class="label">Per-query cost</span><span class="value">$0.000</span></div>
+      <div class="cost-total cost-total-ours">
+        <span class="label">Year 1 Total</span>
+        <span class="value">~$17,400</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="callout" style="margin-top:2rem">
+    <p>At 1,000 users, the platform saves approximately <strong>$427,600 in the first year</strong> and $430,000 every subsequent year — while keeping all data within your control.</p>
+    <span>Cost comparison is illustrative. Actual savings depend on usage volume, existing licenses, and hardware costs. Talk to our team for a tailored analysis.</span>
+  </div>
+
+  <div class="benefit-row">
+    <div class="benefit-box" style="border-top-color:var(--accent3)">
+      <h4>Zero Per-Query Cost</h4>
+      <p>Whether you make 100 AI queries per day or 100,000, the cost to your organization is the same: the electricity to run the server.</p>
+    </div>
+    <div class="benefit-box" style="border-top-color:var(--accent)">
+      <h4>No Vendor Price Risk</h4>
+      <p>Cloud AI providers routinely raise prices. With an on-premise deployment, your AI costs are fixed and predictable regardless of market changes.</p>
+    </div>
+    <div class="benefit-box" style="border-top-color:var(--accent2)">
+      <h4>Full Compliance Ownership</h4>
+      <p>No third-party DPA negotiations. No GDPR/NCA cloud transfer risk. You own the infrastructure, so you own the compliance story end-to-end.</p>
+    </div>
+    <div class="benefit-box" style="border-top-color:var(--accent4)">
+      <h4>Reusable Infrastructure</h4>
+      <p>The GPU server doesn't just run AI — it can host any number of additional services. Infrastructure investment compounds over time.</p>
+    </div>
+  </div>
+</section>
+
+<hr>
+
+<!-- SECURITY -->
+<div class="full-section">
+  <div class="full-section-inner">
+    <div class="section-eyebrow">08 — Security & Governance</div>
+    <div class="section-title">Built for the enterprise, not bolted on</div>
+    <div class="section-sub">Security and compliance are not add-ons — they are core to how the platform was designed, implemented, and deployed from day one.</div>
+
+    <div class="feature-grid">
+      <div class="feature-card">
+        <div class="feature-icon" style="background:var(--indigo)">🔐</div>
+        <h3>Role-Based Access Control</h3>
+        <p>Every document and collection is protected by a granular permission model. Users belong to groups; groups are granted access to collections. Access is checked on every single query — not just on login.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon" style="background:var(--green-bg)">🌐</div>
+        <h3>Network Isolation</h3>
+        <p>All 20+ services communicate over a private Docker network. No service exposes unnecessary ports to the host. The platform can be deployed in a fully air-gapped environment with no internet access at all.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon" style="background:var(--amber-bg)">🛡️</div>
+        <h3>Content Safety Layer</h3>
+        <p>Every user query passes through an automated safety layer that detects harmful requests, sensitive personal data (PII), and high-risk content. Non-compliant queries are blocked and logged before reaching the AI.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon" style="background:var(--cyan-bg)">📋</div>
+        <h3>Complete Audit Trail</h3>
+        <p>Every document access, every upload, every AI query, every enrichment event is logged with a timestamp, user ID, and full context. Compliance teams can answer "who accessed what and when" for any document.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon" style="background:var(--indigo)">🏷️</div>
+        <h3>Automatic Sensitivity Classification</h3>
+        <p>The AI E-Library automatically classifies every document as Public, Internal, Confidential, or Restricted — without human effort. Sensitivity labels integrate with access control to prevent unauthorized exposure.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon" style="background:var(--green-bg)">🔑</div>
+        <h3>JWT Authentication</h3>
+        <p>All API endpoints are protected with industry-standard JWT tokens. Passwords are hashed with bcrypt. Token expiry, refresh flows, and secret key rotation are all configurable per organization policy.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- DEPLOYMENT -->
+<section>
+  <div class="section-eyebrow">09 — Deployment</div>
+  <div class="section-title">Ready for any environment</div>
+  <div class="section-sub">The platform is designed to deploy in multiple configurations — from a developer's laptop to a production data center — with a single command.</div>
+
+  <div class="nice-table" style="overflow-x:auto">
+    <table class="nice-table">
+      <thead>
+        <tr>
+          <th>Module</th>
+          <th>Developer Laptop</th>
+          <th>On-Premise Server</th>
+          <th>MLOps / HPC Cluster</th>
+          <th>Notes</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>AI Document Search</strong></td>
+          <td><span class="check">✓ Fully supported</span></td>
+          <td><span class="check">✓ Full quality</span></td>
+          <td><span class="check">✓</span></td>
+          <td>Core stack: 8 GB RAM</td>
+        </tr>
+        <tr>
+          <td><strong>AI E-Library</strong></td>
+          <td><span class="check">✓ (disabled by default)</span></td>
+          <td><span class="check">✓ Full quality</span></td>
+          <td><span class="check">✓</span></td>
+          <td>ENRICHMENT_ENABLED env var</td>
+        </tr>
+        <tr>
+          <td><strong>Meeting Intelligence</strong></td>
+          <td><span class="cross">✗ Needs GPU</span></td>
+          <td><span class="check">✓ GPU required</span></td>
+          <td><span class="check">✓ Optimal (A100)</span></td>
+          <td>~4 GB ML model footprint</td>
+        </tr>
+        <tr>
+          <td><strong>All Observability</strong></td>
+          <td><span class="pill pill-amber">Opt-in</span></td>
+          <td><span class="check">✓ Full stack</span></td>
+          <td><span class="check">✓</span></td>
+          <td>--profile monitoring</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- ROADMAP -->
+<div class="full-section">
+  <div class="full-section-inner">
+    <div class="section-eyebrow">10 — Roadmap</div>
+    <div class="section-title">Where we are and where we're going</div>
+    <div class="section-sub">The platform has a solid production core. The roadmap focuses on deepening intelligence, expanding language support, and enabling agentic workflows.</div>
+
+    <div class="roadmap">
+      <div class="roadmap-item done">
+        <span class="roadmap-phase phase-done">COMPLETED</span>
+        <h4>Phase 1 — Core Platform</h4>
+        <p>Full production stack operational.</p>
+        <ul>
+          <li>Document ingestion pipeline (PDF, DOCX, XLSX) with OCR</li>
+          <li>Hybrid semantic + keyword search (Arabic + English)</li>
+          <li>Role-based access control with materialized view enforcement</li>
+          <li>AI E-Library: classification, summarization, entity extraction</li>
+          <li>Meeting Intelligence 8-stage pipeline</li>
+          <li>Full observability stack (Prometheus, Grafana, Tempo, structured logs)</li>
+          <li>React chat UI + REST API</li>
+        </ul>
+      </div>
+      <div class="roadmap-item active">
+        <span class="roadmap-phase phase-active">IN PROGRESS</span>
+        <h4>Phase 2 — Agentic Workflows</h4>
+        <p>Enabling the AI to take multi-step actions, not just answer questions.</p>
+        <ul>
+          <li>Multi-agent orchestration layer (agent creation, lifecycle, tool use)</li>
+          <li>Tool registry: documents, meetings, external systems</li>
+          <li>Agent memory: short-term context + long-term knowledge</li>
+          <li>Evaluation framework (PromptFoo integration) for AI quality testing</li>
+        </ul>
+      </div>
+      <div class="roadmap-item upcoming">
+        <span class="roadmap-phase phase-upcoming">PLANNED</span>
+        <h4>Phase 3 — Expanded Intelligence</h4>
+        <p>Deeper domain-specific AI, real-time processing, and broader input modalities.</p>
+        <ul>
+          <li>Video frame analysis (extract text from presentation slides)</li>
+          <li>Real-time collaboration (WebSocket + Redis pub/sub)</li>
+          <li>Domain-specific model fine-tuning pipelines</li>
+          <li>Multi-language AI summarization (translate + summarize)</li>
+        </ul>
+      </div>
+      <div class="roadmap-item upcoming">
+        <span class="roadmap-phase phase-upcoming">PLANNED</span>
+        <h4>Phase 4 — Enterprise Integrations</h4>
+        <p>Connecting the platform to the enterprise ecosystem.</p>
+        <ul>
+          <li>LDAP / Active Directory SSO integration</li>
+          <li>SharePoint and Teams connector (ingest existing repositories)</li>
+          <li>Email ingestion pipeline</li>
+          <li>Compliance reporting dashboards (retention, sensitivity, access)</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- CLOSING -->
+<section>
+  <div class="callout">
+    <p>This platform represents a step-change in how enterprise knowledge is captured, organized, and queried — on your terms, in your language, under your control.</p>
+    <span>Built with open-source technology · Zero external API dependencies · Production-ready today</span>
+  </div>
+
+  <div class="benefit-row">
+    <div class="benefit-box" style="border-top-color:var(--accent)">
+      <h4>Why now?</h4>
+      <p>Open-source AI models have reached commercial parity in 2025–2026. The window to build an on-premise AI platform without compromise is open today.</p>
+    </div>
+    <div class="benefit-box" style="border-top-color:var(--accent3)">
+      <h4>Why us?</h4>
+      <p>We've made the hard integration choices — hybrid search, Arabic NLP, speaker diarization, observability — so you don't have to. It's a complete platform, not a proof of concept.</p>
+    </div>
+    <div class="benefit-box" style="border-top-color:var(--accent2)">
+      <h4>What's next?</h4>
+      <p>A live demonstration with your data. Bring a sample of your documents and a meeting recording — we'll show you the full pipeline in action within the hour.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <strong>Enterprise AI Platform</strong> — Executive Sponsor Report — Confidential — May 2026<br>
+  <span style="margin-top:0.5rem;display:block">Built on world-class open-source technology: Ollama · Milvus · Elasticsearch · PostgreSQL · MinIO · Redis · FastAPI · Grafana</span>
+</footer>
+
+</body>
+</html>

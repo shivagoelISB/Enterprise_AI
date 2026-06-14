@@ -1,0 +1,330 @@
+{
+  "index": {
+    "_id": "30c6ea2d-1052-4207-93ff-f6627a71d9c6",
+    "_index": "meeting_chunks"
+  }
+}
+{
+  "chunk_id": "30c6ea2d-1052-4207-93ff-f6627a71d9c6",
+  "end_time_ms": 109140,
+  "lang": "en",
+  "meeting_id": "131779af-8169-4eff-81ac-0637230eeaf2",
+  "speaker_label": "SPEAKER_02",
+  "start_time_ms": 1710,
+  "text": "[SPEAKER_02]: distribution and all that. So should we share it or should we just quickly scan through on the call itself with you? [SPEAKER_02]: I have sent a link. We have shared the drive link with you on email. Just now I have sent it. [SPEAKER_01]: Yeah, so if you have heard the link, let me go through it. More or less it should be fine. It's just a charter. [SPEAKER_01]: And if there are any major suggestions, then I'll let you know. But otherwise it's a charter. Generally what I've seen in the capsule projects is that things go very differently compared to what the original charter says. [SPEAKER_01]: So as long as there is a high level plan in the charter, it's working so. [SPEAKER_02]: Yeah, we have gone at little and details as well as much as we knew we have put in everything in there. [SPEAKER_02]: And from there will start doing the detailed level designs as well. So I am pasting one diagram that we have prepared in the chat itself so that you can just have a quick look at it. [SPEAKER_02]: So this contains most of the things we are going to cover and then for each part we are going to dive into it. [SPEAKER_02]: And we have as far as mentioned, we have divided it in amongst ourselves to do the designing and from data point of view, we told that everything will be synthetic data or data downloaded from different websites of human. [SPEAKER_02]: This is a human project. So that is another piece that will be working on some of the two three documents are shared by by the sponsor professor Bernie. [SPEAKER_02]: So those are the baseline documents, but we'll have to download a lot more from different sources that professor has suggested."
+}
+{
+  "index": {
+    "_id": "c31b68d4-7b9c-4bf9-820b-e4e216b24f26",
+    "_index": "meeting_chunks"
+  }
+}
+{
+  "chunk_id": "c31b68d4-7b9c-4bf9-820b-e4e216b24f26",
+  "end_time_ms": 216820,
+  "lang": "en",
+  "meeting_id": "131779af-8169-4eff-81ac-0637230eeaf2",
+  "speaker_label": "SPEAKER_02",
+  "start_time_ms": 89240,
+  "text": "[SPEAKER_02]: This is a human project. So that is another piece that will be working on some of the two three documents are shared by by the sponsor professor Bernie. [SPEAKER_02]: So those are the baseline documents, but we'll have to download a lot more from different sources that professor has suggested. [SPEAKER_01]: Okay, so Shiva, I had a question in the end. It is basically a black fungus is going to keep track of the documents and memorize the documents and provide different kinds of APIs about the documents. [SPEAKER_01]: So it's all about it. The entire project rotates about documented document. [SPEAKER_02]: Yeah, so there are three parts to it. One is AI search. So we will need a full search mechanism on top of the documents or any repository that is available. [SPEAKER_02]: So one is that the other one is AI library where the document is storage and again they are related to documentation itself, but there's another model for meeting intelligence. [SPEAKER_02]: So they are out of the box solutions available for all that, but everything that the client need has to be on prem and no cloud or any cloud available interfaces allowed to be used. [SPEAKER_02]: So like meeting intelligence is available in zoom and many other tools, but they want their own meeting intelligence where we can understand who is speaking well. [SPEAKER_02]: What is the summary of the meeting? What are the notes of the meeting? So everything related to meeting is another module apart from documentation. [SPEAKER_02]: So the diagram that I've shared just now on the chat is the high level design of all the three modules combined. [SPEAKER_02]: So we need like there's a last six search needed for keyword extraction and keyword search."
+}
+{
+  "index": {
+    "_id": "46d86e4f-8197-491c-a85d-7792f9a765cd",
+    "_index": "meeting_chunks"
+  }
+}
+{
+  "chunk_id": "46d86e4f-8197-491c-a85d-7792f9a765cd",
+  "end_time_ms": 356110,
+  "lang": "en",
+  "meeting_id": "131779af-8169-4eff-81ac-0637230eeaf2",
+  "speaker_label": "SPEAKER_02",
+  "start_time_ms": 200460,
+  "text": "[SPEAKER_02]: So the diagram that I've shared just now on the chat is the high level design of all the three modules combined. [SPEAKER_02]: So we need like there's a last six search needed for keyword extraction and keyword search. [SPEAKER_02]: Then we have been we'll need vector DB for for vector summarization and vector searches and we'll need some mechanism to be on top of it to rank. [SPEAKER_02]: So cementic understanding as well as me word keyword understanding support will be required. [SPEAKER_02]: So that is another part to it post-dress is something that we are supposed to use for storing all these extra bits metadata or our back logging compliance. [SPEAKER_02]: So all that is for that we've thought post-dress can be a good idea and it was mentioned as part of the project requirements as well that that can be used. [SPEAKER_02]: Everything needs to be on-prem so Docker will need to dock rise everything and there will be a server on site on which everything needs to be deployed. [SPEAKER_01]: And so what you have access to the server why you are developing this. [SPEAKER_02]: So initially as per professor we the initial pays where we are hardly using two or three files or just to create the basic models will be using our own machines. [SPEAKER_02]: Then they will provide some virtual machines to us that will have some better capabilities some GPUs available where we can start working on different areas. [SPEAKER_03]: But as of now we need to start with our own local machines. [SPEAKER_03]: So we see you know this is the kind of project. [SPEAKER_01]: If you ask me honestly this is a project where I believe that Bernie has got some kind of contract with format or business unit in a month."
+}
+{
+  "index": {
+    "_id": "005c1b8b-233b-4e0f-9edb-225c263663f8",
+    "_index": "meeting_chunks"
+  }
+}
+{
+  "chunk_id": "005c1b8b-233b-4e0f-9edb-225c263663f8",
+  "end_time_ms": 451690,
+  "lang": "en",
+  "meeting_id": "131779af-8169-4eff-81ac-0637230eeaf2",
+  "speaker_label": "SPEAKER_01",
+  "start_time_ms": 337210,
+  "text": "[SPEAKER_03]: So we see you know this is the kind of project. [SPEAKER_01]: If you ask me honestly this is a project where I believe that Bernie has got some kind of contract with format or business unit in a month. [SPEAKER_01]: And what he's trying to do is that he's trying to get you guys to do a quick and dirty packet which so that again professor your voice will. [SPEAKER_01]: Yeah so what he is trying to do is that he's trying to get you guys to do a very quick and dirty packet which then his team can probably improve upon is what my understanding of the scapstone is. [SPEAKER_03]: Okay so the thing is that in these kinds of projects. [SPEAKER_01]: In theory everything is available in theory all of the different kinds of databases are available in theory we have all of the algorithms such as elastic surge vector summarizations and work. [SPEAKER_01]: The biggest challenge is that comes in these kinds of projects is the actual integration and ensuring that everything runs together and on top of that what he is a very perfect audit trail and the compliance mechanism that that brings a lot of complexity in such kinds of projects. [SPEAKER_01]: Okay so my suggestion at this point of time would be that and again it was back to the architecture that you guys have created. [SPEAKER_01]: Either you can try to perfect everything which will be a massive undertaking and that is not the expectation of a capital on projects or what you can do is that you can try and put together all of the components together."
+}
+{
+  "index": {
+    "_id": "38926065-5ebb-465c-b6e1-60ddc6ddf7f7",
+    "_index": "meeting_chunks"
+  }
+}
+{
+  "chunk_id": "38926065-5ebb-465c-b6e1-60ddc6ddf7f7",
+  "end_time_ms": 562940,
+  "lang": "en",
+  "meeting_id": "131779af-8169-4eff-81ac-0637230eeaf2",
+  "speaker_label": "SPEAKER_02",
+  "start_time_ms": 435960,
+  "text": "[SPEAKER_01]: Either you can try to perfect everything which will be a massive undertaking and that is not the expectation of a capital on projects or what you can do is that you can try and put together all of the components together. [SPEAKER_01]: Without worrying too much about what is the overall accuracy or how well the model so how the architecture is performing as a if I were you I would take this second approach because if you try to perfect any module in this project by itself that by itself is a project. [SPEAKER_02]: Makes sense does my line of thinking makes sense yes yes it definitely makes sense because earlier we were under impression that will get everything in place like we'll get all the data required everything different kind of help because earlier it was like we'll be connecting every day so any way we're slipping and we'll be put back on track with. [SPEAKER_02]: By with people from his team so initially before we chose this project this is what I we were under an impression of but now because we are almost on our own for most of the time so many modules together might be too much overwhelming with jobs we already have with other commitments we have so this is this is part time for us right this is not full time job that we have. [SPEAKER_02]: So your suggestion definitely makes a lot of sense to me and I'm hoping for this as well so what is your suggestion on where should we start on and how should we proceed we have created some timelines at the end of the charter if you can just help us understand whether they make sense or not and with the kind of."
+}
+{
+  "index": {
+    "_id": "fe734993-5fd8-4156-907e-81f12ba81146",
+    "_index": "meeting_chunks"
+  }
+}
+{
+  "chunk_id": "fe734993-5fd8-4156-907e-81f12ba81146",
+  "end_time_ms": 671600,
+  "lang": "en",
+  "meeting_id": "131779af-8169-4eff-81ac-0637230eeaf2",
+  "speaker_label": "SPEAKER_01",
+  "start_time_ms": 536480,
+  "text": "[SPEAKER_02]: So your suggestion definitely makes a lot of sense to me and I'm hoping for this as well so what is your suggestion on where should we start on and how should we proceed we have created some timelines at the end of the charter if you can just help us understand whether they make sense or not and with the kind of. [SPEAKER_02]: So suggestions that you're giving it would be these no suggestions would help us move further because right now we are a little less on where to start and how to create the infrastructure for this. [SPEAKER_01]: Shiva can you hear me yes now I can see the very first and the very broad over architect that I will tell you guys to voice is a little busy professor. [SPEAKER_03]: Give me one second. [SPEAKER_01]: Better now yes so the very first thing the very broad thing that I will tell you is please do not over commit in these kinds of projects these are one of those projects where the sponsor is trying to offload some of their project work it means that the sponsor is just creating a pass through mechanism that's it. [SPEAKER_01]: We have received a project elsewhere and the demands of that project are very big the demands of that project are very own risk and what they are doing is that they are just passing it along to you. [SPEAKER_01]: However as part of your captain project it is not your job to do everything. [SPEAKER_01]: So please do not over commit I have seen people in the past over committing and then it creates a lot of friction between the sponsor and you do not do that."
+}
+{
+  "index": {
+    "_id": "bd34287a-f049-44a4-8562-b659eb0eb6b8",
+    "_index": "meeting_chunks"
+  }
+}
+{
+  "chunk_id": "bd34287a-f049-44a4-8562-b659eb0eb6b8",
+  "end_time_ms": 738110,
+  "lang": "en",
+  "meeting_id": "131779af-8169-4eff-81ac-0637230eeaf2",
+  "speaker_label": "SPEAKER_01",
+  "start_time_ms": 652980,
+  "text": "[SPEAKER_01]: However as part of your captain project it is not your job to do everything. [SPEAKER_01]: So please do not over commit I have seen people in the past over committing and then it creates a lot of friction between the sponsor and you do not do that. [SPEAKER_01]: So how can you push back on some things well you can't directly say I mean you can directly say but then you will come back and he'll say something else something else so what you should be doing is right now you have created this architecture of right where there are all of these different kinds of components to get. [SPEAKER_01]: So think of it as a project where your learning is going to be connecting these different components together in order to get a system working. [SPEAKER_01]: But it is not at all your requirement to perfect each and every component what I mean by that is that let's say if you have to do a search as of now I mean at least based on my discussion with you I don't even know what is the definition of a document. [SPEAKER_02]: Documents can be too many and if they mentioned it can be docks they mentioned multiple types of documents docks PDF Excel it can contain images it can contain Arabic it can contain English so Arabic."
+}
+{
+  "index": {
+    "_id": "a0aeadcb-ddc2-4b36-9df9-c58de7d28c88",
+    "_index": "meeting_chunks"
+  }
+}
+{
+  "chunk_id": "a0aeadcb-ddc2-4b36-9df9-c58de7d28c88",
+  "end_time_ms": 834480,
+  "lang": "en",
+  "meeting_id": "131779af-8169-4eff-81ac-0637230eeaf2",
+  "speaker_label": "SPEAKER_01",
+  "start_time_ms": 702230,
+  "text": "[SPEAKER_01]: But it is not at all your requirement to perfect each and every component what I mean by that is that let's say if you have to do a search as of now I mean at least based on my discussion with you I don't even know what is the definition of a document. [SPEAKER_02]: Documents can be too many and if they mentioned it can be docks they mentioned multiple types of documents docks PDF Excel it can contain images it can contain Arabic it can contain English so Arabic. [SPEAKER_01]: So what you do is that you say that we are going to implement the module but you don't have to say implicitly but keep it within your understanding that you don't have to perfect the module what I mean by that is that let's say if there are multiple types of documents reading PDF files reading word document files reading PowerPoint files they are relatively straightforward but let's say reading Arabic files or reading reading image files and then converting. [SPEAKER_01]: Then we do appropriate text or anything else that's a massive undertaking and the results are not always great. [SPEAKER_01]: So what you are going to do is that you are going to create these kinds of connectors but you are not going to commit commit anything or let's say the accuracy of these connectors within the project. [SPEAKER_02]: The comment it is mentioned that all the accuracy and the percentage that we have to meet and all those things are already mentioned. [SPEAKER_01]: But then she will play around with these things. [SPEAKER_03]: Yeah. [SPEAKER_01]: One way to play around is to tell tell but I need that see if we have to do everything we will have to test each of the component that's out there."
+}
+{
+  "index": {
+    "_id": "6493b819-c58a-41fd-8f7d-0f71d807b20c",
+    "_index": "meeting_chunks"
+  }
+}
+{
+  "chunk_id": "6493b819-c58a-41fd-8f7d-0f71d807b20c",
+  "end_time_ms": 934820,
+  "lang": "en",
+  "meeting_id": "131779af-8169-4eff-81ac-0637230eeaf2",
+  "speaker_label": "SPEAKER_01",
+  "start_time_ms": 821700,
+  "text": "[SPEAKER_01]: But then she will play around with these things. [SPEAKER_03]: Yeah. [SPEAKER_01]: One way to play around is to tell tell but I need that see if we have to do everything we will have to test each of the component that's out there. [SPEAKER_01]: Give him some estimate that if we have to test for example if you're asking us to handle multiple types of documents we can create a document connector but then if we have to test out each one of them it will take time and testing does take time. [SPEAKER_01]: So you can learn that given the time that you guys have outside of your work hours you can spend this much amount of time and so either we can move with perfecting of you components or we can go ahead and build the entire solution for you but the accuracy will have to be dealt with at some point of time at the latest stage by somebody else not by you guys. [SPEAKER_03]: Makes sense. [SPEAKER_01]: Otherwise you guys just will just keep on spending time and this project will become you know a project for which you are working for nothing else. [SPEAKER_01]: So don't go down that path and that's why in the charter people will say multiple things you don't have to agree to it and you just have to very gently say that we have so much amount of time and in that time by our estimate either we can take this approach where we can perfect. [SPEAKER_01]: Some components or we can glue everything together for you we can create the components for you but then testing and focusing on the accuracy is a different thing altogether. [SPEAKER_02]: Okay charter is prepared by us. [SPEAKER_02]: Not by them so within that should be specifically mentioned what you're saying."
+}
+{
+  "index": {
+    "_id": "2743e804-2dc8-45cd-ad4b-94922f32718b",
+    "_index": "meeting_chunks"
+  }
+}
+{
+  "chunk_id": "2743e804-2dc8-45cd-ad4b-94922f32718b",
+  "end_time_ms": 1044740,
+  "lang": "en",
+  "meeting_id": "131779af-8169-4eff-81ac-0637230eeaf2",
+  "speaker_label": "SPEAKER_01",
+  "start_time_ms": 910680,
+  "text": "[SPEAKER_01]: Some components or we can glue everything together for you we can create the components for you but then testing and focusing on the accuracy is a different thing altogether. [SPEAKER_02]: Okay charter is prepared by us. [SPEAKER_02]: Not by them so within that should be specifically mentioned what you're saying. [SPEAKER_01]: Within that charter I would say that have a call with Barani and they lend that to these are the two possible options that we are thinking about you let us know that which one is more physical or which one is more of a real. [SPEAKER_01]: Yeah if you have created the charter in that charter don't say things like accuracy and don't say things like everything working well together. [SPEAKER_03]: Okay. [SPEAKER_03]: Will you guys as a team time to do everything? [SPEAKER_03]: So take out the door. [SPEAKER_03]: Sorry we lost you again. [SPEAKER_03]: Did you are you not able to hear me? [SPEAKER_05]: We lost you in the middle. [SPEAKER_05]: Couldn't hear the last bit of you. [SPEAKER_01]: No no so all that I was saying is that take out extra stuff. [SPEAKER_01]: Don't overcome it do not say that our accuracy will be 80 percent on. [SPEAKER_01]: Don't do these kinds of things in this project. [SPEAKER_03]: You have agreed or. [SPEAKER_02]: Or or previous will it be an option to say that one of the module will be a stretch goal like maybe meeting module or. [SPEAKER_02]: Or a library module or something because they are three parts to this project as I said a I search a library and meeting intelligence. [SPEAKER_02]: Will that be another option for for. [SPEAKER_01]: Yeah you can say that so basically I mean the way to say that is you will have to say that. [SPEAKER_01]: See outside of the regular work hours this is the amount of time that you guys can spend. [SPEAKER_01]: And that in that amount of time according to your understanding."
+}
+{
+  "index": {
+    "_id": "0e5161ca-2c94-4720-82b6-8b4c6a542c07",
+    "_index": "meeting_chunks"
+  }
+}
+{
+  "chunk_id": "0e5161ca-2c94-4720-82b6-8b4c6a542c07",
+  "end_time_ms": 1183540,
+  "lang": "en",
+  "meeting_id": "131779af-8169-4eff-81ac-0637230eeaf2",
+  "speaker_label": "SPEAKER_01",
+  "start_time_ms": 1029450,
+  "text": "[SPEAKER_01]: Yeah you can say that so basically I mean the way to say that is you will have to say that. [SPEAKER_01]: See outside of the regular work hours this is the amount of time that you guys can spend. [SPEAKER_01]: And that in that amount of time according to your understanding. [SPEAKER_01]: You think that soon so can we done beyond that we can of course try and achieve that but as you are saying it's going to be a stretch. [SPEAKER_03]: Yeah. [SPEAKER_03]: Okay. [SPEAKER_03]: Okay. [SPEAKER_03]: Makes sense. [SPEAKER_01]: You know this is more like it in the area where the good and in some and engineering project if you are estimating that you will be able to within a hundred hours. [SPEAKER_01]: Take my word for it. [SPEAKER_01]: It will take more than one and one fifty hours and engineering project always takes more time because when you start building things you will see that something is working. [SPEAKER_01]: Something is not working. [SPEAKER_01]: You have to go back to basics and so on. [SPEAKER_01]: So which is why estimate conservatively. [SPEAKER_01]: The project is not complex. [SPEAKER_01]: What is calm and so the components are out there. [SPEAKER_01]: What is complex is. [SPEAKER_01]: Cluing them together and arriving at a solution which is a first. [SPEAKER_03]: Hmm. [SPEAKER_04]: Yeah. [SPEAKER_00]: I agree with your idea. [SPEAKER_00]: Actually I was trying to do a sample pipeline with with only a milvers and I elastic search. [SPEAKER_00]: I was just trying to do a sample pipeline with only a bunch of TXT files. [SPEAKER_00]: But then like when I was developing that I was going to a lot of issues when it came to the. [SPEAKER_00]: You using the different versions of. [SPEAKER_00]: Library so when I included something for. [SPEAKER_00]: Milvers, yes, some other. [SPEAKER_00]: I think was failing because the. [SPEAKER_00]: There was some version conflict and all that so I think we have to build. [SPEAKER_00]: The system with all the right."
+}
+{
+  "index": {
+    "_id": "5a6eaa64-31ca-4677-be84-82193fc555af",
+    "_index": "meeting_chunks"
+  }
+}
+{
+  "chunk_id": "5a6eaa64-31ca-4677-be84-82193fc555af",
+  "end_time_ms": 1316280,
+  "lang": "en",
+  "meeting_id": "131779af-8169-4eff-81ac-0637230eeaf2",
+  "speaker_label": "SPEAKER_01",
+  "start_time_ms": 1150990,
+  "text": "[SPEAKER_00]: You using the different versions of. [SPEAKER_00]: Library so when I included something for. [SPEAKER_00]: Milvers, yes, some other. [SPEAKER_00]: I think was failing because the. [SPEAKER_00]: There was some version conflict and all that so I think we have to build. [SPEAKER_00]: The system with all the right. [SPEAKER_00]: The versions which can interact with each other. [SPEAKER_00]: And then we can focus on accuracy. [SPEAKER_00]: For that part we would. [SPEAKER_00]: We would be just experimenting with different module. [SPEAKER_00]: The different. [SPEAKER_00]: Yeah, I mom. [SPEAKER_00]: Models and going from one. [SPEAKER_00]: Model to another won't be a big change. [SPEAKER_01]: So that's why please don't overcome it. [SPEAKER_01]: Keep things less. [SPEAKER_01]: Keep things minimal. [SPEAKER_01]: And then they'll be very clearly that these are the things that we anticipate will be able to do. [SPEAKER_01]: The remaining. [SPEAKER_03]: If time per much will be able to do it. [SPEAKER_03]: Yeah, be sure. [SPEAKER_03]: Thanks, be sure we'll will rework on these things based on your suggestions. [SPEAKER_02]: And from module level. [SPEAKER_02]: Understandings and. [SPEAKER_02]: And feedback on the designs that you prepare. [SPEAKER_02]: What will be the right frequency to connect with you? [SPEAKER_01]: I would say that at least initially. [SPEAKER_01]: Let's try and connect. [SPEAKER_01]: Every week or twice a week. [SPEAKER_01]: At least in here. [SPEAKER_02]: So that would help. [SPEAKER_01]: As far as I mean once the broad. [SPEAKER_01]: Infrastructure is in place or the broad architecture is in place once you guys have wrinkled out some of the initial. [SPEAKER_01]: Issues that come in any project after that since the modules are available since many things are known. [SPEAKER_01]: In this particular project then we can reduce the frequency. [SPEAKER_01]: But to start with at least for the next two weeks. [SPEAKER_01]: I would say that let's try to meet. [SPEAKER_01]: Why is every week? [SPEAKER_02]: What days and time work for you will set up. [SPEAKER_02]: Recurring calls and. [SPEAKER_01]: How about so one week into Sunday. [SPEAKER_01]: For a Saturday. [SPEAKER_01]: And second weekend do her Wednesday."
+}
+{
+  "index": {
+    "_id": "e39311f6-eaea-462b-ac4b-a6dc40f49c87",
+    "_index": "meeting_chunks"
+  }
+}
+{
+  "chunk_id": "e39311f6-eaea-462b-ac4b-a6dc40f49c87",
+  "end_time_ms": 1425200,
+  "lang": "en",
+  "meeting_id": "131779af-8169-4eff-81ac-0637230eeaf2",
+  "speaker_label": "SPEAKER_02",
+  "start_time_ms": 1298180,
+  "text": "[SPEAKER_01]: I would say that let's try to meet. [SPEAKER_01]: Why is every week? [SPEAKER_02]: What days and time work for you will set up. [SPEAKER_02]: Recurring calls and. [SPEAKER_01]: How about so one week into Sunday. [SPEAKER_01]: For a Saturday. [SPEAKER_01]: And second weekend do her Wednesday. [SPEAKER_01]: But I'm flexible because it is also a function of when you guys will have time to work upon. [SPEAKER_01]: So I am. [SPEAKER_02]: Mornings work for you. [SPEAKER_02]: Mornings like this. [SPEAKER_01]: Mornings well. [SPEAKER_02]: Yeah. [SPEAKER_01]: Okay. [SPEAKER_02]: 10 o'clock. [SPEAKER_02]: 10 o'clock. [SPEAKER_02]: 10 a.m. [SPEAKER_02]: Will do Sunday and Wednesday. [SPEAKER_02]: Sunday and Wednesday works for everybody. [SPEAKER_03]: Yes. [SPEAKER_03]: Yeah. [SPEAKER_02]: Yeah. [SPEAKER_03]: Okay. [SPEAKER_03]: Okay. [SPEAKER_02]: We'll set up a push and in case you're not available. [SPEAKER_02]: Let us know. [SPEAKER_02]: We'll shift. [SPEAKER_02]: What do you. [SPEAKER_02]: You're in there based on your availability. [SPEAKER_02]: Thanks a lot. [SPEAKER_02]: I mean this call has made a lot of difference in how we were thinking about the project because we were overwhelmed as well. [SPEAKER_02]: Thinking about so many modules, so many tech involved. [SPEAKER_02]: It's not just creating a accuracy model or image classification model kind of thing. [SPEAKER_02]: It's a lot more than that. [SPEAKER_02]: So. [SPEAKER_01]: I am telling you that this is a project that he has probably won from Oman and he's asking you to do the theory works. [SPEAKER_02]: Yeah, that's what he has mentioned is it. [SPEAKER_00]: Yeah. [SPEAKER_00]: And yeah, and then we mentioned that I think they they signed it. [SPEAKER_00]: They signed up contract in October or something and they have been still going back and forth on the charter and all that like what to do and. [SPEAKER_00]: Yeah. [SPEAKER_01]: So you know, this also tells you that even to execute these kinds of projects, how difficult it's very easy to say in theory blah, blah, blah will do this will do that and everything will happen when it really comes to designing and designing and executing these projects. [SPEAKER_01]: It's very difficult. [SPEAKER_01]: Difficult as in it is time consuming. [SPEAKER_03]: Yeah."
+}
+{
+  "index": {
+    "_id": "7d83d9d9-dbce-4647-a0e8-44b5382a5a0f",
+    "_index": "meeting_chunks"
+  }
+}
+{
+  "chunk_id": "7d83d9d9-dbce-4647-a0e8-44b5382a5a0f",
+  "end_time_ms": 1569620,
+  "lang": "en",
+  "meeting_id": "131779af-8169-4eff-81ac-0637230eeaf2",
+  "speaker_label": "SPEAKER_01",
+  "start_time_ms": 1403640,
+  "text": "[SPEAKER_01]: So you know, this also tells you that even to execute these kinds of projects, how difficult it's very easy to say in theory blah, blah, blah will do this will do that and everything will happen when it really comes to designing and designing and executing these projects. [SPEAKER_01]: It's very difficult. [SPEAKER_01]: Difficult as in it is time consuming. [SPEAKER_03]: Yeah. [SPEAKER_01]: And so expecting a group of people who are working part time on this and for you, it's just a capsule project. [SPEAKER_01]: It's not an actual project that you are working. [SPEAKER_01]: You should not take too much, you should not bite too much and then in the end, it should not become your response. [SPEAKER_03]: Yeah, make sense. [SPEAKER_02]: So a few more questions that does mentor and sponsor also connect or it is us we connect with both of you guys. [SPEAKER_03]: Can you hear us? [SPEAKER_05]: We lost you. [SPEAKER_01]: Yes, I am at a signal and I got sorry, I am at a junction and I lost the signal. Can you hear me now? [SPEAKER_03]: Yes, now. [SPEAKER_03]: So were you able to listen to the question that I asked? [SPEAKER_01]: Give me two minutes. [SPEAKER_01]: I am at a junction and the signal is very good. [SPEAKER_03]: Okay. [SPEAKER_03]: Okay. [SPEAKER_03]: No problem. [SPEAKER_03]: She walk. [SPEAKER_03]: Can you hear me now? [SPEAKER_03]: Yes, I can. [SPEAKER_02]: So what I was asking is does I mean will mentor and sponsor also connect with each other or it will be us. [SPEAKER_02]: We'll be connecting with both of you and I mean will you and but you will be connecting on this project is where not you'll be connecting with us. [SPEAKER_01]: So really talk about each other unless there are some significant issues to be handled in general. [SPEAKER_01]: The project is always driven with you guys."
+}
+{
+  "index": {
+    "_id": "137c7d3f-a960-4adf-b06f-ca769523d32e",
+    "_index": "meeting_chunks"
+  }
+}
+{
+  "chunk_id": "137c7d3f-a960-4adf-b06f-ca769523d32e",
+  "end_time_ms": 1687590,
+  "lang": "en",
+  "meeting_id": "131779af-8169-4eff-81ac-0637230eeaf2",
+  "speaker_label": "SPEAKER_02",
+  "start_time_ms": 1548420,
+  "text": "[SPEAKER_02]: We'll be connecting with both of you and I mean will you and but you will be connecting on this project is where not you'll be connecting with us. [SPEAKER_01]: So really talk about each other unless there are some significant issues to be handled in general. [SPEAKER_01]: The project is always driven with you guys. [SPEAKER_01]: And so what it means that in my capacity, I will be helping you figure out things designing the solution and then you will be guessing everything with the sponsor later on. [SPEAKER_01]: Only in their case it seemed that you mentor or the sponsor have become you know, they are very unreasonable in their approach. [SPEAKER_01]: At that point of a time, a discussion needs to happen, but that's very, very rare. [SPEAKER_03]: Okay. [SPEAKER_03]: Yeah, make sense. [UNKNOWN]: Yeah. [SPEAKER_03]: You wouldn't have. [SPEAKER_02]: Okay. [SPEAKER_02]: So till we meet next few short we are planning to do is we are already setting up an infrastructure using Docker on our local machines will dockerize all the tools that we will need. [SPEAKER_02]: We'll share that Docker image with everyone so that every one can have an environment working on their own machines. [SPEAKER_02]: The second part is that one of us is designing the data pipeline architecture. [SPEAKER_02]: One of us will be working on downloading the data from different websites that were any as just to do. [SPEAKER_02]: One of us will be doing the NLP part of it. [SPEAKER_02]: Yeah. [SPEAKER_02]: And these are four major components that we have picked as of now. [SPEAKER_02]: Right. [SPEAKER_02]: Does that sound right initial plan to start with? [SPEAKER_01]: It sounds right. [SPEAKER_01]: Just one question. [SPEAKER_01]: At this point of time, I feel that you might not. [SPEAKER_01]: Add it outside. [SPEAKER_01]: You might know all of the libraries and all of the. [SPEAKER_03]: You. [SPEAKER_03]: You your voice broke again. [SPEAKER_03]: This better now. [SPEAKER_03]: Yeah, better."
+}
+{
+  "index": {
+    "_id": "a834c7be-7351-48fa-9882-94b5f76e718e",
+    "_index": "meeting_chunks"
+  }
+}
+{
+  "chunk_id": "a834c7be-7351-48fa-9882-94b5f76e718e",
+  "end_time_ms": 1779810,
+  "lang": "en",
+  "meeting_id": "131779af-8169-4eff-81ac-0637230eeaf2",
+  "speaker_label": "SPEAKER_01",
+  "start_time_ms": 1654490,
+  "text": "[SPEAKER_02]: Does that sound right initial plan to start with? [SPEAKER_01]: It sounds right. [SPEAKER_01]: Just one question. [SPEAKER_01]: At this point of time, I feel that you might not. [SPEAKER_01]: Add it outside. [SPEAKER_01]: You might know all of the libraries and all of the. [SPEAKER_03]: You. [SPEAKER_03]: You your voice broke again. [SPEAKER_03]: This better now. [SPEAKER_03]: Yeah, better. [SPEAKER_01]: So what I'm saying is that the only thing is that at this point of time, you might not have a perfect knowledge of all of the libraries that you are working with. [SPEAKER_01]: So whatever docker image you are creating, if it flexible enough that later on if you need to add the libraries, you should be able to do that or change some specific libraries. [SPEAKER_01]: You should be able to work with that. [SPEAKER_01]: Second suggestion. [SPEAKER_01]: Because each one of you are going to work on separate modules or separate components ensure that the docker image is generated by one person and that docker image works on everybody else's mission. [SPEAKER_02]: Yeah, that's what we're planning. [SPEAKER_01]: Even getting that to work, I believe is at least a week's time. [SPEAKER_02]: Okay. [SPEAKER_01]: So once you get that part, then we can start working on different things. [SPEAKER_02]: Okay, so we'll do one thing. [SPEAKER_02]: Push that we will list down all the software and the libraries that we are thinking will be required for the first cut of the docker image with you share your thoughts on what else will be needed and if we are going south on anything related to the infrastructure. [SPEAKER_02]: That would help us. [SPEAKER_02]: Right. [SPEAKER_02]: So we'll share it with you before the next call that we have at least the components that we are thinking of adding as part of the docker image."
+}
+{
+  "index": {
+    "_id": "f3462ce9-1832-4580-a9d0-9954bd2136f7",
+    "_index": "meeting_chunks"
+  }
+}
+{
+  "chunk_id": "f3462ce9-1832-4580-a9d0-9954bd2136f7",
+  "end_time_ms": 1849220,
+  "lang": "en",
+  "meeting_id": "131779af-8169-4eff-81ac-0637230eeaf2",
+  "speaker_label": "SPEAKER_01",
+  "start_time_ms": 1750390,
+  "text": "[SPEAKER_02]: Push that we will list down all the software and the libraries that we are thinking will be required for the first cut of the docker image with you share your thoughts on what else will be needed and if we are going south on anything related to the infrastructure. [SPEAKER_02]: That would help us. [SPEAKER_02]: Right. [SPEAKER_02]: So we'll share it with you before the next call that we have at least the components that we are thinking of adding as part of the docker image. [SPEAKER_01]: And this one last thing that I would like to mention is personally see you guys are not going to learn much in terms of analytics from let's say reading PDF files for reading board documents basically leading documents. [SPEAKER_01]: So if I were you to maximize your learning strategically, I would devote very less time on document reading in other words, not to perfect document. [SPEAKER_01]: Your learning would come much, much more as you are working on the AI components as you're working on the elastic search and other search components and you're learning what we far greater. [SPEAKER_01]: If you focus on the nuances of vector databases and how they interact with things in real life in the end, it's an analytics project for you. [SPEAKER_01]: So if I were you, I would strategically spend more time and learning effort into those. [SPEAKER_01]: The other things such as you know connecting staff for trying to get a number of documents working together, I would spend less time."
+}
+{
+  "index": {
+    "_id": "c72f4f75-6bce-43be-8252-e71123c87552",
+    "_index": "meeting_chunks"
+  }
+}
+{
+  "chunk_id": "c72f4f75-6bce-43be-8252-e71123c87552",
+  "end_time_ms": 1960140,
+  "lang": "en",
+  "meeting_id": "131779af-8169-4eff-81ac-0637230eeaf2",
+  "speaker_label": "SPEAKER_01",
+  "start_time_ms": 1835820,
+  "text": "[SPEAKER_01]: So if I were you, I would strategically spend more time and learning effort into those. [SPEAKER_01]: The other things such as you know connecting staff for trying to get a number of documents working together, I would spend less time. [SPEAKER_02]: Okay, got your point. So initially we should not spend a lot of time in downloading documents and all those things if we have a limited set of documents also we can start with it and then later on if required to increase at least to a specific number of a percentage of accuracy we can add on more documents. [SPEAKER_02]: If I'm getting it right right okay make sense yeah will at least get to two documents per type that is requested and then we'll go with that. [SPEAKER_01]: Exactly so your focus should be more on search summarization and meeting intelligence. [SPEAKER_03]: Okay, yeah any other suggestion that yeah. [SPEAKER_03]: For now that's a handful. [SPEAKER_00]: Yeah, yeah. [SPEAKER_01]: Yeah, basically and take your time with Docker image it will take time you will see. [SPEAKER_02]: Okay, okay just start to curiosity when you say libraries the set of libraries might be wrong what kind of libraries are we talking about right now. [SPEAKER_01]: It's mostly Python right Python libraries so my impression is that you want to use Python and docker yes we are yeah and I mean even in a Docker image let's say if you have different types of libraries and ask Christian was saying when you work with different versions of the same libraries you see that sometimes compatibility issues. [SPEAKER_01]: Yes, so the entire idea for Docker images that once I share the image with anybody in theory it should work on anybody's."
+}
+{
+  "index": {
+    "_id": "8f022f14-43b2-4714-beb8-a9f3d329501a",
+    "_index": "meeting_chunks"
+  }
+}
+{
+  "chunk_id": "8f022f14-43b2-4714-beb8-a9f3d329501a",
+  "end_time_ms": 2044400,
+  "lang": "en",
+  "meeting_id": "131779af-8169-4eff-81ac-0637230eeaf2",
+  "speaker_label": "SPEAKER_01",
+  "start_time_ms": 1932240,
+  "text": "[SPEAKER_01]: It's mostly Python right Python libraries so my impression is that you want to use Python and docker yes we are yeah and I mean even in a Docker image let's say if you have different types of libraries and ask Christian was saying when you work with different versions of the same libraries you see that sometimes compatibility issues. [SPEAKER_01]: Yes, so the entire idea for Docker images that once I share the image with anybody in theory it should work on anybody's. [SPEAKER_01]: Yes, respective machine but in practice there are two issues one where you are creating the other image getting all of the different libraries and their versions to talk to each other is one thing and second when you share it with people on the respective machines sometimes issues can come up. [SPEAKER_01]: Okay, so sometimes it could be as simple as let's say you are trying to use pandas for example and pandas. [SPEAKER_01]: To deal with databases requires sequel all came as a package sequel all came is known to behave differently and to respond differently to different versions of pandas so when you are trying to and it all of these pieces together you will see that sometimes incompatibilities will arise and especially when you work with vision tools sorry vision libraries especially when you work with. [SPEAKER_01]: The last search another search libraries these incompatibilities sometimes come. [SPEAKER_01]: I mean come into picture very very frequently so the point is that do not try to crystallize everything at this point start with a big. [SPEAKER_01]: Docker image don't try to be fully exhaustive and then have the image enough so that you can start building your solution."
+}
+{
+  "index": {
+    "_id": "9b17867c-a1a5-4247-9514-9e9066f69dc5",
+    "_index": "meeting_chunks"
+  }
+}
+{
+  "chunk_id": "9b17867c-a1a5-4247-9514-9e9066f69dc5",
+  "end_time_ms": 2137950,
+  "lang": "en",
+  "meeting_id": "131779af-8169-4eff-81ac-0637230eeaf2",
+  "speaker_label": "SPEAKER_02",
+  "start_time_ms": 2023430,
+  "text": "[SPEAKER_01]: I mean come into picture very very frequently so the point is that do not try to crystallize everything at this point start with a big. [SPEAKER_01]: Docker image don't try to be fully exhaustive and then have the image enough so that you can start building your solution. [SPEAKER_02]: Okay yeah we will start with minimal but we will keep it flexible to be updated later on as required exactly so later on you can add more libraries and at that point of time if you see that something is not working you can go back and work with solution. [SPEAKER_00]: Okay yeah yeah we will need to start with the version of python I think yeah so like yeah 3.10 or 1 1 or 1 2. [SPEAKER_00]: And then this idea. [SPEAKER_02]: Glad to have you as our mentor fish. [SPEAKER_02]: At least we are having a little more clue on what we are into. [SPEAKER_01]: Not at all I am very happy to work with you guys so that's why when he went ask me that there is a second project the first thing I asked him is who are the people. [SPEAKER_01]: And when I saw you guys as the people I was very happy to work with you so. [SPEAKER_02]: Thank you so much. [SPEAKER_00]: Thank you Piers. [SPEAKER_02]: Thank you Piers. [SPEAKER_02]: Looking forward for our next call we'll have something more to talk about. [SPEAKER_02]: And in the meantime if you can just go through the charter that would be very helpful. [SPEAKER_01]: That's exactly what I was going to say that I will go through the charter I will respond to you. [SPEAKER_01]: So my tomorrow is slightly busy because I have a class in the morning and then I'm traveling to India in the evening so expect maybe by tomorrow night or Tuesday."
+}
+{
+  "index": {
+    "_id": "ddddc76e-bacb-4ce6-8dd3-2dff9c4e2d43",
+    "_index": "meeting_chunks"
+  }
+}
+{
+  "chunk_id": "ddddc76e-bacb-4ce6-8dd3-2dff9c4e2d43",
+  "end_time_ms": 2251820,
+  "lang": "en",
+  "meeting_id": "131779af-8169-4eff-81ac-0637230eeaf2",
+  "speaker_label": "SPEAKER_01",
+  "start_time_ms": 2122890,
+  "text": "[SPEAKER_01]: That's exactly what I was going to say that I will go through the charter I will respond to you. [SPEAKER_01]: So my tomorrow is slightly busy because I have a class in the morning and then I'm traveling to India in the evening so expect maybe by tomorrow night or Tuesday. [SPEAKER_01]: I will reply back with the charter and I will not give small suggestions we will ignore if there is anything major that I think should be changed I will mention only that small things here. [SPEAKER_02]: Okay sure I will do one thing I'll share a copy of it on your email as well because your Gmail ID is what we have I'm not sure if. [SPEAKER_01]: I will share it in that as well. [SPEAKER_03]: It says student for you. [SPEAKER_01]: Yeah you don't know I was a student at I. [SPEAKER_02]: So I did not know that I was a student. [SPEAKER_01]: Yeah I'm those guys never bothered to upgrade me as a faculty so I'm still a student for which program you completed with I. [SPEAKER_01]: I actually never completed any program at I. [SPEAKER_01]: So the way it happened was that I had applied for a PhD program elsewhere. [SPEAKER_01]: And the no I had applied for MBA programs in the US and can't really. [SPEAKER_01]: And says that when you share your GMAT score it also goes to ISB. [SPEAKER_01]: So one of the faculty members at ISB contacted me and said that they are offering they are launching a PhD program at ISB. [SPEAKER_01]: And if you're interested do let us know. [SPEAKER_01]: So I wasn't sure what what happens in PhD to be very honest but I said that let's try it out for a couple of years we'll see what happens. [SPEAKER_01]: And so that's how I joined the FPM program the PhD program."
+}
+{
+  "index": {
+    "_id": "883acb9b-e161-4104-b0ae-53c8a3bc4d4b",
+    "_index": "meeting_chunks"
+  }
+}
+{
+  "chunk_id": "883acb9b-e161-4104-b0ae-53c8a3bc4d4b",
+  "end_time_ms": 2324750,
+  "lang": "en",
+  "meeting_id": "131779af-8169-4eff-81ac-0637230eeaf2",
+  "speaker_label": "SPEAKER_02",
+  "start_time_ms": 2240040,
+  "text": "[SPEAKER_01]: So I wasn't sure what what happens in PhD to be very honest but I said that let's try it out for a couple of years we'll see what happens. [SPEAKER_01]: And so that's how I joined the FPM program the PhD program. [SPEAKER_01]: And then my year in program there was another faculty from London with this school who was visiting ISB. [SPEAKER_01]: And I was just discussing my ideas with that person and he said that why don't you come and teach Python and data analytics to our faculty at LBS. [SPEAKER_01]: So I went there and that that's how in my second session they offered me to do a PhD from LBS. [SPEAKER_01]: So I went to LBS but as a result of that I was never able to finish my PhD from ISB. [SPEAKER_03]: Okay. [SPEAKER_03]: Nice. [SPEAKER_01]: So I have never gotten any degree from ISB but I have had a very very long. [SPEAKER_02]: You're still yeah still I student. [SPEAKER_01]: Yeah only a student who does not pay who receives money. [SPEAKER_02]: A dream come true. [SPEAKER_02]: Awesome. [SPEAKER_02]: All right. [SPEAKER_02]: You have an easy push. [SPEAKER_02]: Thank you very much. [SPEAKER_02]: Yeah. [SPEAKER_02]: One of you is there. [SPEAKER_02]: Bye bye. [SPEAKER_05]: Thank you. [SPEAKER_02]: Thank you. [SPEAKER_03]: Thank you. [SPEAKER_03]: Bye. [SPEAKER_00]: Thank you, Pipee. [SPEAKER_00]: Thank you."
+}

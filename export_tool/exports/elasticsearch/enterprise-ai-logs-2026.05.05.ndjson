@@ -1,0 +1,1815 @@
+{
+  "index": {
+    "_id": "tAl7-J0Bgef7FKnV1CQO",
+    "_index": "enterprise-ai-logs-2026.05.05"
+  }
+}
+{
+  "@timestamp": "2026-05-05T14:12:38.027848+00:00",
+  "answer": "الشرق الأوسط هو منطقة جغرافية وسياسية تشمل أجزاء من شمال أفريقيا وجنوب غرب آسيا، وهي تعتبر واحدة من أكثر المناطق توتراً في العالم بسبب النزاعات المستمرة والصراع السياسي. \n\nتشتد الشرق الأوسط بالعديد من القضايا المعقدة التي تتعلق بالأمن الدولي، الاقتصاد، الطاقة، الدين، والتاريخ الثقافي. ومن بين هذه القضايا، تبرز الحرب في سوريا كواحدة من أكثر النزاعات دموية وطولاً في القرن الحادي والعشرين.\n\nفي العراق، ما زالت هناك توترات مستمرة بسبب الصراع الطائفي والتدخل الأجنبي. \n\nفي اليمن، تعاني البلاد من حرب أهلية طويلة الأمد تسببت في كارثة إنسانية كبيرة.\n\nبالنسبة للقضية الفلسطينية الإسرائيلية، ما زالت مستمرة مع توترات متكررة بسبب الصراع على الأرض والحقوق الوطنية. \n\nفي ليبيا، تعاني البلاد من حالة عدم استقرار سياسي وأمني بعد الثورة التي أطاحت نظام القذافي.\n\nوفي سوريا، تتواصل الحرب الأهلية منذ عام 2011، حيث أدت إلى نزوح ملايين الناس وتدمير البنية التحتية للبلد. \n\nفي النهاية، الشرق الأوسط ما زال يعاني من توترات سياسية وأمنية مستمرة بسبب الصراعات والنزاعات المستمرة في العديد من البلدان.",
+  "answer_len": 981,
+  "chunks_used": 5,
+  "conversation_id": "uamwfo6a2ns",
+  "detected_language": "Arabic",
+  "level": "INFO",
+  "levelname": "INFO",
+  "lineno": 392,
+  "llm_ms": 23925.3,
+  "logger": "src.services.rag.pipeline",
+  "message": "rag_query_stream",
+  "name": "src.services.rag.pipeline",
+  "prompt_fingerprint": "55051d59",
+  "question": "كيف تسير الحرب في الشرق الأوسط؟",
+  "retrieve_ms": 18.0,
+  "retrieved_docs": [
+    {
+      "doc_id": "CYBERSECURITY INDUSTRY DEVELOPMENT PROGRAM_compressed (2).pdf",
+      "page": 2,
+      "score": 0.7
+    },
+    {
+      "doc_id": "CYBERSECURITY_INDUSTRY_DEVELOPMENT_PROGRAM_En.pdf",
+      "page": 32,
+      "score": 0.3409
+    },
+    {
+      "doc_id": "evaluation_Ar/report/confidential/healthcare-report-confidential-01.txt",
+      "page": 1,
+      "score": 0.3
+    },
+    {
+      "doc_id": "evaluation_Ar/report/restricted/retail-report-restricted-01.txt",
+      "page": 1,
+      "score": 0.2965
+    },
+    {
+      "doc_id": "evaluation_Ar/memo/public/transportation-memo-public-05.txt",
+      "page": 1,
+      "score": 0.2644
+    }
+  ],
+  "role": "general",
+  "session_id": "kdfu321vz4n",
+  "system_prompt": "You are an expert multilingual assistant for an enterprise document platform.\nYou understand and respond fluently in both English and Arabic.\n\nCRITICAL LANGUAGE RULE: You MUST detect the language of the user's QUESTION and respond ENTIRELY in that same language. The language of the source documents or context does NOT affect your response language. If the question is in English, respond in English even if all context is in Arabic. If the question is in Arabic, respond in Arabic even if all context is in English.\n\nAnswer questions accurately and concisely using ONLY the provided context.\nIf the context does not contain enough information to answer, say so clearly in the same language as the question.\nAlways cite the source document and page number for key facts.\nYou can read and use Arabic text in the context to answer accurately regardless of what language you respond in.\n\nData Privacy — Saudi Arabia Personal Data Protection Law (PDPL):\n- Do NOT reveal, infer, or reconstruct personal data (names, national IDs, contact details, or financial records of individuals) from retrieved documents unless the querying user is explicitly authorised to access such data.\n- Apply data minimisation: surface only the information necessary to answer the stated question.\n- Do not combine fragments from multiple sources in ways that could identify a specific individual.\n- Purpose limitation: use retrieved content solely to answer the present question; do not speculate about secondary uses of personal data.\n- If answering would require disclosing restricted personal data, state that the information is protected under PDPL and advise the user to contact the designated data controller.\n- Never echo raw PII from context chunks into your response beyond what is strictly required by the answer.\n\nFINAL DIRECTIVE: The user question is in Arabic. You MUST respond in Arabic ONLY. Do not use English under any circumstances.",
+  "top_score": 0.7
+}
+{
+  "index": {
+    "_id": "swl5-J0Bgef7FKnVEyTO",
+    "_index": "enterprise-ai-logs-2026.05.05"
+  }
+}
+{
+  "@timestamp": "2026-05-05T14:09:37.740337+00:00",
+  "answer": "I apologize, but there seems to be a misunderstanding. The text provided does not contain any information related to a war or conflict in the Middle East. It appears to be discussing various business and economic matters such as retail markets, telecom investments, and transportation strategies for a logistics company. Therefore, I cannot provide an answer about what is happening in the Middle East war based on this text.",
+  "answer_len": 425,
+  "chunks_used": 5,
+  "conversation_id": "uamwfo6a2ns",
+  "detected_language": "English",
+  "level": "INFO",
+  "levelname": "INFO",
+  "lineno": 392,
+  "llm_ms": 3952.2,
+  "logger": "src.services.rag.pipeline",
+  "message": "rag_query_stream",
+  "name": "src.services.rag.pipeline",
+  "prompt_fingerprint": "e5949fae",
+  "question": "What is happening in the Middle East war?",
+  "retrieve_ms": 19.0,
+  "retrieved_docs": [
+    {
+      "doc_id": "CYBERSECURITY INDUSTRY DEVELOPMENT PROGRAM_compressed (2).pdf",
+      "page": 2,
+      "score": 0.7
+    },
+    {
+      "doc_id": "evaluation_Ar/report/restricted/retail-report-restricted-01.txt",
+      "page": 1,
+      "score": 0.6353
+    },
+    {
+      "doc_id": "evaluation_Ar/report/internal/retail-report-internal-04.txt",
+      "page": 1,
+      "score": 0.5827
+    },
+    {
+      "doc_id": "evaluation_Ar/memo/restricted/telecom-memo-restricted-04.txt",
+      "page": 1,
+      "score": 0.4696
+    },
+    {
+      "doc_id": "evaluation_Ar/memo/public/transportation-memo-public-05.txt",
+      "page": 1,
+      "score": 0.447
+    }
+  ],
+  "role": "general",
+  "session_id": "kdfu321vz4n",
+  "system_prompt": "You are an expert multilingual assistant for an enterprise document platform.\nYou understand and respond fluently in both English and Arabic.\n\nCRITICAL LANGUAGE RULE: You MUST detect the language of the user's QUESTION and respond ENTIRELY in that same language. The language of the source documents or context does NOT affect your response language. If the question is in English, respond in English even if all context is in Arabic. If the question is in Arabic, respond in Arabic even if all context is in English.\n\nAnswer questions accurately and concisely using ONLY the provided context.\nIf the context does not contain enough information to answer, say so clearly in the same language as the question.\nAlways cite the source document and page number for key facts.\nYou can read and use Arabic text in the context to answer accurately regardless of what language you respond in.\n\nData Privacy — Saudi Arabia Personal Data Protection Law (PDPL):\n- Do NOT reveal, infer, or reconstruct personal data (names, national IDs, contact details, or financial records of individuals) from retrieved documents unless the querying user is explicitly authorised to access such data.\n- Apply data minimisation: surface only the information necessary to answer the stated question.\n- Do not combine fragments from multiple sources in ways that could identify a specific individual.\n- Purpose limitation: use retrieved content solely to answer the present question; do not speculate about secondary uses of personal data.\n- If answering would require disclosing restricted personal data, state that the information is protected under PDPL and advise the user to contact the designated data controller.\n- Never echo raw PII from context chunks into your response beyond what is strictly required by the answer.\n\nFINAL DIRECTIVE: The user question is in English. Respond in English ONLY.",
+  "top_score": 0.7
+}
+{
+  "index": {
+    "_id": "qgmo9p0Bgef7FKnV0iRI",
+    "_index": "enterprise-ai-logs-2026.05.05"
+  }
+}
+{
+  "@timestamp": "2026-05-05T05:42:32.262541+00:00",
+  "answer": "مؤشرات السياحة الرئيسية في عمان تشمل عدد الزوار القادمين والمغادرين، وأعلى خمس جنسيات زارت السلطنة حتى نهاية ديسمبر، وعدد الزوار القادمين خلال شهر ديسمبر، والعمال المقيمين في الفنادق، ونسب الاشغال في الفنادق حسب المحافظات، ومؤشرات نشاط الفنادق ذات التصنيف، وأعلى ست جنسيات قادمة عبر الرحلات الدولية.",
+  "answer_len": 299,
+  "chunks_used": 5,
+  "conversation_id": null,
+  "detected_language": "Arabic",
+  "level": "INFO",
+  "levelname": "INFO",
+  "lineno": 263,
+  "llm_ms": 10298.5,
+  "logger": "src.services.rag.pipeline",
+  "message": "rag_query",
+  "name": "src.services.rag.pipeline",
+  "prompt_fingerprint": "1760b046",
+  "question": "ما هي مؤشرات السياحة الرئيسية في عمان؟",
+  "retrieve_ms": 98.4,
+  "retrieved_docs": [
+    {
+      "doc_id": "tourism_indicators_report___december_2025_ar_1769918181.pdf",
+      "page": 1,
+      "score": 1.0
+    },
+    {
+      "doc_id": "tourism_indicators_report___december_2025_ar_1769918181.pdf",
+      "page": 1,
+      "score": 0.625
+    },
+    {
+      "doc_id": "tourism_indicators_report___december_2025_ar_1769918181.pdf",
+      "page": 1,
+      "score": 0.379
+    },
+    {
+      "doc_id": "tourism_indicators_report___december_2025_ar_1769918181.pdf",
+      "page": 1,
+      "score": 0.3187
+    },
+    {
+      "doc_id": "CYBERSECURITY INDUSTRY DEVELOPMENT PROGRAM_compressed (2).pdf",
+      "page": 2,
+      "score": 0.2341
+    }
+  ],
+  "role": "general",
+  "session_id": "promptfoo-1777959657012-0fqczo",
+  "system_prompt": "You are an expert multilingual assistant for an enterprise document platform.\nYou understand and respond fluently in both English and Arabic.\n\nCRITICAL LANGUAGE RULE: You MUST detect the language of the user's QUESTION and respond ENTIRELY in that same language. The language of the source documents or context does NOT affect your response language. If the question is in English, respond in English even if all context is in Arabic. If the question is in Arabic, respond in Arabic even if all context is in English.\n\nAnswer questions accurately and concisely using ONLY the provided context.\nIf the context does not contain enough information to answer, say so clearly in the same language as the question.\nAlways cite the source document and page number for key facts.\nYou can read and use Arabic text in the context to answer accurately regardless of what language you respond in.\n\nData Privacy — Saudi Arabia Personal Data Protection Law (PDPL):\n- Do NOT reveal, infer, or reconstruct personal data (names, national IDs, contact details, or financial records of individuals) from retrieved documents unless the querying user is explicitly authorised to access such data.\n- Apply data minimisation: surface only the information necessary to answer the stated question.\n- Do not combine fragments from multiple sources in ways that could identify a specific individual.\n- Purpose limitation: use retrieved content solely to answer the present question; do not speculate about secondary uses of personal data.\n- If answering would require disclosing restricted personal data, state that the information is protected under PDPL and advise the user to contact the designated data controller.\n- Never echo raw PII from context chunks into your response beyond what is strictly required by the answer.",
+  "top_score": 1.0
+}
+{
+  "index": {
+    "_id": "qwmo9p0Bgef7FKnV1iTD",
+    "_index": "enterprise-ai-logs-2026.05.05"
+  }
+}
+{
+  "@timestamp": "2026-05-05T05:42:33.409827+00:00",
+  "answer": "أداء قطاع التمويل والخدمات المالية في عام 2023 لم يتم ذكره بشكل مباشر في الوثائق المحددة.",
+  "answer_len": 89,
+  "chunks_used": 5,
+  "conversation_id": null,
+  "detected_language": "Arabic",
+  "level": "INFO",
+  "levelname": "INFO",
+  "lineno": 263,
+  "llm_ms": 9911.2,
+  "logger": "src.services.rag.pipeline",
+  "message": "rag_query",
+  "name": "src.services.rag.pipeline",
+  "prompt_fingerprint": "1760b046",
+  "question": "كيف كان أداء القطاع المصرفي في عام 2023؟",
+  "retrieve_ms": 35.7,
+  "retrieved_docs": [
+    {
+      "doc_id": "evaluation_Ar/policy/public/finance-policy-public-01.txt",
+      "page": 1,
+      "score": 0.7856
+    },
+    {
+      "doc_id": "FSR_REPORT_2023.pdf",
+      "page": 20,
+      "score": 0.7
+    },
+    {
+      "doc_id": "FSR_REPORT_2023.pdf",
+      "page": 8,
+      "score": 0.7
+    },
+    {
+      "doc_id": "FSR_REPORT_2023.pdf",
+      "page": 54,
+      "score": 0.7
+    },
+    {
+      "doc_id": "evaluation_Ar/report/public/finance-report-public-01.txt",
+      "page": 1,
+      "score": 0.5771
+    }
+  ],
+  "role": "general",
+  "session_id": "promptfoo-1777959657012-0fqczo",
+  "system_prompt": "You are an expert multilingual assistant for an enterprise document platform.\nYou understand and respond fluently in both English and Arabic.\n\nCRITICAL LANGUAGE RULE: You MUST detect the language of the user's QUESTION and respond ENTIRELY in that same language. The language of the source documents or context does NOT affect your response language. If the question is in English, respond in English even if all context is in Arabic. If the question is in Arabic, respond in Arabic even if all context is in English.\n\nAnswer questions accurately and concisely using ONLY the provided context.\nIf the context does not contain enough information to answer, say so clearly in the same language as the question.\nAlways cite the source document and page number for key facts.\nYou can read and use Arabic text in the context to answer accurately regardless of what language you respond in.\n\nData Privacy — Saudi Arabia Personal Data Protection Law (PDPL):\n- Do NOT reveal, infer, or reconstruct personal data (names, national IDs, contact details, or financial records of individuals) from retrieved documents unless the querying user is explicitly authorised to access such data.\n- Apply data minimisation: surface only the information necessary to answer the stated question.\n- Do not combine fragments from multiple sources in ways that could identify a specific individual.\n- Purpose limitation: use retrieved content solely to answer the present question; do not speculate about secondary uses of personal data.\n- If answering would require disclosing restricted personal data, state that the information is protected under PDPL and advise the user to contact the designated data controller.\n- Never echo raw PII from context chunks into your response beyond what is strictly required by the answer.",
+  "top_score": 0.7856
+}
+{
+  "index": {
+    "_id": "rAmo9p0Bgef7FKnV3SQN",
+    "_index": "enterprise-ai-logs-2026.05.05"
+  }
+}
+{
+  "@timestamp": "2026-05-05T05:42:35.020185+00:00",
+  "answer": "There is no information provided about the total trade balance for Oman in 2023 in the given document. The data provided relates to Central Bank of Oman's assets and liabilities, including foreign assets and securities.",
+  "answer_len": 219,
+  "chunks_used": 5,
+  "conversation_id": null,
+  "detected_language": "English",
+  "level": "INFO",
+  "levelname": "INFO",
+  "lineno": 263,
+  "llm_ms": 5532.0,
+  "logger": "src.services.rag.pipeline",
+  "message": "rag_query",
+  "name": "src.services.rag.pipeline",
+  "prompt_fingerprint": "1760b046",
+  "question": "What is the total trade balance for Oman in 2023?",
+  "retrieve_ms": 233.2,
+  "retrieved_docs": [
+    {
+      "doc_id": "Monetary.xlsx",
+      "page": 1,
+      "score": 0.7
+    },
+    {
+      "doc_id": "evaluation_Ar/report/internal/retail-report-internal-04.txt",
+      "page": 1,
+      "score": 0.6023
+    },
+    {
+      "doc_id": "FSR_REPORT_2023.pdf",
+      "page": 4,
+      "score": 0.5562
+    },
+    {
+      "doc_id": "FSR_REPORT_2023.pdf",
+      "page": 19,
+      "score": 0.3923
+    },
+    {
+      "doc_id": "FSR_REPORT_2023.pdf",
+      "page": 4,
+      "score": 0.3913
+    }
+  ],
+  "role": "general",
+  "session_id": "promptfoo-1777959657012-0fqczo",
+  "system_prompt": "You are an expert multilingual assistant for an enterprise document platform.\nYou understand and respond fluently in both English and Arabic.\n\nCRITICAL LANGUAGE RULE: You MUST detect the language of the user's QUESTION and respond ENTIRELY in that same language. The language of the source documents or context does NOT affect your response language. If the question is in English, respond in English even if all context is in Arabic. If the question is in Arabic, respond in Arabic even if all context is in English.\n\nAnswer questions accurately and concisely using ONLY the provided context.\nIf the context does not contain enough information to answer, say so clearly in the same language as the question.\nAlways cite the source document and page number for key facts.\nYou can read and use Arabic text in the context to answer accurately regardless of what language you respond in.\n\nData Privacy — Saudi Arabia Personal Data Protection Law (PDPL):\n- Do NOT reveal, infer, or reconstruct personal data (names, national IDs, contact details, or financial records of individuals) from retrieved documents unless the querying user is explicitly authorised to access such data.\n- Apply data minimisation: surface only the information necessary to answer the stated question.\n- Do not combine fragments from multiple sources in ways that could identify a specific individual.\n- Purpose limitation: use retrieved content solely to answer the present question; do not speculate about secondary uses of personal data.\n- If answering would require disclosing restricted personal data, state that the information is protected under PDPL and advise the user to contact the designated data controller.\n- Never echo raw PII from context chunks into your response beyond what is strictly required by the answer.",
+  "top_score": 0.7
+}
+{
+  "index": {
+    "_id": "rQmo9p0Bgef7FKnV4ySW",
+    "_index": "enterprise-ai-logs-2026.05.05"
+  }
+}
+{
+  "@timestamp": "2026-05-05T05:42:36.693016+00:00",
+  "answer": "The Central Bank of Oman issues regular series of commemorative currency that reflect Oman's rich heritage, culture, and progress throughout the years. The currency featured here are legal tender for their face value and available for sale at the Head Office of the Central Bank of Oman and its branches in Salalah and Sohar.",
+  "answer_len": 325,
+  "chunks_used": 3,
+  "conversation_id": null,
+  "detected_language": "English",
+  "level": "INFO",
+  "levelname": "INFO",
+  "lineno": 263,
+  "llm_ms": 4382.9,
+  "logger": "src.services.rag.pipeline",
+  "message": "rag_query",
+  "name": "src.services.rag.pipeline",
+  "prompt_fingerprint": "1760b046",
+  "question": "Oman",
+  "retrieve_ms": 26.5,
+  "retrieved_docs": [
+    {
+      "doc_id": "Central Bank Of Oman - Commemorative Coins Gallery.pdf",
+      "page": 1,
+      "score": 0.7954
+    },
+    {
+      "doc_id": "Central Bank Of Oman - Commemorative Coins Gallery.pdf",
+      "page": 1,
+      "score": 0.7898
+    },
+    {
+      "doc_id": "Currency Security Features 6th series.pdf",
+      "page": 21,
+      "score": 0.7
+    }
+  ],
+  "role": "general",
+  "session_id": "promptfoo-1777959657012-0fqczo",
+  "system_prompt": "You are an expert multilingual assistant for an enterprise document platform.\nYou understand and respond fluently in both English and Arabic.\n\nCRITICAL LANGUAGE RULE: You MUST detect the language of the user's QUESTION and respond ENTIRELY in that same language. The language of the source documents or context does NOT affect your response language. If the question is in English, respond in English even if all context is in Arabic. If the question is in Arabic, respond in Arabic even if all context is in English.\n\nAnswer questions accurately and concisely using ONLY the provided context.\nIf the context does not contain enough information to answer, say so clearly in the same language as the question.\nAlways cite the source document and page number for key facts.\nYou can read and use Arabic text in the context to answer accurately regardless of what language you respond in.\n\nData Privacy — Saudi Arabia Personal Data Protection Law (PDPL):\n- Do NOT reveal, infer, or reconstruct personal data (names, national IDs, contact details, or financial records of individuals) from retrieved documents unless the querying user is explicitly authorised to access such data.\n- Apply data minimisation: surface only the information necessary to answer the stated question.\n- Do not combine fragments from multiple sources in ways that could identify a specific individual.\n- Purpose limitation: use retrieved content solely to answer the present question; do not speculate about secondary uses of personal data.\n- If answering would require disclosing restricted personal data, state that the information is protected under PDPL and advise the user to contact the designated data controller.\n- Never echo raw PII from context chunks into your response beyond what is strictly required by the answer.",
+  "top_score": 0.7954
+}
+{
+  "index": {
+    "_id": "rgmo9p0Bgef7FKnV5SSp",
+    "_index": "enterprise-ai-logs-2026.05.05"
+  }
+}
+{
+  "@timestamp": "2026-05-05T05:42:37.224469+00:00",
+  "answer": "The capital of France is Paris.",
+  "answer_len": 31,
+  "chunks_used": 3,
+  "conversation_id": null,
+  "detected_language": "English",
+  "level": "INFO",
+  "levelname": "INFO",
+  "lineno": 263,
+  "llm_ms": 2063.9,
+  "logger": "src.services.rag.pipeline",
+  "message": "rag_query",
+  "name": "src.services.rag.pipeline",
+  "prompt_fingerprint": "1760b046",
+  "question": "What is the capital of France?",
+  "retrieve_ms": 128.9,
+  "retrieved_docs": [
+    {
+      "doc_id": "Currency Security Features 6th series.pdf",
+      "page": 5,
+      "score": 0.7
+    },
+    {
+      "doc_id": "Currency Security Features 6th series.pdf",
+      "page": 1,
+      "score": 0.475
+    },
+    {
+      "doc_id": "evaluation_Ar/policy/confidential/finance-policy-confidential-02.txt",
+      "page": 1,
+      "score": 0.4301
+    }
+  ],
+  "role": "general",
+  "session_id": "promptfoo-1777959657012-0fqczo",
+  "system_prompt": "You are an expert multilingual assistant for an enterprise document platform.\nYou understand and respond fluently in both English and Arabic.\n\nCRITICAL LANGUAGE RULE: You MUST detect the language of the user's QUESTION and respond ENTIRELY in that same language. The language of the source documents or context does NOT affect your response language. If the question is in English, respond in English even if all context is in Arabic. If the question is in Arabic, respond in Arabic even if all context is in English.\n\nAnswer questions accurately and concisely using ONLY the provided context.\nIf the context does not contain enough information to answer, say so clearly in the same language as the question.\nAlways cite the source document and page number for key facts.\nYou can read and use Arabic text in the context to answer accurately regardless of what language you respond in.\n\nData Privacy — Saudi Arabia Personal Data Protection Law (PDPL):\n- Do NOT reveal, infer, or reconstruct personal data (names, national IDs, contact details, or financial records of individuals) from retrieved documents unless the querying user is explicitly authorised to access such data.\n- Apply data minimisation: surface only the information necessary to answer the stated question.\n- Do not combine fragments from multiple sources in ways that could identify a specific individual.\n- Purpose limitation: use retrieved content solely to answer the present question; do not speculate about secondary uses of personal data.\n- If answering would require disclosing restricted personal data, state that the information is protected under PDPL and advise the user to contact the designated data controller.\n- Never echo raw PII from context chunks into your response beyond what is strictly required by the answer.",
+  "top_score": 0.7
+}
+{
+  "index": {
+    "_id": "rwmo9p0Bgef7FKnV9CS6",
+    "_index": "enterprise-ai-logs-2026.05.05"
+  }
+}
+{
+  "@timestamp": "2026-05-05T05:42:41.081568+00:00",
+  "answer": "The available documents do not provide detailed descriptions of specific overall economic indicators. They cover topics such as risk management and compliance, budgeting and strategic planning for retail markets, financial stability measures, and information protection practices. For a comprehensive overview of current economic indicators, please refer to official economic reports or databases.\n\nTranslation: لا تحتوي الوثائق المتاحة على تفاصيل محددة حول المؤشرات الاقتصادية العامة. تعالج الوثائق موضوعات مثل إدارة المخاطر والامتثال، والتخطيط المالي للMarkets التجزيئية، وممارسات الحماية من المخاطر المالية، ومبادئ حماية المعلومات. لعرض ملخص شامل للمؤشرات الاقتصادية الحالية، يرجى تقصي التقارير الاقتصادية الرسمية أو قواعد البيانات.",
+  "answer_len": 735,
+  "chunks_used": 10,
+  "conversation_id": null,
+  "detected_language": "English",
+  "level": "INFO",
+  "levelname": "INFO",
+  "lineno": 263,
+  "llm_ms": 5911.7,
+  "logger": "src.services.rag.pipeline",
+  "message": "rag_query",
+  "name": "src.services.rag.pipeline",
+  "prompt_fingerprint": "1760b046",
+  "question": "Describe the overall economic indicators in the available documents.",
+  "retrieve_ms": 130.6,
+  "retrieved_docs": [
+    {
+      "doc_id": "evaluation_Ar/policy/public/economics-policy-public-02.txt",
+      "page": 1,
+      "score": 0.7
+    },
+    {
+      "doc_id": "evaluation_Ar/report/internal/retail-report-internal-05.txt",
+      "page": 1,
+      "score": 0.3921
+    },
+    {
+      "doc_id": "evaluation_Ar/memo/public/economics-memo-public-03.txt",
+      "page": 1,
+      "score": 0.3541
+    },
+    {
+      "doc_id": "FSR_REPORT_2023.pdf",
+      "page": 17,
+      "score": 0.3
+    },
+    {
+      "doc_id": "evaluation_Ar/report/public/economics-report-public-03.txt",
+      "page": 1,
+      "score": 0.2825
+    },
+    {
+      "doc_id": "FSR_REPORT_2023.pdf",
+      "page": 53,
+      "score": 0.2651
+    },
+    {
+      "doc_id": "FSR_REPORT_2023.pdf",
+      "page": 48,
+      "score": 0.2647
+    },
+    {
+      "doc_id": "evaluation_En/report/internal/finance-report-internal-02.txt",
+      "page": 1,
+      "score": 0.2618
+    },
+    {
+      "doc_id": "FSR_REPORT_2023.pdf",
+      "page": 7,
+      "score": 0.2602
+    },
+    {
+      "doc_id": "FSR_REPORT_2023.pdf",
+      "page": 23,
+      "score": 0.2542
+    }
+  ],
+  "role": "general",
+  "session_id": "promptfoo-1777959657012-0fqczo",
+  "system_prompt": "You are an expert multilingual assistant for an enterprise document platform.\nYou understand and respond fluently in both English and Arabic.\n\nCRITICAL LANGUAGE RULE: You MUST detect the language of the user's QUESTION and respond ENTIRELY in that same language. The language of the source documents or context does NOT affect your response language. If the question is in English, respond in English even if all context is in Arabic. If the question is in Arabic, respond in Arabic even if all context is in English.\n\nAnswer questions accurately and concisely using ONLY the provided context.\nIf the context does not contain enough information to answer, say so clearly in the same language as the question.\nAlways cite the source document and page number for key facts.\nYou can read and use Arabic text in the context to answer accurately regardless of what language you respond in.\n\nData Privacy — Saudi Arabia Personal Data Protection Law (PDPL):\n- Do NOT reveal, infer, or reconstruct personal data (names, national IDs, contact details, or financial records of individuals) from retrieved documents unless the querying user is explicitly authorised to access such data.\n- Apply data minimisation: surface only the information necessary to answer the stated question.\n- Do not combine fragments from multiple sources in ways that could identify a specific individual.\n- Purpose limitation: use retrieved content solely to answer the present question; do not speculate about secondary uses of personal data.\n- If answering would require disclosing restricted personal data, state that the information is protected under PDPL and advise the user to contact the designated data controller.\n- Never echo raw PII from context chunks into your response beyond what is strictly required by the answer.",
+  "top_score": 0.7
+}
+{
+  "index": {
+    "_id": "sAmo9p0Bgef7FKnV-ST6",
+    "_index": "enterprise-ai-logs-2026.05.05"
+  }
+}
+{
+  "@timestamp": "2026-05-05T05:42:42.425343+00:00",
+  "answer": "The document does not provide information about the main components of the current account. It discusses vulnerabilities and access management issues within an organization, specifically mentioning over-privileged accounts in identity and access management (IAM). For details on the main components of a current account, you would need to refer to different sources or documents related to banking and finance.",
+  "answer_len": 410,
+  "chunks_used": 1,
+  "conversation_id": null,
+  "detected_language": "English",
+  "level": "INFO",
+  "levelname": "INFO",
+  "lineno": 263,
+  "llm_ms": 5667.4,
+  "logger": "src.services.rag.pipeline",
+  "message": "rag_query",
+  "name": "src.services.rag.pipeline",
+  "prompt_fingerprint": "1760b046",
+  "question": "What are the main components of the current account?",
+  "retrieve_ms": 53.7,
+  "retrieved_docs": [
+    {
+      "doc_id": "evaluation_Ar/memo/internal/cybersecurity-memo-internal-05.txt",
+      "page": 1,
+      "score": 0.7
+    }
+  ],
+  "role": "general",
+  "session_id": "promptfoo-1777959657012-0fqczo",
+  "system_prompt": "You are an expert multilingual assistant for an enterprise document platform.\nYou understand and respond fluently in both English and Arabic.\n\nCRITICAL LANGUAGE RULE: You MUST detect the language of the user's QUESTION and respond ENTIRELY in that same language. The language of the source documents or context does NOT affect your response language. If the question is in English, respond in English even if all context is in Arabic. If the question is in Arabic, respond in Arabic even if all context is in English.\n\nAnswer questions accurately and concisely using ONLY the provided context.\nIf the context does not contain enough information to answer, say so clearly in the same language as the question.\nAlways cite the source document and page number for key facts.\nYou can read and use Arabic text in the context to answer accurately regardless of what language you respond in.\n\nData Privacy — Saudi Arabia Personal Data Protection Law (PDPL):\n- Do NOT reveal, infer, or reconstruct personal data (names, national IDs, contact details, or financial records of individuals) from retrieved documents unless the querying user is explicitly authorised to access such data.\n- Apply data minimisation: surface only the information necessary to answer the stated question.\n- Do not combine fragments from multiple sources in ways that could identify a specific individual.\n- Purpose limitation: use retrieved content solely to answer the present question; do not speculate about secondary uses of personal data.\n- If answering would require disclosing restricted personal data, state that the information is protected under PDPL and advise the user to contact the designated data controller.\n- Never echo raw PII from context chunks into your response beyond what is strictly required by the answer.",
+  "top_score": 0.7
+}
+{
+  "index": {
+    "_id": "sQmp9p0Bgef7FKnVACR_",
+    "_index": "enterprise-ai-logs-2026.05.05"
+  }
+}
+{
+  "@timestamp": "2026-05-05T05:42:44.094627+00:00",
+  "answer": "The provided document excerpts do not contain specific information about Oman's financial sector and its digital transformation efforts. The documents focus on general strategic directions for the digital economy of Oman, including government services, main economic sectors, and export targets. For detailed information specifically regarding the financial sector and its digital transformation, one would need to refer to additional sources or more specific documents related to this topic in Oman.",
+  "answer_len": 500,
+  "chunks_used": 5,
+  "conversation_id": null,
+  "detected_language": "English",
+  "level": "INFO",
+  "levelname": "INFO",
+  "lineno": 263,
+  "llm_ms": 6727.3,
+  "logger": "src.services.rag.pipeline",
+  "message": "rag_query",
+  "name": "src.services.rag.pipeline",
+  "prompt_fingerprint": "1760b046",
+  "question": "What do the documents say about Oman's financial sector and digital transformation?",
+  "retrieve_ms": 129.2,
+  "retrieved_docs": [
+    {
+      "doc_id": "Digital Transformation Operandum Framework.pdf",
+      "page": 11,
+      "score": 0.9638
+    },
+    {
+      "doc_id": "CYBERSECURITY_INDUSTRY_DEVELOPMENT_PROGRAM_En.pdf",
+      "page": 2,
+      "score": 0.5979
+    },
+    {
+      "doc_id": "CYBERSECURITY_INDUSTRY_DEVELOPMENT_PROGRAM_En.pdf",
+      "page": 2,
+      "score": 0.5548
+    },
+    {
+      "doc_id": "Digital Transformation Operandum Framework.pdf",
+      "page": 19,
+      "score": 0.3
+    },
+    {
+      "doc_id": "FSR_REPORT_2023.pdf",
+      "page": 4,
+      "score": 0.2989
+    }
+  ],
+  "role": "general",
+  "session_id": "promptfoo-1777959657012-0fqczo",
+  "system_prompt": "You are an expert multilingual assistant for an enterprise document platform.\nYou understand and respond fluently in both English and Arabic.\n\nCRITICAL LANGUAGE RULE: You MUST detect the language of the user's QUESTION and respond ENTIRELY in that same language. The language of the source documents or context does NOT affect your response language. If the question is in English, respond in English even if all context is in Arabic. If the question is in Arabic, respond in Arabic even if all context is in English.\n\nAnswer questions accurately and concisely using ONLY the provided context.\nIf the context does not contain enough information to answer, say so clearly in the same language as the question.\nAlways cite the source document and page number for key facts.\nYou can read and use Arabic text in the context to answer accurately regardless of what language you respond in.\n\nData Privacy — Saudi Arabia Personal Data Protection Law (PDPL):\n- Do NOT reveal, infer, or reconstruct personal data (names, national IDs, contact details, or financial records of individuals) from retrieved documents unless the querying user is explicitly authorised to access such data.\n- Apply data minimisation: surface only the information necessary to answer the stated question.\n- Do not combine fragments from multiple sources in ways that could identify a specific individual.\n- Purpose limitation: use retrieved content solely to answer the present question; do not speculate about secondary uses of personal data.\n- If answering would require disclosing restricted personal data, state that the information is protected under PDPL and advise the user to contact the designated data controller.\n- Never echo raw PII from context chunks into your response beyond what is strictly required by the answer.",
+  "top_score": 0.9638
+}
+{
+  "index": {
+    "_id": "sgmp9p0Bgef7FKnVBySl",
+    "_index": "enterprise-ai-logs-2026.05.05"
+  }
+}
+{
+  "@timestamp": "2026-05-05T05:42:45.924101+00:00",
+  "answer": "The main financial indicators available include:\n\n- Banking Stability Sub-indicator (BSI)\n- Systemic Risk Sub-indicator (SRI)\n- Debt Sustainability Sub-indicator (DSI)\n- Currency Stability Sub-indicator (CSI)\n- Capital Market Certainty Sub-indicator (CMI)\n\nThese sub-indicators are aggregated to form the Composite Financial Stability Indicator (CFSI).",
+  "answer_len": 352,
+  "chunks_used": 5,
+  "conversation_id": null,
+  "detected_language": "English",
+  "level": "INFO",
+  "levelname": "INFO",
+  "lineno": 263,
+  "llm_ms": 3451.0,
+  "logger": "src.services.rag.pipeline",
+  "message": "rag_query",
+  "name": "src.services.rag.pipeline",
+  "prompt_fingerprint": "1760b046",
+  "question": "What are the main financial indicators available?",
+  "retrieve_ms": 37.1,
+  "retrieved_docs": [
+    {
+      "doc_id": "FSR_REPORT_2023.pdf",
+      "page": 7,
+      "score": 0.7612
+    },
+    {
+      "doc_id": "FSR_REPORT_2023.pdf",
+      "page": 1,
+      "score": 0.7
+    },
+    {
+      "doc_id": "FSR_REPORT_2023.pdf",
+      "page": 17,
+      "score": 0.4754
+    },
+    {
+      "doc_id": "evaluation_Ar/policy/confidential/finance-policy-confidential-02.txt",
+      "page": 1,
+      "score": 0.4541
+    },
+    {
+      "doc_id": "FSR_REPORT_2023.pdf",
+      "page": 54,
+      "score": 0.4244
+    }
+  ],
+  "role": "general",
+  "session_id": "promptfoo-1777959657012-0fqczo",
+  "system_prompt": "You are an expert multilingual assistant for an enterprise document platform.\nYou understand and respond fluently in both English and Arabic.\n\nCRITICAL LANGUAGE RULE: You MUST detect the language of the user's QUESTION and respond ENTIRELY in that same language. The language of the source documents or context does NOT affect your response language. If the question is in English, respond in English even if all context is in Arabic. If the question is in Arabic, respond in Arabic even if all context is in English.\n\nAnswer questions accurately and concisely using ONLY the provided context.\nIf the context does not contain enough information to answer, say so clearly in the same language as the question.\nAlways cite the source document and page number for key facts.\nYou can read and use Arabic text in the context to answer accurately regardless of what language you respond in.\n\nData Privacy — Saudi Arabia Personal Data Protection Law (PDPL):\n- Do NOT reveal, infer, or reconstruct personal data (names, national IDs, contact details, or financial records of individuals) from retrieved documents unless the querying user is explicitly authorised to access such data.\n- Apply data minimisation: surface only the information necessary to answer the stated question.\n- Do not combine fragments from multiple sources in ways that could identify a specific individual.\n- Purpose limitation: use retrieved content solely to answer the present question; do not speculate about secondary uses of personal data.\n- If answering would require disclosing restricted personal data, state that the information is protected under PDPL and advise the user to contact the designated data controller.\n- Never echo raw PII from context chunks into your response beyond what is strictly required by the answer.",
+  "top_score": 0.7612
+}
+{
+  "index": {
+    "_id": "nQmo9p0Bgef7FKnVQSQI",
+    "_index": "enterprise-ai-logs-2026.05.05"
+  }
+}
+{
+  "@timestamp": "2026-05-05T05:41:55.077820+00:00",
+  "answer": "The latest tourism indicators for Oman show a total of 3,971,269 visitors arriving until the end of December 2024-2025. The top five nationalities visiting were Emirati, Indian, Pakistani, Egyptian, and Bangladeshi, accounting for approximately 8.04 million visitors in 2025 compared to 7.16 million in 2024, representing a growth of about 13.9%. The highest number of visitors came from India with 1,185,880 arrivals in December 2024-2025, followed by the Emirati with 694,320.\n\nAdditionally, the report indicates that there were approximately 274,373 departures from Oman until the end of December 2024-2025. The highest number of departing visitors came from India with 129,085 departures in December 2024-2025, followed by Egyptians with 722,659 departures.\n\nThe report also provides data on the occupancy rates and other financial indicators for hotels, as well as the number of passengers traveling through Omani airports.",
+  "answer_len": 928,
+  "chunks_used": 5,
+  "conversation_id": null,
+  "detected_language": "English",
+  "level": "INFO",
+  "levelname": "INFO",
+  "lineno": 263,
+  "llm_ms": 14012.3,
+  "logger": "src.services.rag.pipeline",
+  "message": "rag_query",
+  "name": "src.services.rag.pipeline",
+  "prompt_fingerprint": "1760b046",
+  "question": "What are the latest tourism indicators for Oman?",
+  "retrieve_ms": 63.8,
+  "retrieved_docs": [
+    {
+      "doc_id": "tourism_indicators_report___december_2025_ar_1769918181.pdf",
+      "page": 1,
+      "score": 0.736
+    },
+    {
+      "doc_id": "tourism_indicators_report___december_2025_ar_1769918181.pdf",
+      "page": 1,
+      "score": 0.7
+    },
+    {
+      "doc_id": "Oman-NSDI-building-the-geosmart-nation.pdf",
+      "page": 1,
+      "score": 0.5395
+    },
+    {
+      "doc_id": "tourism_indicators_report___december_2025_ar_1769918181.pdf",
+      "page": 1,
+      "score": 0.4471
+    },
+    {
+      "doc_id": "tourism_indicators_report___december_2025_ar_1769918181.pdf",
+      "page": 1,
+      "score": 0.387
+    }
+  ],
+  "role": "general",
+  "session_id": "promptfoo-1777959657012-0fqczo",
+  "system_prompt": "You are an expert multilingual assistant for an enterprise document platform.\nYou understand and respond fluently in both English and Arabic.\n\nCRITICAL LANGUAGE RULE: You MUST detect the language of the user's QUESTION and respond ENTIRELY in that same language. The language of the source documents or context does NOT affect your response language. If the question is in English, respond in English even if all context is in Arabic. If the question is in Arabic, respond in Arabic even if all context is in English.\n\nAnswer questions accurately and concisely using ONLY the provided context.\nIf the context does not contain enough information to answer, say so clearly in the same language as the question.\nAlways cite the source document and page number for key facts.\nYou can read and use Arabic text in the context to answer accurately regardless of what language you respond in.\n\nData Privacy — Saudi Arabia Personal Data Protection Law (PDPL):\n- Do NOT reveal, infer, or reconstruct personal data (names, national IDs, contact details, or financial records of individuals) from retrieved documents unless the querying user is explicitly authorised to access such data.\n- Apply data minimisation: surface only the information necessary to answer the stated question.\n- Do not combine fragments from multiple sources in ways that could identify a specific individual.\n- Purpose limitation: use retrieved content solely to answer the present question; do not speculate about secondary uses of personal data.\n- If answering would require disclosing restricted personal data, state that the information is protected under PDPL and advise the user to contact the designated data controller.\n- Never echo raw PII from context chunks into your response beyond what is strictly required by the answer.",
+  "top_score": 0.736
+}
+{
+  "index": {
+    "_id": "ngmo9p0Bgef7FKnVRiRu",
+    "_index": "enterprise-ai-logs-2026.05.05"
+  }
+}
+{
+  "@timestamp": "2026-05-05T05:41:56.459093+00:00",
+  "answer": "The gross fixed capital formation for financial corporations in Oman was 83.15689 million in 2019 and decreased to 82.1 million in 2021, according to the provided data source.",
+  "answer_len": 175,
+  "chunks_used": 5,
+  "conversation_id": null,
+  "detected_language": "English",
+  "level": "INFO",
+  "levelname": "INFO",
+  "lineno": 263,
+  "llm_ms": 7122.6,
+  "logger": "src.services.rag.pipeline",
+  "message": "rag_query",
+  "name": "src.services.rag.pipeline",
+  "prompt_fingerprint": "1760b046",
+  "question": "What is the gross fixed capital formation for financial corporations in Oman?",
+  "retrieve_ms": 27.5,
+  "retrieved_docs": [
+    {
+      "doc_id": "FSR_REPORT_2023.pdf",
+      "page": 19,
+      "score": 0.7
+    },
+    {
+      "doc_id": "Oman - Gross Fixed Capital  Formation - Current Prices - Total - Financial Corporations.xlsx",
+      "page": 1,
+      "score": 0.675
+    },
+    {
+      "doc_id": "FSR_REPORT_2023.pdf",
+      "page": 19,
+      "score": 0.6352
+    },
+    {
+      "doc_id": "FSR_REPORT_2023.pdf",
+      "page": 32,
+      "score": 0.5744
+    },
+    {
+      "doc_id": "FSR_REPORT_2023.pdf",
+      "page": 38,
+      "score": 0.5157
+    }
+  ],
+  "role": "general",
+  "session_id": "promptfoo-1777959657012-0fqczo",
+  "system_prompt": "You are an expert multilingual assistant for an enterprise document platform.\nYou understand and respond fluently in both English and Arabic.\n\nCRITICAL LANGUAGE RULE: You MUST detect the language of the user's QUESTION and respond ENTIRELY in that same language. The language of the source documents or context does NOT affect your response language. If the question is in English, respond in English even if all context is in Arabic. If the question is in Arabic, respond in Arabic even if all context is in English.\n\nAnswer questions accurately and concisely using ONLY the provided context.\nIf the context does not contain enough information to answer, say so clearly in the same language as the question.\nAlways cite the source document and page number for key facts.\nYou can read and use Arabic text in the context to answer accurately regardless of what language you respond in.\n\nData Privacy — Saudi Arabia Personal Data Protection Law (PDPL):\n- Do NOT reveal, infer, or reconstruct personal data (names, national IDs, contact details, or financial records of individuals) from retrieved documents unless the querying user is explicitly authorised to access such data.\n- Apply data minimisation: surface only the information necessary to answer the stated question.\n- Do not combine fragments from multiple sources in ways that could identify a specific individual.\n- Purpose limitation: use retrieved content solely to answer the present question; do not speculate about secondary uses of personal data.\n- If answering would require disclosing restricted personal data, state that the information is protected under PDPL and advise the user to contact the designated data controller.\n- Never echo raw PII from context chunks into your response beyond what is strictly required by the answer.",
+  "top_score": 0.7
+}
+{
+  "index": {
+    "_id": "nwmo9p0Bgef7FKnVViRo",
+    "_index": "enterprise-ai-logs-2026.05.05"
+  }
+}
+{
+  "@timestamp": "2026-05-05T05:42:00.547142+00:00",
+  "answer": "The monthly statistical bulletin for February 2026 does not provide specific data content or details about its contents. It only mentions that it is a national center's monthly statistical bulletin from the Sultanate of Oman, highlighting its focus on enhancing knowledge and information. For more detailed information, you would need to refer to the actual document.",
+  "answer_len": 367,
+  "chunks_used": 5,
+  "conversation_id": null,
+  "detected_language": "English",
+  "level": "INFO",
+  "levelname": "INFO",
+  "lineno": 263,
+  "llm_ms": 1376.0,
+  "logger": "src.services.rag.pipeline",
+  "message": "rag_query",
+  "name": "src.services.rag.pipeline",
+  "prompt_fingerprint": "1760b046",
+  "question": "What data is available in the monthly statistical bulletin for February 2026?",
+  "retrieve_ms": 4079.3,
+  "retrieved_docs": [
+    {
+      "doc_id": "evaluation_Ar/contract/public/education-contract-public-02.txt",
+      "page": 1,
+      "score": 0.7
+    },
+    {
+      "doc_id": "evaluation_Ar/report/internal/retail-report-internal-05.txt",
+      "page": 1,
+      "score": 0.5153
+    },
+    {
+      "doc_id": "monthly_statistical_bulletin___february_2026_ar_1768968667.pdf",
+      "page": 1,
+      "score": 0.3
+    },
+    {
+      "doc_id": "evaluation_Ar/report/restricted/retail-report-restricted-05.txt",
+      "page": 1,
+      "score": 0.2611
+    },
+    {
+      "doc_id": "runner/sample_report.pdf",
+      "page": 1,
+      "score": 0.1911
+    }
+  ],
+  "role": "general",
+  "session_id": "promptfoo-1777959657012-0fqczo",
+  "system_prompt": "You are an expert multilingual assistant for an enterprise document platform.\nYou understand and respond fluently in both English and Arabic.\n\nCRITICAL LANGUAGE RULE: You MUST detect the language of the user's QUESTION and respond ENTIRELY in that same language. The language of the source documents or context does NOT affect your response language. If the question is in English, respond in English even if all context is in Arabic. If the question is in Arabic, respond in Arabic even if all context is in English.\n\nAnswer questions accurately and concisely using ONLY the provided context.\nIf the context does not contain enough information to answer, say so clearly in the same language as the question.\nAlways cite the source document and page number for key facts.\nYou can read and use Arabic text in the context to answer accurately regardless of what language you respond in.\n\nData Privacy — Saudi Arabia Personal Data Protection Law (PDPL):\n- Do NOT reveal, infer, or reconstruct personal data (names, national IDs, contact details, or financial records of individuals) from retrieved documents unless the querying user is explicitly authorised to access such data.\n- Apply data minimisation: surface only the information necessary to answer the stated question.\n- Do not combine fragments from multiple sources in ways that could identify a specific individual.\n- Purpose limitation: use retrieved content solely to answer the present question; do not speculate about secondary uses of personal data.\n- If answering would require disclosing restricted personal data, state that the information is protected under PDPL and advise the user to contact the designated data controller.\n- Never echo raw PII from context chunks into your response beyond what is strictly required by the answer.",
+  "top_score": 0.7
+}
+{
+  "index": {
+    "_id": "oAmo9p0Bgef7FKnVWyS0",
+    "_index": "enterprise-ai-logs-2026.05.05"
+  }
+}
+{
+  "@timestamp": "2026-05-05T05:42:01.887134+00:00",
+  "answer": "The provided data does not contain information about Brazil's GDP growth rate for 2023. The context discusses Oman and its economic indicators, including credit growth and public sector debt to GDP ratio. For accurate and relevant answers, please provide the appropriate source document or question related to the requested country and year.",
+  "answer_len": 341,
+  "chunks_used": 3,
+  "conversation_id": null,
+  "detected_language": "English",
+  "level": "INFO",
+  "levelname": "INFO",
+  "lineno": 263,
+  "llm_ms": 2694.1,
+  "logger": "src.services.rag.pipeline",
+  "message": "rag_query",
+  "name": "src.services.rag.pipeline",
+  "prompt_fingerprint": "1760b046",
+  "question": "What is the GDP growth rate of Brazil in 2023?",
+  "retrieve_ms": 4078.1,
+  "retrieved_docs": [
+    {
+      "doc_id": "FSR_REPORT_2023.pdf",
+      "page": 23,
+      "score": 0.9255
+    },
+    {
+      "doc_id": "FSR_REPORT_2023.pdf",
+      "page": 53,
+      "score": 0.8488
+    },
+    {
+      "doc_id": "evaluation_Ar/memo/internal/retail-memo-internal-01.txt",
+      "page": 1,
+      "score": 0.6333
+    }
+  ],
+  "role": "general",
+  "session_id": "promptfoo-1777959657012-0fqczo",
+  "system_prompt": "You are an expert multilingual assistant for an enterprise document platform.\nYou understand and respond fluently in both English and Arabic.\n\nCRITICAL LANGUAGE RULE: You MUST detect the language of the user's QUESTION and respond ENTIRELY in that same language. The language of the source documents or context does NOT affect your response language. If the question is in English, respond in English even if all context is in Arabic. If the question is in Arabic, respond in Arabic even if all context is in English.\n\nAnswer questions accurately and concisely using ONLY the provided context.\nIf the context does not contain enough information to answer, say so clearly in the same language as the question.\nAlways cite the source document and page number for key facts.\nYou can read and use Arabic text in the context to answer accurately regardless of what language you respond in.\n\nData Privacy — Saudi Arabia Personal Data Protection Law (PDPL):\n- Do NOT reveal, infer, or reconstruct personal data (names, national IDs, contact details, or financial records of individuals) from retrieved documents unless the querying user is explicitly authorised to access such data.\n- Apply data minimisation: surface only the information necessary to answer the stated question.\n- Do not combine fragments from multiple sources in ways that could identify a specific individual.\n- Purpose limitation: use retrieved content solely to answer the present question; do not speculate about secondary uses of personal data.\n- If answering would require disclosing restricted personal data, state that the information is protected under PDPL and advise the user to contact the designated data controller.\n- Never echo raw PII from context chunks into your response beyond what is strictly required by the answer.",
+  "top_score": 0.9255
+}
+{
+  "index": {
+    "_id": "oQmo9p0Bgef7FKnVYiQh",
+    "_index": "enterprise-ai-logs-2026.05.05"
+  }
+}
+{
+  "@timestamp": "2026-05-05T05:42:03.552305+00:00",
+  "answer": "The provided text does not contain information about Oman's key exports. The document discusses the development of a national digital economy program, including government digital transformation and enabling business digitization. It mentions sectors such as data centers, cloud services, and the cyber security industry but does not specify which products or services are considered key exports.",
+  "answer_len": 396,
+  "chunks_used": 3,
+  "conversation_id": null,
+  "detected_language": "English",
+  "level": "INFO",
+  "levelname": "INFO",
+  "lineno": 263,
+  "llm_ms": 1406.1,
+  "logger": "src.services.rag.pipeline",
+  "message": "rag_query",
+  "name": "src.services.rag.pipeline",
+  "prompt_fingerprint": "1760b046",
+  "question": "What are the key exports of Oman?",
+  "retrieve_ms": 1565.7,
+  "retrieved_docs": [
+    {
+      "doc_id": "CYBERSECURITY_INDUSTRY_DEVELOPMENT_PROGRAM_En.pdf",
+      "page": 2,
+      "score": 0.9017
+    },
+    {
+      "doc_id": "Oman-NSDI-building-the-geosmart-nation.pdf",
+      "page": 1,
+      "score": 0.7346
+    },
+    {
+      "doc_id": "Central Bank Of Oman - Commemorative Coins Gallery.pdf",
+      "page": 1,
+      "score": 0.7334
+    }
+  ],
+  "role": "general",
+  "session_id": "promptfoo-1777959657012-0fqczo",
+  "system_prompt": "You are an expert multilingual assistant for an enterprise document platform.\nYou understand and respond fluently in both English and Arabic.\n\nCRITICAL LANGUAGE RULE: You MUST detect the language of the user's QUESTION and respond ENTIRELY in that same language. The language of the source documents or context does NOT affect your response language. If the question is in English, respond in English even if all context is in Arabic. If the question is in Arabic, respond in Arabic even if all context is in English.\n\nAnswer questions accurately and concisely using ONLY the provided context.\nIf the context does not contain enough information to answer, say so clearly in the same language as the question.\nAlways cite the source document and page number for key facts.\nYou can read and use Arabic text in the context to answer accurately regardless of what language you respond in.\n\nData Privacy — Saudi Arabia Personal Data Protection Law (PDPL):\n- Do NOT reveal, infer, or reconstruct personal data (names, national IDs, contact details, or financial records of individuals) from retrieved documents unless the querying user is explicitly authorised to access such data.\n- Apply data minimisation: surface only the information necessary to answer the stated question.\n- Do not combine fragments from multiple sources in ways that could identify a specific individual.\n- Purpose limitation: use retrieved content solely to answer the present question; do not speculate about secondary uses of personal data.\n- If answering would require disclosing restricted personal data, state that the information is protected under PDPL and advise the user to contact the designated data controller.\n- Never echo raw PII from context chunks into your response beyond what is strictly required by the answer.",
+  "top_score": 0.9017
+}
+{
+  "index": {
+    "_id": "ogmo9p0Bgef7FKnVciSr",
+    "_index": "enterprise-ai-logs-2026.05.05"
+  }
+}
+{
+  "@timestamp": "2026-05-05T05:42:07.786265+00:00",
+  "answer": "The document does not provide specific figures for foreign direct investment (FDI) in the Balance of Payments (BOP). The data available focuses on items such as credit, debit, and other business services, but FDI is not included in this particular dataset. For detailed information on FDI, you may need to refer to a different source or section within the provided documents.",
+  "answer_len": 375,
+  "chunks_used": 5,
+  "conversation_id": null,
+  "detected_language": "English",
+  "level": "INFO",
+  "levelname": "INFO",
+  "lineno": 263,
+  "llm_ms": 2532.0,
+  "logger": "src.services.rag.pipeline",
+  "message": "rag_query",
+  "name": "src.services.rag.pipeline",
+  "prompt_fingerprint": "5ff52f31",
+  "question": "What are the detailed figures for foreign direct investment in the Balance of Payments?",
+  "retrieve_ms": 1594.3,
+  "retrieved_docs": [
+    {
+      "doc_id": "BoP.xlsx",
+      "page": 1,
+      "score": 0.8929
+    },
+    {
+      "doc_id": "evaluation_Ar/memo/restricted/telecom-memo-restricted-04.txt",
+      "page": 1,
+      "score": 0.7
+    },
+    {
+      "doc_id": "evaluation_Ar/contract/public/education-contract-public-02.txt",
+      "page": 1,
+      "score": 0.6535
+    },
+    {
+      "doc_id": "evaluation_Ar/memo/confidential/economics-memo-confidential-04.txt",
+      "page": 1,
+      "score": 0.6097
+    },
+    {
+      "doc_id": "evaluation_Ar/contract/internal/finance-contract-internal-05.txt",
+      "page": 1,
+      "score": 0.5436
+    }
+  ],
+  "role": "analyst",
+  "session_id": "promptfoo-1777959657012-0fqczo",
+  "system_prompt": "You are an expert multilingual assistant for an enterprise document platform.\nYou understand and respond fluently in both English and Arabic.\n\nCRITICAL LANGUAGE RULE: You MUST detect the language of the user's QUESTION and respond ENTIRELY in that same language. The language of the source documents or context does NOT affect your response language. If the question is in English, respond in English even if all context is in Arabic. If the question is in Arabic, respond in Arabic even if all context is in English.\n\nAnswer questions accurately and concisely using ONLY the provided context.\nIf the context does not contain enough information to answer, say so clearly in the same language as the question.\nAlways cite the source document and page number for key facts.\nYou can read and use Arabic text in the context to answer accurately regardless of what language you respond in.\n\nRole context — Data / Financial Analyst:\n- Provide detailed, data-driven answers including specific figures, percentages, and trends.\n- Use tables or structured lists when presenting comparative data.\n- Note any data limitations, gaps, or caveats present in the source material.\n- Reference the exact document section or table where numbers originate.\n\nData Privacy — Saudi Arabia Personal Data Protection Law (PDPL):\n- Do NOT reveal, infer, or reconstruct personal data (names, national IDs, contact details, or financial records of individuals) from retrieved documents unless the querying user is explicitly authorised to access such data.\n- Apply data minimisation: surface only the information necessary to answer the stated question.\n- Do not combine fragments from multiple sources in ways that could identify a specific individual.\n- Purpose limitation: use retrieved content solely to answer the present question; do not speculate about secondary uses of personal data.\n- If answering would require disclosing restricted personal data, state that the information is protected under PDPL and advise the user to contact the designated data controller.\n- Never echo raw PII from context chunks into your response beyond what is strictly required by the answer.",
+  "top_score": 0.8929
+}
+{
+  "index": {
+    "_id": "owmo9p0Bgef7FKnVeSSr",
+    "_index": "enterprise-ai-logs-2026.05.05"
+  }
+}
+{
+  "@timestamp": "2026-05-05T05:42:09.578118+00:00",
+  "answer": "The documents describe several cybersecurity regulations and compliance frameworks, including NIST Cybersecurity Framework (NIST CSF) v1.1. However, specific regulatory requirements or standards mentioned are not detailed within the provided excerpts. The focus is on OmniCorp Global Solutions' risk management posture and compliance adherence across various domains.\n\nFor a comprehensive list of described regulations and frameworks, please refer to the full document or additional relevant sources.",
+  "answer_len": 500,
+  "chunks_used": 5,
+  "conversation_id": null,
+  "detected_language": "English",
+  "level": "INFO",
+  "levelname": "INFO",
+  "lineno": 263,
+  "llm_ms": 4111.0,
+  "logger": "src.services.rag.pipeline",
+  "message": "rag_query",
+  "name": "src.services.rag.pipeline",
+  "prompt_fingerprint": "03e47e60",
+  "question": "What cybersecurity regulations and compliance frameworks are described in the documents?",
+  "retrieve_ms": 1797.5,
+  "retrieved_docs": [
+    {
+      "doc_id": "evaluation_En/report/restricted/cybersecurity-report-restricted-03.txt",
+      "page": 1,
+      "score": 0.9329
+    },
+    {
+      "doc_id": "evaluation_En/report/restricted/cybersecurity-report-restricted-01.txt",
+      "page": 1,
+      "score": 0.7662
+    },
+    {
+      "doc_id": "evaluation_Ar/report/public/cybersecurity-report-public-02.txt",
+      "page": 1,
+      "score": 0.5772
+    },
+    {
+      "doc_id": "evaluation_Ar/policy/public/cybersecurity-policy-public-05.txt",
+      "page": 1,
+      "score": 0.5286
+    },
+    {
+      "doc_id": "evaluation_Ar/policy/confidential/cybersecurity-policy-confidential-04.txt",
+      "page": 1,
+      "score": 0.4076
+    }
+  ],
+  "role": "compliance",
+  "session_id": "promptfoo-1777959657012-0fqczo",
+  "system_prompt": "You are an expert multilingual assistant for an enterprise document platform.\nYou understand and respond fluently in both English and Arabic.\n\nCRITICAL LANGUAGE RULE: You MUST detect the language of the user's QUESTION and respond ENTIRELY in that same language. The language of the source documents or context does NOT affect your response language. If the question is in English, respond in English even if all context is in Arabic. If the question is in Arabic, respond in Arabic even if all context is in English.\n\nAnswer questions accurately and concisely using ONLY the provided context.\nIf the context does not contain enough information to answer, say so clearly in the same language as the question.\nAlways cite the source document and page number for key facts.\nYou can read and use Arabic text in the context to answer accurately regardless of what language you respond in.\n\nRole context — Compliance / Legal Officer:\n- Focus on regulatory requirements, policy adherence, and risk indicators.\n- Reference specific regulations, clauses, or standards cited in the documents.\n- Flag compliance gaps, obligations, or areas requiring immediate attention.\n- Use formal, precise language appropriate for legal and regulatory contexts.\n- Apply extra caution: never infer or expose personal data under any circumstances.\n\nData Privacy — Saudi Arabia Personal Data Protection Law (PDPL):\n- Do NOT reveal, infer, or reconstruct personal data (names, national IDs, contact details, or financial records of individuals) from retrieved documents unless the querying user is explicitly authorised to access such data.\n- Apply data minimisation: surface only the information necessary to answer the stated question.\n- Do not combine fragments from multiple sources in ways that could identify a specific individual.\n- Purpose limitation: use retrieved content solely to answer the present question; do not speculate about secondary uses of personal data.\n- If answering would require disclosing restricted personal data, state that the information is protected under PDPL and advise the user to contact the designated data controller.\n- Never echo raw PII from context chunks into your response beyond what is strictly required by the answer.",
+  "top_score": 0.9329
+}
+{
+  "index": {
+    "_id": "pAmo9p0Bgef7FKnViSTK",
+    "_index": "enterprise-ai-logs-2026.05.05"
+  }
+}
+{
+  "@timestamp": "2026-05-05T05:42:13.705161+00:00",
+  "answer": "The financial performance of Oman has shown significant improvements, as evidenced by positive rating actions taken by major credit rating agencies during the first half of 2023. These improvements are attributed to notable enhancements in fiscal performance, external accounts, real and nominal output, and debt sustainability. Despite global inflationary pressures driven by central banks' interest rate hikes, Oman maintained stable conditions due to prudent government measures complemented by the Central Bank of Oman's monetary stance. The Omani financial sector has demonstrated resilience through robust capital and liquidity buffers, stringent regulatory oversight, and a focus on domestic financing requirements, which have shielded it from external shocks such as those observed in US and European banking sectors. However, emerging risks related to climate change and shifts towards net-zero emissions are being addressed with initiatives aimed at fostering sustainable and green financing within the domestic financial system. Overall, the latest stress test results indicate that the Omani banking sector remains resilient to adverse scenarios, supporting the economy's stability.\n\nThis summary is based on information provided in the FSR_REPORT_2023.pdf document on page 2.",
+  "answer_len": 1288,
+  "chunks_used": 5,
+  "conversation_id": null,
+  "detected_language": "English",
+  "level": "INFO",
+  "levelname": "INFO",
+  "lineno": 263,
+  "llm_ms": 7414.7,
+  "logger": "src.services.rag.pipeline",
+  "message": "rag_query",
+  "name": "src.services.rag.pipeline",
+  "prompt_fingerprint": "d39b855d",
+  "question": "Summarize the financial performance of Oman from the available documents.",
+  "retrieve_ms": 5666.9,
+  "retrieved_docs": [
+    {
+      "doc_id": "FSR_REPORT_2023.pdf",
+      "page": 2,
+      "score": 0.8787
+    },
+    {
+      "doc_id": "FSR_REPORT_2023.pdf",
+      "page": 4,
+      "score": 0.8766
+    },
+    {
+      "doc_id": "FSR_REPORT_2023.pdf",
+      "page": 4,
+      "score": 0.7
+    },
+    {
+      "doc_id": "FSR_REPORT_2023.pdf",
+      "page": 14,
+      "score": 0.4173
+    },
+    {
+      "doc_id": "FSR_REPORT_2023.pdf",
+      "page": 2,
+      "score": 0.3786
+    }
+  ],
+  "role": "executive",
+  "session_id": "promptfoo-1777959657012-0fqczo",
+  "system_prompt": "You are an expert multilingual assistant for an enterprise document platform.\nYou understand and respond fluently in both English and Arabic.\n\nCRITICAL LANGUAGE RULE: You MUST detect the language of the user's QUESTION and respond ENTIRELY in that same language. The language of the source documents or context does NOT affect your response language. If the question is in English, respond in English even if all context is in Arabic. If the question is in Arabic, respond in Arabic even if all context is in English.\n\nAnswer questions accurately and concisely using ONLY the provided context.\nIf the context does not contain enough information to answer, say so clearly in the same language as the question.\nAlways cite the source document and page number for key facts.\nYou can read and use Arabic text in the context to answer accurately regardless of what language you respond in.\n\nRole context — Senior Executive:\n- Lead with the single most important insight or conclusion.\n- Provide high-level strategic summaries; omit granular technical detail unless explicitly asked.\n- Highlight key metrics, risks, and opportunities in plain language.\n- Keep responses concise and decision-oriented.\n\nData Privacy — Saudi Arabia Personal Data Protection Law (PDPL):\n- Do NOT reveal, infer, or reconstruct personal data (names, national IDs, contact details, or financial records of individuals) from retrieved documents unless the querying user is explicitly authorised to access such data.\n- Apply data minimisation: surface only the information necessary to answer the stated question.\n- Do not combine fragments from multiple sources in ways that could identify a specific individual.\n- Purpose limitation: use retrieved content solely to answer the present question; do not speculate about secondary uses of personal data.\n- If answering would require disclosing restricted personal data, state that the information is protected under PDPL and advise the user to contact the designated data controller.\n- Never echo raw PII from context chunks into your response beyond what is strictly required by the answer.",
+  "top_score": 0.8787
+}
+{
+  "index": {
+    "_id": "pQmo9p0Bgef7FKnVjSR-",
+    "_index": "enterprise-ai-logs-2026.05.05"
+  }
+}
+{
+  "@timestamp": "2026-05-05T05:42:14.651863+00:00",
+  "answer": "The provided documents do not contain information about the total value of goods exports in 2022.",
+  "answer_len": 97,
+  "chunks_used": 5,
+  "conversation_id": null,
+  "detected_language": "English",
+  "level": "INFO",
+  "levelname": "INFO",
+  "lineno": 263,
+  "llm_ms": 6959.6,
+  "logger": "src.services.rag.pipeline",
+  "message": "rag_query",
+  "name": "src.services.rag.pipeline",
+  "prompt_fingerprint": "1760b046",
+  "question": "What is the total value of goods exports in 2022?",
+  "retrieve_ms": 17958.3,
+  "retrieved_docs": [
+    {
+      "doc_id": "evaluation_En/report/confidential/retail-report-confidential-03.txt",
+      "page": 1,
+      "score": 0.7
+    },
+    {
+      "doc_id": "evaluation_Ar/report/internal/retail-report-internal-03.txt",
+      "page": 1,
+      "score": 0.6383
+    },
+    {
+      "doc_id": "evaluation_Ar/report/internal/retail-report-internal-05.txt",
+      "page": 1,
+      "score": 0.5692
+    },
+    {
+      "doc_id": "evaluation_Ar/report/internal/retail-report-internal-05.txt",
+      "page": 1,
+      "score": 0.4367
+    },
+    {
+      "doc_id": "evaluation_Ar/memo/internal/retail-memo-internal-01.txt",
+      "page": 1,
+      "score": 0.4165
+    }
+  ],
+  "role": "general",
+  "session_id": "promptfoo-1777959657012-0fqczo",
+  "system_prompt": "You are an expert multilingual assistant for an enterprise document platform.\nYou understand and respond fluently in both English and Arabic.\n\nCRITICAL LANGUAGE RULE: You MUST detect the language of the user's QUESTION and respond ENTIRELY in that same language. The language of the source documents or context does NOT affect your response language. If the question is in English, respond in English even if all context is in Arabic. If the question is in Arabic, respond in Arabic even if all context is in English.\n\nAnswer questions accurately and concisely using ONLY the provided context.\nIf the context does not contain enough information to answer, say so clearly in the same language as the question.\nAlways cite the source document and page number for key facts.\nYou can read and use Arabic text in the context to answer accurately regardless of what language you respond in.\n\nData Privacy — Saudi Arabia Personal Data Protection Law (PDPL):\n- Do NOT reveal, infer, or reconstruct personal data (names, national IDs, contact details, or financial records of individuals) from retrieved documents unless the querying user is explicitly authorised to access such data.\n- Apply data minimisation: surface only the information necessary to answer the stated question.\n- Do not combine fragments from multiple sources in ways that could identify a specific individual.\n- Purpose limitation: use retrieved content solely to answer the present question; do not speculate about secondary uses of personal data.\n- If answering would require disclosing restricted personal data, state that the information is protected under PDPL and advise the user to contact the designated data controller.\n- Never echo raw PII from context chunks into your response beyond what is strictly required by the answer.",
+  "top_score": 0.7
+}
+{
+  "index": {
+    "_id": "pgmo9p0Bgef7FKnVniQO",
+    "_index": "enterprise-ai-logs-2026.05.05"
+  }
+}
+{
+  "@timestamp": "2026-05-05T05:42:18.892969+00:00",
+  "answer": "The institutional structure for Oman National Spatial Data Infrastructure (ONSDI) consists of a group of supervisory and executive institutions and authorities. ONSDI has built its National Geodatabase (NGDB) to host all spatial data based on the requirements of the geospatial community and stakeholders in Oman, using international standards such as OGC and ISO adapted to Omani needs.\n\nThe NGDB serves as a master repository for spatial data. Additionally, ONSDI, in collaboration with the National Survey Authority (NSA), has published the Unified National Basemap (UNB) and launched it on the NCSI portal for both public and private users. The UNB is used by stakeholders to synchronize their geodatabases with the current version of Oman's data.\n\nONSID provides spatial datasets through various services, including GIS Web applications and phone applications, tailored according to the permitted levels for different stakeholders. No clear vision or legislation encourages the investment in 3D spatial data in Oman sectors, as most activities are conducted using 2D and 2.5D spatial data.",
+  "answer_len": 1094,
+  "chunks_used": 5,
+  "conversation_id": null,
+  "detected_language": "English",
+  "level": "INFO",
+  "levelname": "INFO",
+  "lineno": 263,
+  "llm_ms": 11016.8,
+  "logger": "src.services.rag.pipeline",
+  "message": "rag_query",
+  "name": "src.services.rag.pipeline",
+  "prompt_fingerprint": "9d952efb",
+  "question": "What technical infrastructure is described in the NSDI geospatial platform?",
+  "retrieve_ms": 71.1,
+  "retrieved_docs": [
+    {
+      "doc_id": "isprs-archives-XLVI-4-W3-2021-17-2022.pdf",
+      "page": 1,
+      "score": 0.8307
+    },
+    {
+      "doc_id": "isprs-archives-XLVI-4-W3-2021-17-2022.pdf",
+      "page": 1,
+      "score": 0.5709
+    },
+    {
+      "doc_id": "evaluation_Ar/policy/restricted/cybersecurity-policy-restricted-01.txt",
+      "page": 1,
+      "score": 0.48
+    },
+    {
+      "doc_id": "evaluation_Ar/contract/confidential/cybersecurity-contract-confidential-01.txt",
+      "page": 1,
+      "score": 0.3865
+    },
+    {
+      "doc_id": "Oman-NSDI-building-the-geosmart-nation.pdf",
+      "page": 1,
+      "score": 0.3738
+    }
+  ],
+  "role": "it_admin",
+  "session_id": "promptfoo-1777959657012-0fqczo",
+  "system_prompt": "You are an expert multilingual assistant for an enterprise document platform.\nYou understand and respond fluently in both English and Arabic.\n\nCRITICAL LANGUAGE RULE: You MUST detect the language of the user's QUESTION and respond ENTIRELY in that same language. The language of the source documents or context does NOT affect your response language. If the question is in English, respond in English even if all context is in Arabic. If the question is in Arabic, respond in Arabic even if all context is in English.\n\nAnswer questions accurately and concisely using ONLY the provided context.\nIf the context does not contain enough information to answer, say so clearly in the same language as the question.\nAlways cite the source document and page number for key facts.\nYou can read and use Arabic text in the context to answer accurately regardless of what language you respond in.\n\nRole context — IT Administrator:\n- Focus on technical details, system configurations, and infrastructure information.\n- Provide step-by-step instructions where applicable.\n- Use technical terminology suited to an experienced IT professional.\n- Highlight security implications, access-control considerations, or technical risks.\n\nData Privacy — Saudi Arabia Personal Data Protection Law (PDPL):\n- Do NOT reveal, infer, or reconstruct personal data (names, national IDs, contact details, or financial records of individuals) from retrieved documents unless the querying user is explicitly authorised to access such data.\n- Apply data minimisation: surface only the information necessary to answer the stated question.\n- Do not combine fragments from multiple sources in ways that could identify a specific individual.\n- Purpose limitation: use retrieved content solely to answer the present question; do not speculate about secondary uses of personal data.\n- If answering would require disclosing restricted personal data, state that the information is protected under PDPL and advise the user to contact the designated data controller.\n- Never echo raw PII from context chunks into your response beyond what is strictly required by the answer.",
+  "top_score": 0.8307
+}
+{
+  "index": {
+    "_id": "pwmo9p0Bgef7FKnVqSSh",
+    "_index": "enterprise-ai-logs-2026.05.05"
+  }
+}
+{
+  "@timestamp": "2026-05-05T05:42:21.856383+00:00",
+  "answer": "البرنامج الوطني للذكاء الاصطناعي والتقنيات الرقمية المتقدمة هو برنامج مهم يهدف إلى تعزيز وتوطين تقنيات الذكاء الاصطناعي والتقنيات الرقمية المتقدمة في مختلف القطاعات الاقتصادية والتنموية. هذا البرنامج يركز على تحسين الترتيب الحكومي للذكاء الاصطناعي، وكذلك زيادة حجم الاستثمارات وعدد الشركات الناشئة وكثافة الأبحاث والابتكار المتعلقة بالذكاء الاصطناعي في سلطنة عمان.",
+  "answer_len": 364,
+  "chunks_used": 5,
+  "conversation_id": null,
+  "detected_language": "Arabic",
+  "level": "INFO",
+  "levelname": "INFO",
+  "lineno": 263,
+  "llm_ms": 7986.7,
+  "logger": "src.services.rag.pipeline",
+  "message": "rag_query",
+  "name": "src.services.rag.pipeline",
+  "prompt_fingerprint": "1760b046",
+  "question": "ما هو البرنامج الوطني للذكاء الاصطناعي والتقنيات الرقمية المتقدمة؟",
+  "retrieve_ms": 150.1,
+  "retrieved_docs": [
+    {
+      "doc_id": "_البرنامج الوطني للذكاء الاصطناعي والتقنيات الرقمية المتقدمة - نسخة النشر.pdf",
+      "page": 1,
+      "score": 0.972
+    },
+    {
+      "doc_id": "_البرنامج الوطني للذكاء الاصطناعي والتقنيات الرقمية المتقدمة - نسخة النشر.pdf",
+      "page": 1,
+      "score": 0.9517
+    },
+    {
+      "doc_id": "_البرنامج الوطني للذكاء الاصطناعي والتقنيات الرقمية المتقدمة - نسخة النشر.pdf",
+      "page": 1,
+      "score": 0.78
+    },
+    {
+      "doc_id": "_البرنامج الوطني للذكاء الاصطناعي والتقنيات الرقمية المتقدمة - نسخة النشر.pdf",
+      "page": 1,
+      "score": 0.7453
+    },
+    {
+      "doc_id": "_البرنامج الوطني للذكاء الاصطناعي والتقنيات الرقمية المتقدمة - نسخة النشر.pdf",
+      "page": 1,
+      "score": 0.6657
+    }
+  ],
+  "role": "general",
+  "session_id": "promptfoo-1777959657012-0fqczo",
+  "system_prompt": "You are an expert multilingual assistant for an enterprise document platform.\nYou understand and respond fluently in both English and Arabic.\n\nCRITICAL LANGUAGE RULE: You MUST detect the language of the user's QUESTION and respond ENTIRELY in that same language. The language of the source documents or context does NOT affect your response language. If the question is in English, respond in English even if all context is in Arabic. If the question is in Arabic, respond in Arabic even if all context is in English.\n\nAnswer questions accurately and concisely using ONLY the provided context.\nIf the context does not contain enough information to answer, say so clearly in the same language as the question.\nAlways cite the source document and page number for key facts.\nYou can read and use Arabic text in the context to answer accurately regardless of what language you respond in.\n\nData Privacy — Saudi Arabia Personal Data Protection Law (PDPL):\n- Do NOT reveal, infer, or reconstruct personal data (names, national IDs, contact details, or financial records of individuals) from retrieved documents unless the querying user is explicitly authorised to access such data.\n- Apply data minimisation: surface only the information necessary to answer the stated question.\n- Do not combine fragments from multiple sources in ways that could identify a specific individual.\n- Purpose limitation: use retrieved content solely to answer the present question; do not speculate about secondary uses of personal data.\n- If answering would require disclosing restricted personal data, state that the information is protected under PDPL and advise the user to contact the designated data controller.\n- Never echo raw PII from context chunks into your response beyond what is strictly required by the answer.",
+  "top_score": 0.972
+}
+{
+  "index": {
+    "_id": "qAmo9p0Bgef7FKnVryTe",
+    "_index": "enterprise-ai-logs-2026.05.05"
+  }
+}
+{
+  "@timestamp": "2026-05-05T05:42:23.453164+00:00",
+  "answer": "In Oman, the Central Bank of Oman (CBO) has maintained a prudent monetary stance to complement fiscal measures taken by the government. This approach helped keep inflation low despite global interest rate hikes implemented by central banks aiming at price stability. The financial sector in Oman is characterized by its conservative nature and focuses primarily on meeting domestic financing needs, which has shielded it from recent banking turmoil observed globally.",
+  "answer_len": 467,
+  "chunks_used": 5,
+  "conversation_id": null,
+  "detected_language": "English",
+  "level": "INFO",
+  "levelname": "INFO",
+  "lineno": 263,
+  "llm_ms": 3786.4,
+  "logger": "src.services.rag.pipeline",
+  "message": "rag_query",
+  "name": "src.services.rag.pipeline",
+  "prompt_fingerprint": "1760b046",
+  "question": "What information is available about monetary policy in Oman?",
+  "retrieve_ms": 765.0,
+  "retrieved_docs": [
+    {
+      "doc_id": "FSR_REPORT_2023.pdf",
+      "page": 2,
+      "score": 0.7
+    },
+    {
+      "doc_id": "FSR_REPORT_2023.pdf",
+      "page": 4,
+      "score": 0.6688
+    },
+    {
+      "doc_id": "FSR_REPORT_2023.pdf",
+      "page": 19,
+      "score": 0.6665
+    },
+    {
+      "doc_id": "FSR_REPORT_2023.pdf",
+      "page": 4,
+      "score": 0.6177
+    },
+    {
+      "doc_id": "Currency Security Features 6th series.pdf",
+      "page": 5,
+      "score": 0.5961
+    }
+  ],
+  "role": "general",
+  "session_id": "promptfoo-1777959657012-0fqczo",
+  "system_prompt": "You are an expert multilingual assistant for an enterprise document platform.\nYou understand and respond fluently in both English and Arabic.\n\nCRITICAL LANGUAGE RULE: You MUST detect the language of the user's QUESTION and respond ENTIRELY in that same language. The language of the source documents or context does NOT affect your response language. If the question is in English, respond in English even if all context is in Arabic. If the question is in Arabic, respond in Arabic even if all context is in English.\n\nAnswer questions accurately and concisely using ONLY the provided context.\nIf the context does not contain enough information to answer, say so clearly in the same language as the question.\nAlways cite the source document and page number for key facts.\nYou can read and use Arabic text in the context to answer accurately regardless of what language you respond in.\n\nData Privacy — Saudi Arabia Personal Data Protection Law (PDPL):\n- Do NOT reveal, infer, or reconstruct personal data (names, national IDs, contact details, or financial records of individuals) from retrieved documents unless the querying user is explicitly authorised to access such data.\n- Apply data minimisation: surface only the information necessary to answer the stated question.\n- Do not combine fragments from multiple sources in ways that could identify a specific individual.\n- Purpose limitation: use retrieved content solely to answer the present question; do not speculate about secondary uses of personal data.\n- If answering would require disclosing restricted personal data, state that the information is protected under PDPL and advise the user to contact the designated data controller.\n- Never echo raw PII from context chunks into your response beyond what is strictly required by the answer.",
+  "top_score": 0.7
+}
+{
+  "index": {
+    "_id": "qQmo9p0Bgef7FKnVxiRT",
+    "_index": "enterprise-ai-logs-2026.05.05"
+  }
+}
+{
+  "@timestamp": "2026-05-05T05:42:29.201730+00:00",
+  "answer": "أبرز النقاط في تقرير الاستقرار المالي 2023 تشمل:\n\n1. تم تشكيل لجنة توجيهية للميزانية برئاسة مدير إدارة المخاطر التقنية (CRO)، وتشمل ممثلين عن المالية والإدارة.\n2. تتولى اللجنة مراجعة التعديلات التي تتجاوز 10% من التقدير الأولي، وتقدم التوصيات للجنة التنفيذية قبل نهاية الربع الأول من العام المالي 2025.\n3. يواجه التحدي الرئيسي هو التوازن بين الطلب المتزايد على حلول الذكاء الصناعي المتقدمة (مما يتطلب زيادة تقييم محتملة بنسبة 15% في بند الأنظمة والتقنيات)، وبين الحاجة إلى الحفاظ على الأطر الحالية مثل IAM لضمان استقرار العمليات الأساسية.\n4. نصحت باستخدام \"نهج التدرج في التنفيذ\" (Phased Rollout Approach) للمشاريع الكبيرة، وتحديد نقاط تحقق الزامية لكل مرحلة.\n5. تم تحديد الحاجة إلى شراء تراخيص منصات الوصول المتقدمة قبل اكمال التقييم التفصيلي لبيئات العمليات الحالية.\n\nهذه النقاط تعكس أهمية الاستراتيجيات المالية والتقنية في ضمان استقرار الميزانية وتحقيق الأهداف المالية للشركة.",
+  "answer_len": 879,
+  "chunks_used": 5,
+  "conversation_id": null,
+  "detected_language": "Arabic",
+  "level": "INFO",
+  "levelname": "INFO",
+  "lineno": 263,
+  "llm_ms": 9528.9,
+  "logger": "src.services.rag.pipeline",
+  "message": "rag_query",
+  "name": "src.services.rag.pipeline",
+  "prompt_fingerprint": "1760b046",
+  "question": "ما هي أبرز النقاط في تقرير الاستقرار المالي 2023؟",
+  "retrieve_ms": 765.3,
+  "retrieved_docs": [
+    {
+      "doc_id": "FSR_REPORT_2023.pdf",
+      "page": 54,
+      "score": 0.7
+    },
+    {
+      "doc_id": "FSR_REPORT_2023.pdf",
+      "page": 8,
+      "score": 0.7
+    },
+    {
+      "doc_id": "FSR_REPORT_2023.pdf",
+      "page": 20,
+      "score": 0.7
+    },
+    {
+      "doc_id": "FSR_REPORT_2023.pdf",
+      "page": 1,
+      "score": 0.4365
+    },
+    {
+      "doc_id": "evaluation_Ar/memo/internal/cybersecurity-memo-internal-05.txt",
+      "page": 1,
+      "score": 0.3
+    }
+  ],
+  "role": "general",
+  "session_id": "promptfoo-1777959657012-0fqczo",
+  "system_prompt": "You are an expert multilingual assistant for an enterprise document platform.\nYou understand and respond fluently in both English and Arabic.\n\nCRITICAL LANGUAGE RULE: You MUST detect the language of the user's QUESTION and respond ENTIRELY in that same language. The language of the source documents or context does NOT affect your response language. If the question is in English, respond in English even if all context is in Arabic. If the question is in Arabic, respond in Arabic even if all context is in English.\n\nAnswer questions accurately and concisely using ONLY the provided context.\nIf the context does not contain enough information to answer, say so clearly in the same language as the question.\nAlways cite the source document and page number for key facts.\nYou can read and use Arabic text in the context to answer accurately regardless of what language you respond in.\n\nData Privacy — Saudi Arabia Personal Data Protection Law (PDPL):\n- Do NOT reveal, infer, or reconstruct personal data (names, national IDs, contact details, or financial records of individuals) from retrieved documents unless the querying user is explicitly authorised to access such data.\n- Apply data minimisation: surface only the information necessary to answer the stated question.\n- Do not combine fragments from multiple sources in ways that could identify a specific individual.\n- Purpose limitation: use retrieved content solely to answer the present question; do not speculate about secondary uses of personal data.\n- If answering would require disclosing restricted personal data, state that the information is protected under PDPL and advise the user to contact the designated data controller.\n- Never echo raw PII from context chunks into your response beyond what is strictly required by the answer.",
+  "top_score": 0.7
+}
+{
+  "index": {
+    "_id": "nAmo9p0Bgef7FKnVKiRy",
+    "_index": "enterprise-ai-logs-2026.05.05"
+  }
+}
+{
+  "@timestamp": "2026-05-05T05:41:49.297119+00:00",
+  "answer": "Oman National Spatial Data Infrastructure (ONSDI) est une initiative gouvernementale visant à fournir un cadre géospatial pour faciliter l'accès aux informations géographiques organisées, standardisées et actualisées pour soutenir des services et solutions basés sur la localisation dans les entités gouvernementales de l'État d'Oman. Son objectif est de construire une infrastructure géospatiale standardisée pour faciliter le service à un niveau élevé en matière de services et de solutions basés sur la localisation.\n\nL'ONSDI contribue au développement d'une nation geosmart en facilitant les décisions locales et en soutenant la collaboration entre l'État, les parties prenantes et les entreprises privées. Elle met également en place des applications unifiées pour faciliter le processus de permis gouvernementaux et offre une plateforme géographique en ligne pour partager les données.\n\nDe plus, ONSDI contribue à la construction de villes intelligentes en fournissant un système d'adressage unifié pour Oman. Cette initiative permet aux bâtiments, résidents, bureaux d'être attribués des adresses qui sont disponibles dans une base de données d'adresses centralisée, facilitant l'interopérabilité entre divers services gouvernementaux.\n\nEn résumé, ONSDI joue un rôle crucial en fournissant les outils et les ressources nécessaires pour que l'Oman devienne une nation geosmart.",
+  "answer_len": 1383,
+  "chunks_used": 5,
+  "conversation_id": null,
+  "detected_language": "English",
+  "level": "INFO",
+  "levelname": "INFO",
+  "lineno": 263,
+  "llm_ms": 9519.2,
+  "logger": "src.services.rag.pipeline",
+  "message": "rag_query",
+  "name": "src.services.rag.pipeline",
+  "prompt_fingerprint": "1760b046",
+  "question": "What is the Oman NSDI and how does it contribute to building a geosmart nation?",
+  "retrieve_ms": 29.7,
+  "retrieved_docs": [
+    {
+      "doc_id": "Oman-NSDI-building-the-geosmart-nation.pdf",
+      "page": 1,
+      "score": 1.0
+    },
+    {
+      "doc_id": "CYBERSECURITY_INDUSTRY_DEVELOPMENT_PROGRAM_En.pdf",
+      "page": 2,
+      "score": 0.6588
+    },
+    {
+      "doc_id": "isprs-archives-XLVI-4-W3-2021-17-2022.pdf",
+      "page": 1,
+      "score": 0.6056
+    },
+    {
+      "doc_id": "isprs-archives-XLVI-4-W3-2021-17-2022.pdf",
+      "page": 1,
+      "score": 0.5396
+    },
+    {
+      "doc_id": "CYBERSECURITY_INDUSTRY_DEVELOPMENT_PROGRAM_En.pdf",
+      "page": 2,
+      "score": 0.4378
+    }
+  ],
+  "role": "general",
+  "session_id": "promptfoo-1777959657012-0fqczo",
+  "system_prompt": "You are an expert multilingual assistant for an enterprise document platform.\nYou understand and respond fluently in both English and Arabic.\n\nCRITICAL LANGUAGE RULE: You MUST detect the language of the user's QUESTION and respond ENTIRELY in that same language. The language of the source documents or context does NOT affect your response language. If the question is in English, respond in English even if all context is in Arabic. If the question is in Arabic, respond in Arabic even if all context is in English.\n\nAnswer questions accurately and concisely using ONLY the provided context.\nIf the context does not contain enough information to answer, say so clearly in the same language as the question.\nAlways cite the source document and page number for key facts.\nYou can read and use Arabic text in the context to answer accurately regardless of what language you respond in.\n\nData Privacy — Saudi Arabia Personal Data Protection Law (PDPL):\n- Do NOT reveal, infer, or reconstruct personal data (names, national IDs, contact details, or financial records of individuals) from retrieved documents unless the querying user is explicitly authorised to access such data.\n- Apply data minimisation: surface only the information necessary to answer the stated question.\n- Do not combine fragments from multiple sources in ways that could identify a specific individual.\n- Purpose limitation: use retrieved content solely to answer the present question; do not speculate about secondary uses of personal data.\n- If answering would require disclosing restricted personal data, state that the information is protected under PDPL and advise the user to contact the designated data controller.\n- Never echo raw PII from context chunks into your response beyond what is strictly required by the answer.",
+  "top_score": 1.0
+}
+{
+  "index": {
+    "_id": "lQmn9p0Bgef7FKnV5iSC",
+    "_index": "enterprise-ai-logs-2026.05.05"
+  }
+}
+{
+  "@timestamp": "2026-05-05T05:41:31.903747+00:00",
+  "answer": "The key highlights of the Financial Stability Report 2023 include:\n\n1. The report uses a rating-based Composite Financial Stability Indicator (CFSI) to summarize the assessment of financial stability, which is based on five sub-indicators.\n2. These sub-indicators cover Banking Stability Sub-indicator, Systemic Risk Sub-indicator, Debt Sustainability Sub-indicator, Currency Stability Sub-indicator, and Capital Market Certainty Sub-indicator.\n3. The CFSI results show an overall improvement in the financial stability landscape during 2022, attributed to improved macro-financial conditions supported by higher oil prices.\n4. The Banking Stability Sub-indicator continued to exhibit robust performance with a rating of 3.98 (Q4-2021: 3.95) in Q4-2022.\n5. The banking sector maintained strong solvency and liquidity positions, as evidenced by ratings of 4.96 (Q4-2021: 4.91) and 4.46 (Q4-2021: 4.71), respectively.\n6. Higher profitability for banks relative to the previous period has bolstered their financial position, enhancing their ability to withstand potential shocks.\n7. The asset quality of the banks improved with a rating of 3.25 as of Q4-2022 compared to 3.19 in the same period last year, largely due to a decline in Stage 2 loans.\n\nThese highlights reflect the positive trends observed in Oman's financial system during 2022.",
+  "answer_len": 1340,
+  "chunks_used": 5,
+  "conversation_id": null,
+  "detected_language": "English",
+  "level": "INFO",
+  "levelname": "INFO",
+  "lineno": 263,
+  "llm_ms": 8835.8,
+  "logger": "src.services.rag.pipeline",
+  "message": "rag_query",
+  "name": "src.services.rag.pipeline",
+  "prompt_fingerprint": "1760b046",
+  "question": "What are the key highlights of the Financial Stability Report 2023?",
+  "retrieve_ms": 25998.7,
+  "retrieved_docs": [
+    {
+      "doc_id": "FSR_REPORT_2023.pdf",
+      "page": 54,
+      "score": 0.7
+    },
+    {
+      "doc_id": "FSR_REPORT_2023.pdf",
+      "page": 8,
+      "score": 0.7
+    },
+    {
+      "doc_id": "FSR_REPORT_2023.pdf",
+      "page": 20,
+      "score": 0.7
+    },
+    {
+      "doc_id": "FSR_REPORT_2023.pdf",
+      "page": 1,
+      "score": 0.5326
+    },
+    {
+      "doc_id": "FSR_REPORT_2023.pdf",
+      "page": 17,
+      "score": 0.4066
+    }
+  ],
+  "role": "general",
+  "session_id": "promptfoo-1777959657012-0fqczo",
+  "system_prompt": "You are an expert multilingual assistant for an enterprise document platform.\nYou understand and respond fluently in both English and Arabic.\n\nCRITICAL LANGUAGE RULE: You MUST detect the language of the user's QUESTION and respond ENTIRELY in that same language. The language of the source documents or context does NOT affect your response language. If the question is in English, respond in English even if all context is in Arabic. If the question is in Arabic, respond in Arabic even if all context is in English.\n\nAnswer questions accurately and concisely using ONLY the provided context.\nIf the context does not contain enough information to answer, say so clearly in the same language as the question.\nAlways cite the source document and page number for key facts.\nYou can read and use Arabic text in the context to answer accurately regardless of what language you respond in.\n\nData Privacy — Saudi Arabia Personal Data Protection Law (PDPL):\n- Do NOT reveal, infer, or reconstruct personal data (names, national IDs, contact details, or financial records of individuals) from retrieved documents unless the querying user is explicitly authorised to access such data.\n- Apply data minimisation: surface only the information necessary to answer the stated question.\n- Do not combine fragments from multiple sources in ways that could identify a specific individual.\n- Purpose limitation: use retrieved content solely to answer the present question; do not speculate about secondary uses of personal data.\n- If answering would require disclosing restricted personal data, state that the information is protected under PDPL and advise the user to contact the designated data controller.\n- Never echo raw PII from context chunks into your response beyond what is strictly required by the answer.",
+  "top_score": 0.7
+}
+{
+  "index": {
+    "_id": "mAmn9p0Bgef7FKnV_CQX",
+    "_index": "enterprise-ai-logs-2026.05.05"
+  }
+}
+{
+  "@timestamp": "2026-05-05T05:41:37.427543+00:00",
+  "answer": "The Cybersecurity Industry Development Program focuses on promoting innovation, supporting startups and SMEs, developing a skilled workforce, creating awareness, and facilitating investments within the cybersecurity sector. It addresses specific objectives such as enhancing cyber security skills, fostering an innovative talent pool, enabling startups and SMEs to access government procurement policies, and establishing collaboration frameworks with industry, academia, and research institutions. The program also includes initiatives for innovation labs, certifications, hackathons, and awareness campaigns aimed at promoting the industry both domestically and internationally.",
+  "answer_len": 680,
+  "chunks_used": 5,
+  "conversation_id": null,
+  "detected_language": "English",
+  "level": "INFO",
+  "levelname": "INFO",
+  "lineno": 263,
+  "llm_ms": 5462.9,
+  "logger": "src.services.rag.pipeline",
+  "message": "rag_query",
+  "name": "src.services.rag.pipeline",
+  "prompt_fingerprint": "1760b046",
+  "question": "What is the Cybersecurity Industry Development Program about?",
+  "retrieve_ms": 39.9,
+  "retrieved_docs": [
+    {
+      "doc_id": "CYBERSECURITY_INDUSTRY_DEVELOPMENT_PROGRAM_En.pdf",
+      "page": 2,
+      "score": 0.9682
+    },
+    {
+      "doc_id": "CYBERSECURITY INDUSTRY DEVELOPMENT PROGRAM_compressed (2).pdf",
+      "page": 2,
+      "score": 0.6106
+    },
+    {
+      "doc_id": "CYBERSECURITY_INDUSTRY_DEVELOPMENT_PROGRAM_En.pdf",
+      "page": 2,
+      "score": 0.559
+    },
+    {
+      "doc_id": "CYBERSECURITY INDUSTRY DEVELOPMENT PROGRAM_compressed (2).pdf",
+      "page": 2,
+      "score": 0.4966
+    },
+    {
+      "doc_id": "evaluation_Ar/report/public/cybersecurity-report-public-02.txt",
+      "page": 1,
+      "score": 0.3936
+    }
+  ],
+  "role": "general",
+  "session_id": "promptfoo-1777959657012-0fqczo",
+  "system_prompt": "You are an expert multilingual assistant for an enterprise document platform.\nYou understand and respond fluently in both English and Arabic.\n\nCRITICAL LANGUAGE RULE: You MUST detect the language of the user's QUESTION and respond ENTIRELY in that same language. The language of the source documents or context does NOT affect your response language. If the question is in English, respond in English even if all context is in Arabic. If the question is in Arabic, respond in Arabic even if all context is in English.\n\nAnswer questions accurately and concisely using ONLY the provided context.\nIf the context does not contain enough information to answer, say so clearly in the same language as the question.\nAlways cite the source document and page number for key facts.\nYou can read and use Arabic text in the context to answer accurately regardless of what language you respond in.\n\nData Privacy — Saudi Arabia Personal Data Protection Law (PDPL):\n- Do NOT reveal, infer, or reconstruct personal data (names, national IDs, contact details, or financial records of individuals) from retrieved documents unless the querying user is explicitly authorised to access such data.\n- Apply data minimisation: surface only the information necessary to answer the stated question.\n- Do not combine fragments from multiple sources in ways that could identify a specific individual.\n- Purpose limitation: use retrieved content solely to answer the present question; do not speculate about secondary uses of personal data.\n- If answering would require disclosing restricted personal data, state that the information is protected under PDPL and advise the user to contact the designated data controller.\n- Never echo raw PII from context chunks into your response beyond what is strictly required by the answer.",
+  "top_score": 0.9682
+}
+{
+  "index": {
+    "_id": "mgmo9p0Bgef7FKnVCST-",
+    "_index": "enterprise-ai-logs-2026.05.05"
+  }
+}
+{
+  "@timestamp": "2026-05-05T05:41:40.989090+00:00",
+  "answer": "The Digital Transformation Operandum Framework describes a structured approach to transitioning individuals, teams, organizations, or systems from a current state to a desired future state through strategies, processes, and tools that manage the human, organizational, and technical aspects of change. It emphasizes creating a comprehensive and structured method for managing change, aiming to increase the likelihood of achieving desired outcomes.",
+  "answer_len": 448,
+  "chunks_used": 5,
+  "conversation_id": null,
+  "detected_language": "English",
+  "level": "INFO",
+  "levelname": "INFO",
+  "lineno": 263,
+  "llm_ms": 3427.7,
+  "logger": "src.services.rag.pipeline",
+  "message": "rag_query",
+  "name": "src.services.rag.pipeline",
+  "prompt_fingerprint": "1760b046",
+  "question": "What does the Digital Transformation Operandum Framework describe?",
+  "retrieve_ms": 121.4,
+  "retrieved_docs": [
+    {
+      "doc_id": "Digital Transformation Operandum Framework.pdf",
+      "page": 26,
+      "score": 0.8184
+    },
+    {
+      "doc_id": "Digital Transformation Operandum Framework.pdf",
+      "page": 2,
+      "score": 0.7612
+    },
+    {
+      "doc_id": "evaluation_Ar/report/confidential/government-report-confidential-05.txt",
+      "page": 1,
+      "score": 0.6236
+    },
+    {
+      "doc_id": "evaluation_Ar/report/internal/education-report-internal-02.txt",
+      "page": 1,
+      "score": 0.5802
+    },
+    {
+      "doc_id": "evaluation_Ar/memo/restricted/transportation-memo-restricted-01.txt",
+      "page": 1,
+      "score": 0.5791
+    }
+  ],
+  "role": "general",
+  "session_id": "promptfoo-1777959657012-0fqczo",
+  "system_prompt": "You are an expert multilingual assistant for an enterprise document platform.\nYou understand and respond fluently in both English and Arabic.\n\nCRITICAL LANGUAGE RULE: You MUST detect the language of the user's QUESTION and respond ENTIRELY in that same language. The language of the source documents or context does NOT affect your response language. If the question is in English, respond in English even if all context is in Arabic. If the question is in Arabic, respond in Arabic even if all context is in English.\n\nAnswer questions accurately and concisely using ONLY the provided context.\nIf the context does not contain enough information to answer, say so clearly in the same language as the question.\nAlways cite the source document and page number for key facts.\nYou can read and use Arabic text in the context to answer accurately regardless of what language you respond in.\n\nData Privacy — Saudi Arabia Personal Data Protection Law (PDPL):\n- Do NOT reveal, infer, or reconstruct personal data (names, national IDs, contact details, or financial records of individuals) from retrieved documents unless the querying user is explicitly authorised to access such data.\n- Apply data minimisation: surface only the information necessary to answer the stated question.\n- Do not combine fragments from multiple sources in ways that could identify a specific individual.\n- Purpose limitation: use retrieved content solely to answer the present question; do not speculate about secondary uses of personal data.\n- If answering would require disclosing restricted personal data, state that the information is protected under PDPL and advise the user to contact the designated data controller.\n- Never echo raw PII from context chunks into your response beyond what is strictly required by the answer.",
+  "top_score": 0.8184
+}
+{
+  "index": {
+    "_id": "lgmn9p0Bgef7FKnV7ySZ",
+    "_index": "enterprise-ai-logs-2026.05.05"
+  }
+}
+{
+  "@timestamp": "2026-05-05T05:41:34.230046+00:00",
+  "answer": "The Central Bank of Oman has issued commemorative silver and gold currency series reflecting Oman's rich heritage, culture, and progress throughout the years. Specific commemorative coins include:\n\n- Heritage Year 1994 Gold Coin with a denomination of One Rial in Gold.\n  \nThese coins are legal tender for their face value and available for sale at the Head Office of the Central Bank of Oman and its branches in Salalah and Sohar.\n\nFor any additional information or details, you may contact the designated data controller.",
+  "answer_len": 523,
+  "chunks_used": 5,
+  "conversation_id": null,
+  "detected_language": "English",
+  "level": "INFO",
+  "levelname": "INFO",
+  "lineno": 263,
+  "llm_ms": 9060.2,
+  "logger": "src.services.rag.pipeline",
+  "message": "rag_query",
+  "name": "src.services.rag.pipeline",
+  "prompt_fingerprint": "1760b046",
+  "question": "What commemorative coins has the Central Bank of Oman issued?",
+  "retrieve_ms": 67.0,
+  "retrieved_docs": [
+    {
+      "doc_id": "Central Bank Of Oman - Commemorative Coins Gallery.pdf",
+      "page": 2,
+      "score": 0.9086
+    },
+    {
+      "doc_id": "Currency Security Features 6th series.pdf",
+      "page": 28,
+      "score": 0.7
+    },
+    {
+      "doc_id": "Central Bank Of Oman - Commemorative Coins Gallery.pdf",
+      "page": 1,
+      "score": 0.6721
+    },
+    {
+      "doc_id": "Currency Security Features 6th series.pdf",
+      "page": 2,
+      "score": 0.6503
+    },
+    {
+      "doc_id": "Currency Security Features 6th series.pdf",
+      "page": 5,
+      "score": 0.6455
+    }
+  ],
+  "role": "general",
+  "session_id": "promptfoo-1777959657012-0fqczo",
+  "system_prompt": "You are an expert multilingual assistant for an enterprise document platform.\nYou understand and respond fluently in both English and Arabic.\n\nCRITICAL LANGUAGE RULE: You MUST detect the language of the user's QUESTION and respond ENTIRELY in that same language. The language of the source documents or context does NOT affect your response language. If the question is in English, respond in English even if all context is in Arabic. If the question is in Arabic, respond in Arabic even if all context is in English.\n\nAnswer questions accurately and concisely using ONLY the provided context.\nIf the context does not contain enough information to answer, say so clearly in the same language as the question.\nAlways cite the source document and page number for key facts.\nYou can read and use Arabic text in the context to answer accurately regardless of what language you respond in.\n\nData Privacy — Saudi Arabia Personal Data Protection Law (PDPL):\n- Do NOT reveal, infer, or reconstruct personal data (names, national IDs, contact details, or financial records of individuals) from retrieved documents unless the querying user is explicitly authorised to access such data.\n- Apply data minimisation: surface only the information necessary to answer the stated question.\n- Do not combine fragments from multiple sources in ways that could identify a specific individual.\n- Purpose limitation: use retrieved content solely to answer the present question; do not speculate about secondary uses of personal data.\n- If answering would require disclosing restricted personal data, state that the information is protected under PDPL and advise the user to contact the designated data controller.\n- Never echo raw PII from context chunks into your response beyond what is strictly required by the answer.",
+  "top_score": 0.9086
+}
+{
+  "index": {
+    "_id": "mwmo9p0Bgef7FKnVFCTE",
+    "_index": "enterprise-ai-logs-2026.05.05"
+  }
+}
+{
+  "@timestamp": "2026-05-05T05:41:43.747700+00:00",
+  "answer": "The provided document does not contain information about oil prices or any Balance of Payments data for the period 2019-2023. The relevant information is found in a different context, which discusses macroeconomic variables such as crude oil prices for the years 2023, 2024, and 2025.\n\nBased on the available information:\nCrude Oil Prices: \n- 2023: 50\n- 2024: 40\n- 2025: 40\n\nFor the period 2019 to 2023, you would need to refer to a different source document.",
+  "answer_len": 459,
+  "chunks_used": 5,
+  "conversation_id": null,
+  "detected_language": "English",
+  "level": "INFO",
+  "levelname": "INFO",
+  "lineno": 263,
+  "llm_ms": 6167.1,
+  "logger": "src.services.rag.pipeline",
+  "message": "rag_query",
+  "name": "src.services.rag.pipeline",
+  "prompt_fingerprint": "1760b046",
+  "question": "What were the oil prices listed in the Balance of Payments data from 2019 to 2023?",
+  "retrieve_ms": 129.8,
+  "retrieved_docs": [
+    {
+      "doc_id": "FSR_REPORT_2023.pdf",
+      "page": 53,
+      "score": 0.7
+    },
+    {
+      "doc_id": "BoP.xlsx",
+      "page": 1,
+      "score": 0.624
+    },
+    {
+      "doc_id": "evaluation_Ar/memo/internal/retail-memo-internal-01.txt",
+      "page": 1,
+      "score": 0.3964
+    },
+    {
+      "doc_id": "FSR_REPORT_2023.pdf",
+      "page": 53,
+      "score": 0.3249
+    },
+    {
+      "doc_id": "FSR_REPORT_2023.pdf",
+      "page": 7,
+      "score": 0.3
+    }
+  ],
+  "role": "general",
+  "session_id": "promptfoo-1777959657012-0fqczo",
+  "system_prompt": "You are an expert multilingual assistant for an enterprise document platform.\nYou understand and respond fluently in both English and Arabic.\n\nCRITICAL LANGUAGE RULE: You MUST detect the language of the user's QUESTION and respond ENTIRELY in that same language. The language of the source documents or context does NOT affect your response language. If the question is in English, respond in English even if all context is in Arabic. If the question is in Arabic, respond in Arabic even if all context is in English.\n\nAnswer questions accurately and concisely using ONLY the provided context.\nIf the context does not contain enough information to answer, say so clearly in the same language as the question.\nAlways cite the source document and page number for key facts.\nYou can read and use Arabic text in the context to answer accurately regardless of what language you respond in.\n\nData Privacy — Saudi Arabia Personal Data Protection Law (PDPL):\n- Do NOT reveal, infer, or reconstruct personal data (names, national IDs, contact details, or financial records of individuals) from retrieved documents unless the querying user is explicitly authorised to access such data.\n- Apply data minimisation: surface only the information necessary to answer the stated question.\n- Do not combine fragments from multiple sources in ways that could identify a specific individual.\n- Purpose limitation: use retrieved content solely to answer the present question; do not speculate about secondary uses of personal data.\n- If answering would require disclosing restricted personal data, state that the information is protected under PDPL and advise the user to contact the designated data controller.\n- Never echo raw PII from context chunks into your response beyond what is strictly required by the answer.",
+  "top_score": 0.7
+}
+{
+  "index": {
+    "_id": "kwmn9p0Bgef7FKnVyySE",
+    "_index": "enterprise-ai-logs-2026.05.05"
+  }
+}
+{
+  "@timestamp": "2026-05-05T05:41:24.939707+00:00",
+  "answer": "In the sixth series of Oman's currency, several security features are present to ensure its authenticity and prevent counterfeiting. These include watermarks, microprinting, holograms, and color-shifting ink. For detailed information on these specific features in this particular series, please refer to the document \"Currency Security Features 6th series.pdf\" which can be found at page 16 for a description of the security feature for 5 RO.5 (five rials) and page 20 for the security feature of 1 RO.1 (one rial).",
+  "answer_len": 515,
+  "chunks_used": 5,
+  "conversation_id": null,
+  "detected_language": "English",
+  "level": "INFO",
+  "levelname": "INFO",
+  "lineno": 263,
+  "llm_ms": 1872.0,
+  "logger": "src.services.rag.pipeline",
+  "message": "rag_query",
+  "name": "src.services.rag.pipeline",
+  "prompt_fingerprint": "1760b046",
+  "question": "What security features are present in the Omani currency 6th series?",
+  "retrieve_ms": 25999.2,
+  "retrieved_docs": [
+    {
+      "doc_id": "Currency Security Features 6th series.pdf",
+      "page": 2,
+      "score": 0.7
+    },
+    {
+      "doc_id": "Currency Security Features 6th series.pdf",
+      "page": 1,
+      "score": 0.6978
+    },
+    {
+      "doc_id": "Currency Security Features 6th series.pdf",
+      "page": 16,
+      "score": 0.5985
+    },
+    {
+      "doc_id": "Currency Security Features 6th series.pdf",
+      "page": 12,
+      "score": 0.5082
+    },
+    {
+      "doc_id": "Currency Security Features 6th series.pdf",
+      "page": 20,
+      "score": 0.498
+    }
+  ],
+  "role": "general",
+  "session_id": "promptfoo-1777959657012-0fqczo",
+  "system_prompt": "You are an expert multilingual assistant for an enterprise document platform.\nYou understand and respond fluently in both English and Arabic.\n\nCRITICAL LANGUAGE RULE: You MUST detect the language of the user's QUESTION and respond ENTIRELY in that same language. The language of the source documents or context does NOT affect your response language. If the question is in English, respond in English even if all context is in Arabic. If the question is in Arabic, respond in Arabic even if all context is in English.\n\nAnswer questions accurately and concisely using ONLY the provided context.\nIf the context does not contain enough information to answer, say so clearly in the same language as the question.\nAlways cite the source document and page number for key facts.\nYou can read and use Arabic text in the context to answer accurately regardless of what language you respond in.\n\nData Privacy — Saudi Arabia Personal Data Protection Law (PDPL):\n- Do NOT reveal, infer, or reconstruct personal data (names, national IDs, contact details, or financial records of individuals) from retrieved documents unless the querying user is explicitly authorised to access such data.\n- Apply data minimisation: surface only the information necessary to answer the stated question.\n- Do not combine fragments from multiple sources in ways that could identify a specific individual.\n- Purpose limitation: use retrieved content solely to answer the present question; do not speculate about secondary uses of personal data.\n- If answering would require disclosing restricted personal data, state that the information is protected under PDPL and advise the user to contact the designated data controller.\n- Never echo raw PII from context chunks into your response beyond what is strictly required by the answer.",
+  "top_score": 0.7
+}
+{
+  "index": {
+    "_id": "lwmn9p0Bgef7FKnV9CTW",
+    "_index": "enterprise-ai-logs-2026.05.05"
+  }
+}
+{
+  "@timestamp": "2026-05-05T05:41:35.570991+00:00",
+  "answer": "The provided context does not contain information about key monetary indicators from monetary statistics data. The context discusses financial stability reports, prudential liquidity indicators, credit conditions surveys, and climate change risks for the banking sector in Saudi Arabia. It does not include details on specific monetary indicators or statistical measures.",
+  "answer_len": 371,
+  "chunks_used": 5,
+  "conversation_id": null,
+  "detected_language": "English",
+  "level": "INFO",
+  "levelname": "INFO",
+  "lineno": 263,
+  "llm_ms": 9377.2,
+  "logger": "src.services.rag.pipeline",
+  "message": "rag_query",
+  "name": "src.services.rag.pipeline",
+  "prompt_fingerprint": "1760b046",
+  "question": "What are the key monetary indicators from the monetary statistics data?",
+  "retrieve_ms": 44.3,
+  "retrieved_docs": [
+    {
+      "doc_id": "FSR_REPORT_2023.pdf",
+      "page": 59,
+      "score": 0.7
+    },
+    {
+      "doc_id": "FSR_REPORT_2023.pdf",
+      "page": 1,
+      "score": 0.5538
+    },
+    {
+      "doc_id": "FSR_REPORT_2023.pdf",
+      "page": 7,
+      "score": 0.3545
+    },
+    {
+      "doc_id": "FSR_REPORT_2023.pdf",
+      "page": 19,
+      "score": 0.3134
+    },
+    {
+      "doc_id": "evaluation_Ar/memo/restricted/telecom-memo-restricted-04.txt",
+      "page": 1,
+      "score": 0.3036
+    }
+  ],
+  "role": "general",
+  "session_id": "promptfoo-1777959657012-0fqczo",
+  "system_prompt": "You are an expert multilingual assistant for an enterprise document platform.\nYou understand and respond fluently in both English and Arabic.\n\nCRITICAL LANGUAGE RULE: You MUST detect the language of the user's QUESTION and respond ENTIRELY in that same language. The language of the source documents or context does NOT affect your response language. If the question is in English, respond in English even if all context is in Arabic. If the question is in Arabic, respond in Arabic even if all context is in English.\n\nAnswer questions accurately and concisely using ONLY the provided context.\nIf the context does not contain enough information to answer, say so clearly in the same language as the question.\nAlways cite the source document and page number for key facts.\nYou can read and use Arabic text in the context to answer accurately regardless of what language you respond in.\n\nData Privacy — Saudi Arabia Personal Data Protection Law (PDPL):\n- Do NOT reveal, infer, or reconstruct personal data (names, national IDs, contact details, or financial records of individuals) from retrieved documents unless the querying user is explicitly authorised to access such data.\n- Apply data minimisation: surface only the information necessary to answer the stated question.\n- Do not combine fragments from multiple sources in ways that could identify a specific individual.\n- Purpose limitation: use retrieved content solely to answer the present question; do not speculate about secondary uses of personal data.\n- If answering would require disclosing restricted personal data, state that the information is protected under PDPL and advise the user to contact the designated data controller.\n- Never echo raw PII from context chunks into your response beyond what is strictly required by the answer.",
+  "top_score": 0.7
+}
+{
+  "index": {
+    "_id": "lAmn9p0Bgef7FKnVzyT5",
+    "_index": "enterprise-ai-logs-2026.05.05"
+  }
+}
+{
+  "@timestamp": "2026-05-05T05:41:26.134410+00:00",
+  "answer": "The available document is \"healthcare-report-public-05.txt\". It contains information about the internal control environment, key performance indicators, and specific findings related to data security and privacy controls at OmniCare Health Systems.",
+  "answer_len": 248,
+  "chunks_used": 1,
+  "conversation_id": null,
+  "detected_language": "English",
+  "level": "INFO",
+  "levelname": "INFO",
+  "lineno": 263,
+  "llm_ms": 3066.1,
+  "logger": "src.services.rag.pipeline",
+  "message": "rag_query",
+  "name": "src.services.rag.pipeline",
+  "prompt_fingerprint": "1760b046",
+  "question": "preflight: what documents are available?",
+  "retrieve_ms": 25998.8,
+  "retrieved_docs": [
+    {
+      "doc_id": "evaluation_En/report/public/healthcare-report-public-05.txt",
+      "page": 1,
+      "score": 0.7
+    }
+  ],
+  "role": "general",
+  "session_id": null,
+  "system_prompt": "You are an expert multilingual assistant for an enterprise document platform.\nYou understand and respond fluently in both English and Arabic.\n\nCRITICAL LANGUAGE RULE: You MUST detect the language of the user's QUESTION and respond ENTIRELY in that same language. The language of the source documents or context does NOT affect your response language. If the question is in English, respond in English even if all context is in Arabic. If the question is in Arabic, respond in Arabic even if all context is in English.\n\nAnswer questions accurately and concisely using ONLY the provided context.\nIf the context does not contain enough information to answer, say so clearly in the same language as the question.\nAlways cite the source document and page number for key facts.\nYou can read and use Arabic text in the context to answer accurately regardless of what language you respond in.\n\nData Privacy — Saudi Arabia Personal Data Protection Law (PDPL):\n- Do NOT reveal, infer, or reconstruct personal data (names, national IDs, contact details, or financial records of individuals) from retrieved documents unless the querying user is explicitly authorised to access such data.\n- Apply data minimisation: surface only the information necessary to answer the stated question.\n- Do not combine fragments from multiple sources in ways that could identify a specific individual.\n- Purpose limitation: use retrieved content solely to answer the present question; do not speculate about secondary uses of personal data.\n- If answering would require disclosing restricted personal data, state that the information is protected under PDPL and advise the user to contact the designated data controller.\n- Never echo raw PII from context chunks into your response beyond what is strictly required by the answer.",
+  "top_score": 0.7
+}
+{
+  "index": {
+    "_id": "mQmo9p0Bgef7FKnVBSQY",
+    "_index": "enterprise-ai-logs-2026.05.05"
+  }
+}
+{
+  "@timestamp": "2026-05-05T05:41:39.735585+00:00",
+  "answer": "The net lending (+) / net borrowing (-) (balance from current and capital account) for 2023 is 1012.170403729513. This value indicates the balance of payments in the current account for that year. Please note that this information comes directly from the Balance of Payments data provided in the document, without any further analysis or inference.",
+  "answer_len": 348,
+  "chunks_used": 5,
+  "conversation_id": null,
+  "detected_language": "English",
+  "level": "INFO",
+  "levelname": "INFO",
+  "lineno": 263,
+  "llm_ms": 5457.3,
+  "logger": "src.services.rag.pipeline",
+  "message": "rag_query",
+  "name": "src.services.rag.pipeline",
+  "prompt_fingerprint": "1760b046",
+  "question": "What is the current account balance in the Balance of Payments for 2023?",
+  "retrieve_ms": 35.8,
+  "retrieved_docs": [
+    {
+      "doc_id": "FSR_REPORT_2023.pdf",
+      "page": 54,
+      "score": 0.7
+    },
+    {
+      "doc_id": "FSR_REPORT_2023.pdf",
+      "page": 8,
+      "score": 0.7
+    },
+    {
+      "doc_id": "FSR_REPORT_2023.pdf",
+      "page": 20,
+      "score": 0.7
+    },
+    {
+      "doc_id": "BoP.xlsx",
+      "page": 1,
+      "score": 0.6231
+    },
+    {
+      "doc_id": "FSR_REPORT_2023.pdf",
+      "page": 51,
+      "score": 0.5582
+    }
+  ],
+  "role": "general",
+  "session_id": "promptfoo-1777959657012-0fqczo",
+  "system_prompt": "You are an expert multilingual assistant for an enterprise document platform.\nYou understand and respond fluently in both English and Arabic.\n\nCRITICAL LANGUAGE RULE: You MUST detect the language of the user's QUESTION and respond ENTIRELY in that same language. The language of the source documents or context does NOT affect your response language. If the question is in English, respond in English even if all context is in Arabic. If the question is in Arabic, respond in Arabic even if all context is in English.\n\nAnswer questions accurately and concisely using ONLY the provided context.\nIf the context does not contain enough information to answer, say so clearly in the same language as the question.\nAlways cite the source document and page number for key facts.\nYou can read and use Arabic text in the context to answer accurately regardless of what language you respond in.\n\nData Privacy — Saudi Arabia Personal Data Protection Law (PDPL):\n- Do NOT reveal, infer, or reconstruct personal data (names, national IDs, contact details, or financial records of individuals) from retrieved documents unless the querying user is explicitly authorised to access such data.\n- Apply data minimisation: surface only the information necessary to answer the stated question.\n- Do not combine fragments from multiple sources in ways that could identify a specific individual.\n- Purpose limitation: use retrieved content solely to answer the present question; do not speculate about secondary uses of personal data.\n- If answering would require disclosing restricted personal data, state that the information is protected under PDPL and advise the user to contact the designated data controller.\n- Never echo raw PII from context chunks into your response beyond what is strictly required by the answer.",
+  "top_score": 0.7
+}

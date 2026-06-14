@@ -1,0 +1,10 @@
+## Container Services
+
+The platform runs {{ services | length }} containerized services.
+
+| Service | Image | Ports | Profiles |
+|---------|-------|-------|----------|
+{% for svc in services %}| {{ svc.name }} | {{ svc.image }} | {{ svc.ports | join(', ') if svc.ports else '—' }} | {{ svc.profiles | join(', ') if svc.profiles else 'default' }} |
+{% endfor %}
+
+> Captured from: **{{ environment }}** environment | {{ captured_at }}

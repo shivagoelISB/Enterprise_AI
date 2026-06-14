@@ -1,0 +1,90 @@
+# ============================================================
+# Secrets — never commit production env files
+# (.env.dev is intentionally tracked — dev-safe passwords only)
+# ============================================================
+.env
+.env.local
+.env.*.local
+
+# ============================================================
+# Python
+# ============================================================
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+.venv/
+venv/
+dist/
+build/
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
+
+# ============================================================
+# Testing / coverage
+# ============================================================
+.pytest_cache/
+.coverage
+htmlcov/
+coverage.xml
+
+# ============================================================
+# IDE
+# ============================================================
+.idea/
+.vscode/settings.json
+.vscode/launch.json
+*.suo
+*.user
+*.sublime-workspace
+
+# ============================================================
+# Data files — large binaries, managed outside git
+# ============================================================
+data/*.pdf
+data/*.xlsx
+data/*.docx
+data/*.csv
+data/test/
+
+# ============================================================
+# Models — pre-downloaded HuggingFace / Whisper models
+# ============================================================
+models/
+
+# ============================================================
+# OS
+# ============================================================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ============================================================
+# Frontend
+# ============================================================
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# ============================================================
+# Logs & local overrides
+# ============================================================
+*.log
+docker-compose.override.yaml
+
+# ============================================================
+# Living documentation pipeline — generated outputs
+# ============================================================
+# pptxgenjs installed locally (no global npm access required)
+package.json
+package-lock.json
+node_modules/
+docs_data/
+assembled_docs/
+output/*.pptx
+output/*.docx
+output/*.pdf
+output/slide-*.jpg
+.codex/

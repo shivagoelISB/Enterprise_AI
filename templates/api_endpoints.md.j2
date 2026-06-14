@@ -1,0 +1,24 @@
+## API Endpoints
+
+The platform exposes **{{ endpoints | length }}** endpoints.
+
+{% set tags = endpoints | map(attribute='tags') | sum(start=[]) | unique | list %}
+{% for tag in tags %}
+### {{ tag }}
+
+| Method | Path | Summary |
+|--------|------|---------|
+{% for ep in endpoints if tag in ep.tags %}| `{{ ep.method }}` | `{{ ep.path }}` | {{ ep.summary or '—' }} |
+{% endfor %}
+{% endfor %}
+
+{% if endpoints | selectattr('tags', 'equalto', []) | list %}
+### Untagged
+
+| Method | Path | Summary |
+|--------|------|---------|
+{% for ep in endpoints if not ep.tags %}| `{{ ep.method }}` | `{{ ep.path }}` | {{ ep.summary or '—' }} |
+{% endfor %}
+{% endif %}
+
+> Captured from: **{{ environment }}** environment | {{ captured_at }}

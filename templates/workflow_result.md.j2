@@ -1,0 +1,20 @@
+### {{ module }} Workflow
+
+**Status:** {{ status }} | **Captured:** {{ captured_at }} | **Environment:** {{ environment }}
+
+**Input:** {{ input.file }} ({{ "%.1f" | format(input.size_bytes / 1024) }} KB)
+
+| Step | Duration | Records Out |
+|------|----------|-------------|
+{% for step in steps %}| {{ step.name }} | {{ step.duration_ms }}ms | {{ step.records_out }} |
+{% endfor %}
+
+**Models Used:** Embedding: `{{ models_used.embedding }}` | LLM: `{{ models_used.llm or 'N/A' }}`
+
+{% if sample_output %}
+**Sample Output:**
+> {{ sample_output[:300] }}{% if sample_output | length > 300 %}...{% endif %}
+{% endif %}
+{% if errors %}
+**Errors:** {{ errors | join('; ') }}
+{% endif %}

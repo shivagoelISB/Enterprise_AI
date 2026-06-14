@@ -1,0 +1,23 @@
+# NVIDIA GPU overrides.
+#
+# Usage:
+#   docker compose -f docker-compose.yaml -f docker-compose.nvidia_gpu.yaml up -d
+
+services:
+  worker-meeting:
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+
+  ollama:
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]

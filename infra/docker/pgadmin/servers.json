@@ -1,0 +1,15 @@
+{
+  "Servers": {
+    "1": {
+      "Name": "Enterprise AI",
+      "Group": "Servers",
+      "Host": "postgres",
+      "Port": 5432,
+      "MaintenanceDB": "enterprise_ai",
+      "Username": "aiuser",
+      "Password": "devpassword",
+      "SSLMode": "prefer",
+      "PassFile": "/pgpass"
+    }
+  }
+}

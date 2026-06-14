@@ -1,0 +1,101 @@
+# ============================================================
+# Promptfoo RAG Evaluation — Enterprise AI Platform
+#
+# Runs on every PR targeting develop or main.
+# Spins up the dev stack via docker compose, waits for the
+# API to be healthy, then runs promptfoo evals in CI mode.
+#
+# Eval categories:
+#   - Retrieval quality, answer grounding, role-based framing,
+#     Arabic language, safety guardrails, edge cases
+# ============================================================
+
+name: RAG Evals (promptfoo)
+
+on:
+  # Disabled: promptfoo evals are resource-intensive and should be run manually
+  # pull_request:
+  #   branches:
+  #     - develop
+  #     - main
+  workflow_dispatch: {}
+
+concurrency:
+  group: eval-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  eval:
+    name: Promptfoo RAG Evals
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    steps:
+      - name: Free disk space
+        run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache
+          sudo docker image prune -af
+          df -h /
+
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Install promptfoo
+        run: npm install -g promptfoo@0.121.5
+
+      - name: Create .env from example
+        run: cp .env.example .env
+
+      - name: Free up host ports
+        run: |
+          sudo systemctl stop postgresql || true
+          sudo systemctl stop mysql || true
+          sudo systemctl stop redis-server || true
+
+      - name: Start dev stack
+        run: |
+          docker compose -f docker-compose.yaml -f docker-compose.dev.yaml \
+            --env-file .env up -d
+
+      - name: Wait for API to be healthy
+        run: |
+          echo "Waiting for API to be healthy..."
+          for i in $(seq 1 60); do
+            if curl -sf http://localhost:8000/health > /dev/null 2>&1; then
+              echo "API is healthy after $((i * 5))s"
+              exit 0
+            fi
+            echo "  attempt $i/60 — waiting..."
+            sleep 5
+          done
+          echo "API failed to become healthy within 5 minutes"
+          docker compose -f docker-compose.yaml -f docker-compose.dev.yaml logs api --tail 50
+          exit 1
+
+      - name: Run promptfoo evals
+        working-directory: evals
+        run: promptfoo eval --config promptfooconfig.yaml
+        env:
+          PROMPTFOO_DISABLE_TELEMETRY: "1"
+          EVAL_API_URL: "http://localhost:8000"
+
+      - name: Upload eval results
+        uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: promptfoo-results-${{ github.sha }}
+          path: |
+            evals/results/
+            evals/.promptfoo/
+          retention-days: 14
+
+      - name: Stop stack
+        if: always()
+        run: |
+          docker compose -f docker-compose.yaml -f docker-compose.dev.yaml \
+            --env-file .env down

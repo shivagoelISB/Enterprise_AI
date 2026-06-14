@@ -1,0 +1,2569 @@
+{
+  "nodes": [
+    {
+      "id": "SOC 2 Control AC-14",
+      "label": "technology",
+      "color": "#e15759",
+      "docs": "kg_demo/documents/run_20260509_105643/01-policy-customer-data-access-control-remediation.txt, kg_demo/documents/run_20260509_105643/02-report-customer-data-access-control-remediation.txt, kg_demo/documents/run_20260509_105643/03-memo-customer-data-access-control-remediation.txt, kg_demo/documents/run_20260509_115650/02-report-customer-data-access-control-remediation.txt, kg_demo/documents/run_20260509_115650/03-memo-customer-data-access-control-remediation.txt, kg_demo/documents/run_20260509_154706/02-report-customer-data-access-control-remediation.txt, kg_demo/documents/run_20260509_154706/03-memo-customer-data-access-control-remediation.txt, kg_demo/meetings/run_20260509_115650/01-data-governance-review-customer-data-access-control-remediation-1.txt, kg_demo/meetings/run_20260509_115650/02-data-governance-review-customer-data-access-control-remediation-2.txt, kg_demo/meetings/run_20260509_115650/03-data-governance-review-customer-data-access-control-remediation-3.txt, kg_demo/meetings/run_20260509_154706/01-data-governance-review-customer-data-access-control-remediation-1.txt, kg_demo/meetings/run_20260509_154706/02-data-governance-review-customer-data-access-control-remediation-2.txt, kg_demo/meetings/run_20260509_154706/03-data-governance-review-customer-data-access-control-remediation-3.txt"
+    },
+    {
+      "id": "Atlas Identity Gateway",
+      "label": "technology",
+      "color": "#e15759",
+      "docs": "kg_demo/documents/run_20260509_105643/01-policy-customer-data-access-control-remediation.txt, kg_demo/documents/run_20260509_105643/02-report-customer-data-access-control-remediation.txt, kg_demo/documents/run_20260509_105643/03-memo-customer-data-access-control-remediation.txt, kg_demo/documents/run_20260509_115650/01-policy-customer-data-access-control-remediation.txt, kg_demo/documents/run_20260509_115650/02-report-customer-data-access-control-remediation.txt, kg_demo/documents/run_20260509_115650/03-memo-customer-data-access-control-remediation.txt, kg_demo/documents/run_20260509_154706/01-policy-customer-data-access-control-remediation.txt, kg_demo/documents/run_20260509_154706/02-report-customer-data-access-control-remediation.txt, kg_demo/documents/run_20260509_154706/03-memo-customer-data-access-control-remediation.txt, kg_demo/meetings/run_20260509_105643/01-data-governance-review-customer-data-access-control-remediation-1.txt, kg_demo/meetings/run_20260509_105643/02-data-governance-review-customer-data-access-control-remediation-2.txt, kg_demo/meetings/run_20260509_105643/03-data-governance-review-customer-data-access-control-remediation-3.txt, kg_demo/meetings/run_20260509_115650/01-data-governance-review-customer-data-access-control-remediation-1.txt, kg_demo/meetings/run_20260509_115650/02-data-governance-review-customer-data-access-control-remediation-2.txt, kg_demo/meetings/run_20260509_115650/03-data-governance-review-customer-data-access-control-remediation-3.txt, kg_demo/meetings/run_20260509_154706/01-data-governance-review-customer-data-access-control-remediation-1.txt, kg_demo/meetings/run_20260509_154706/02-data-governance-review-customer-data-access-control-remediation-2.txt, kg_demo/meetings/run_20260509_154706/03-data-governance-review-customer-data-access-control-remediation-3.txt"
+    },
+    {
+      "id": "Customer Data Lake",
+      "label": "technology",
+      "color": "#e15759",
+      "docs": "kg_demo/documents/run_20260509_105643/01-policy-customer-data-access-control-remediation.txt, kg_demo/documents/run_20260509_105643/02-report-customer-data-access-control-remediation.txt, kg_demo/documents/run_20260509_105643/03-memo-customer-data-access-control-remediation.txt, kg_demo/documents/run_20260509_115650/01-policy-customer-data-access-control-remediation.txt, kg_demo/documents/run_20260509_115650/02-report-customer-data-access-control-remediation.txt, kg_demo/documents/run_20260509_115650/03-memo-customer-data-access-control-remediation.txt, kg_demo/documents/run_20260509_154706/01-policy-customer-data-access-control-remediation.txt, kg_demo/documents/run_20260509_154706/02-report-customer-data-access-control-remediation.txt, kg_demo/documents/run_20260509_154706/03-memo-customer-data-access-control-remediation.txt, kg_demo/meetings/run_20260509_105643/01-data-governance-review-customer-data-access-control-remediation-1.txt, kg_demo/meetings/run_20260509_105643/02-data-governance-review-customer-data-access-control-remediation-2.txt, kg_demo/meetings/run_20260509_105643/03-data-governance-review-customer-data-access-control-remediation-3.txt, kg_demo/meetings/run_20260509_115650/01-data-governance-review-customer-data-access-control-remediation-1.txt, kg_demo/meetings/run_20260509_115650/02-data-governance-review-customer-data-access-control-remediation-2.txt, kg_demo/meetings/run_20260509_115650/03-data-governance-review-customer-data-access-control-remediation-3.txt, kg_demo/meetings/run_20260509_154706/01-data-governance-review-customer-data-access-control-remediation-1.txt, kg_demo/meetings/run_20260509_154706/02-data-governance-review-customer-data-access-control-remediation-2.txt, kg_demo/meetings/run_20260509_154706/03-data-governance-review-customer-data-access-control-remediation-3.txt"
+    },
+    {
+      "id": "Maya Patel",
+      "label": "person",
+      "color": "#4e79a7",
+      "docs": "kg_demo/documents/run_20260509_105643/01-policy-customer-data-access-control-remediation.txt, kg_demo/documents/run_20260509_105643/02-report-customer-data-access-control-remediation.txt, kg_demo/documents/run_20260509_105643/03-memo-customer-data-access-control-remediation.txt, kg_demo/documents/run_20260509_115650/01-policy-customer-data-access-control-remediation.txt, kg_demo/documents/run_20260509_115650/02-report-customer-data-access-control-remediation.txt, kg_demo/documents/run_20260509_115650/03-memo-customer-data-access-control-remediation.txt, kg_demo/documents/run_20260509_154706/01-policy-customer-data-access-control-remediation.txt, kg_demo/documents/run_20260509_154706/02-report-customer-data-access-control-remediation.txt, kg_demo/documents/run_20260509_154706/03-memo-customer-data-access-control-remediation.txt, kg_demo/meetings/run_20260509_105643/01-data-governance-review-customer-data-access-control-remediation-1.txt, kg_demo/meetings/run_20260509_105643/02-data-governance-review-customer-data-access-control-remediation-2.txt, kg_demo/meetings/run_20260509_105643/03-data-governance-review-customer-data-access-control-remediation-3.txt, kg_demo/meetings/run_20260509_115650/01-data-governance-review-customer-data-access-control-remediation-1.txt, kg_demo/meetings/run_20260509_115650/02-data-governance-review-customer-data-access-control-remediation-2.txt, kg_demo/meetings/run_20260509_115650/03-data-governance-review-customer-data-access-control-remediation-3.txt, kg_demo/meetings/run_20260509_154706/01-data-governance-review-customer-data-access-control-remediation-1.txt, kg_demo/meetings/run_20260509_154706/02-data-governance-review-customer-data-access-control-remediation-2.txt, kg_demo/meetings/run_20260509_154706/03-data-governance-review-customer-data-access-control-remediation-3.txt"
+    },
+    {
+      "id": "Northstar Bank",
+      "label": "organization",
+      "color": "#f28e2b",
+      "docs": "kg_demo/documents/run_20260509_105643/01-policy-customer-data-access-control-remediation.txt, kg_demo/documents/run_20260509_105643/02-report-customer-data-access-control-remediation.txt, kg_demo/documents/run_20260509_105643/03-memo-customer-data-access-control-remediation.txt, kg_demo/documents/run_20260509_115650/01-policy-customer-data-access-control-remediation.txt, kg_demo/documents/run_20260509_115650/02-report-customer-data-access-control-remediation.txt, kg_demo/documents/run_20260509_115650/03-memo-customer-data-access-control-remediation.txt, kg_demo/documents/run_20260509_154706/01-policy-customer-data-access-control-remediation.txt, kg_demo/documents/run_20260509_154706/02-report-customer-data-access-control-remediation.txt, kg_demo/documents/run_20260509_154706/03-memo-customer-data-access-control-remediation.txt, kg_demo/meetings/run_20260509_105643/01-data-governance-review-customer-data-access-control-remediation-1.txt, kg_demo/meetings/run_20260509_105643/02-data-governance-review-customer-data-access-control-remediation-2.txt, kg_demo/meetings/run_20260509_105643/03-data-governance-review-customer-data-access-control-remediation-3.txt, kg_demo/meetings/run_20260509_115650/01-data-governance-review-customer-data-access-control-remediation-1.txt, kg_demo/meetings/run_20260509_115650/02-data-governance-review-customer-data-access-control-remediation-2.txt, kg_demo/meetings/run_20260509_115650/03-data-governance-review-customer-data-access-control-remediation-3.txt, kg_demo/meetings/run_20260509_154706/01-data-governance-review-customer-data-access-control-remediation-1.txt, kg_demo/meetings/run_20260509_154706/02-data-governance-review-customer-data-access-control-remediation-2.txt, kg_demo/meetings/run_20260509_154706/03-data-governance-review-customer-data-access-control-remediation-3.txt"
+    },
+    {
+      "id": "Omar Haddad",
+      "label": "person",
+      "color": "#4e79a7",
+      "docs": "kg_demo/documents/run_20260509_105643/01-policy-customer-data-access-control-remediation.txt, kg_demo/documents/run_20260509_105643/02-report-customer-data-access-control-remediation.txt, kg_demo/documents/run_20260509_105643/03-memo-customer-data-access-control-remediation.txt, kg_demo/documents/run_20260509_115650/01-policy-customer-data-access-control-remediation.txt, kg_demo/documents/run_20260509_115650/02-report-customer-data-access-control-remediation.txt, kg_demo/documents/run_20260509_115650/03-memo-customer-data-access-control-remediation.txt, kg_demo/documents/run_20260509_154706/01-policy-customer-data-access-control-remediation.txt, kg_demo/documents/run_20260509_154706/02-report-customer-data-access-control-remediation.txt, kg_demo/documents/run_20260509_154706/03-memo-customer-data-access-control-remediation.txt, kg_demo/meetings/run_20260509_105643/01-data-governance-review-customer-data-access-control-remediation-1.txt, kg_demo/meetings/run_20260509_105643/02-data-governance-review-customer-data-access-control-remediation-2.txt, kg_demo/meetings/run_20260509_105643/03-data-governance-review-customer-data-access-control-remediation-3.txt, kg_demo/meetings/run_20260509_115650/01-data-governance-review-customer-data-access-control-remediation-1.txt, kg_demo/meetings/run_20260509_115650/02-data-governance-review-customer-data-access-control-remediation-2.txt, kg_demo/meetings/run_20260509_115650/03-data-governance-review-customer-data-access-control-remediation-3.txt, kg_demo/meetings/run_20260509_154706/01-data-governance-review-customer-data-access-control-remediation-1.txt, kg_demo/meetings/run_20260509_154706/02-data-governance-review-customer-data-access-control-remediation-2.txt, kg_demo/meetings/run_20260509_154706/03-data-governance-review-customer-data-access-control-remediation-3.txt"
+    },
+    {
+      "id": "Iris Audit Console",
+      "label": "technology",
+      "color": "#e15759",
+      "docs": "kg_demo/documents/run_20260509_115650/01-policy-customer-data-access-control-remediation.txt, kg_demo/documents/run_20260509_115650/02-report-customer-data-access-control-remediation.txt, kg_demo/documents/run_20260509_115650/03-memo-customer-data-access-control-remediation.txt, kg_demo/documents/run_20260509_154706/01-policy-customer-data-access-control-remediation.txt, kg_demo/documents/run_20260509_154706/02-report-customer-data-access-control-remediation.txt, kg_demo/documents/run_20260509_154706/03-memo-customer-data-access-control-remediation.txt, kg_demo/meetings/run_20260509_115650/01-data-governance-review-customer-data-access-control-remediation-1.txt, kg_demo/meetings/run_20260509_115650/02-data-governance-review-customer-data-access-control-remediation-2.txt, kg_demo/meetings/run_20260509_115650/03-data-governance-review-customer-data-access-control-remediation-3.txt, kg_demo/meetings/run_20260509_154706/01-data-governance-review-customer-data-access-control-remediation-1.txt, kg_demo/meetings/run_20260509_154706/02-data-governance-review-customer-data-access-control-remediation-2.txt, kg_demo/meetings/run_20260509_154706/03-data-governance-review-customer-data-access-control-remediation-3.txt"
+    },
+    {
+      "id": "Nexus Risk Register",
+      "label": "technology",
+      "color": "#e15759",
+      "docs": "kg_demo/documents/run_20260509_115650/01-policy-customer-data-access-control-remediation.txt, kg_demo/documents/run_20260509_115650/02-report-customer-data-access-control-remediation.txt, kg_demo/documents/run_20260509_115650/03-memo-customer-data-access-control-remediation.txt, kg_demo/documents/run_20260509_154706/01-policy-customer-data-access-control-remediation.txt, kg_demo/documents/run_20260509_154706/02-report-customer-data-access-control-remediation.txt, kg_demo/documents/run_20260509_154706/03-memo-customer-data-access-control-remediation.txt, kg_demo/meetings/run_20260509_115650/01-data-governance-review-customer-data-access-control-remediation-1.txt, kg_demo/meetings/run_20260509_115650/02-data-governance-review-customer-data-access-control-remediation-2.txt, kg_demo/meetings/run_20260509_115650/03-data-governance-review-customer-data-access-control-remediation-3.txt, kg_demo/meetings/run_20260509_154706/01-data-governance-review-customer-data-access-control-remediation-1.txt, kg_demo/meetings/run_20260509_154706/02-data-governance-review-customer-data-access-control-remediation-2.txt, kg_demo/meetings/run_20260509_154706/03-data-governance-review-customer-data-access-control-remediation-3.txt"
+    },
+    {
+      "id": "Q3 2026",
+      "label": "date",
+      "color": "#76b7b2",
+      "docs": "kg_demo/documents/run_20260509_115650/01-policy-customer-data-access-control-remediation.txt, kg_demo/documents/run_20260509_115650/02-report-customer-data-access-control-remediation.txt, kg_demo/documents/run_20260509_115650/03-memo-customer-data-access-control-remediation.txt, kg_demo/documents/run_20260509_154706/01-policy-customer-data-access-control-remediation.txt, kg_demo/documents/run_20260509_154706/02-report-customer-data-access-control-remediation.txt, kg_demo/documents/run_20260509_154706/03-memo-customer-data-access-control-remediation.txt"
+    },
+    {
+      "id": "Zara Khan",
+      "label": "person",
+      "color": "#4e79a7",
+      "docs": "kg_demo/documents/run_20260509_115650/01-policy-customer-data-access-control-remediation.txt, kg_demo/documents/run_20260509_115650/02-report-customer-data-access-control-remediation.txt, kg_demo/documents/run_20260509_115650/03-memo-customer-data-access-control-remediation.txt, kg_demo/documents/run_20260509_154706/01-policy-customer-data-access-control-remediation.txt, kg_demo/documents/run_20260509_154706/02-report-customer-data-access-control-remediation.txt, kg_demo/documents/run_20260509_154706/03-memo-customer-data-access-control-remediation.txt, kg_demo/meetings/run_20260509_115650/01-data-governance-review-customer-data-access-control-remediation-1.txt, kg_demo/meetings/run_20260509_115650/02-data-governance-review-customer-data-access-control-remediation-2.txt, kg_demo/meetings/run_20260509_115650/03-data-governance-review-customer-data-access-control-remediation-3.txt, kg_demo/meetings/run_20260509_154706/01-data-governance-review-customer-data-access-control-remediation-1.txt, kg_demo/meetings/run_20260509_154706/02-data-governance-review-customer-data-access-control-remediation-2.txt, kg_demo/meetings/run_20260509_154706/03-data-governance-review-customer-data-access-control-remediation-3.txt"
+    },
+    {
+      "id": "Riyadh Operations Hub",
+      "label": "location",
+      "color": "#59a14f",
+      "docs": "kg_demo/documents/run_20260509_115650/01-policy-customer-data-access-control-remediation.txt, kg_demo/documents/run_20260509_115650/02-report-customer-data-access-control-remediation.txt, kg_demo/documents/run_20260509_115650/03-memo-customer-data-access-control-remediation.txt, kg_demo/documents/run_20260509_154706/01-policy-customer-data-access-control-remediation.txt, kg_demo/documents/run_20260509_154706/02-report-customer-data-access-control-remediation.txt, kg_demo/documents/run_20260509_154706/03-memo-customer-data-access-control-remediation.txt, kg_demo/meetings/run_20260509_115650/01-data-governance-review-customer-data-access-control-remediation-1.txt, kg_demo/meetings/run_20260509_115650/02-data-governance-review-customer-data-access-control-remediation-2.txt, kg_demo/meetings/run_20260509_115650/03-data-governance-review-customer-data-access-control-remediation-3.txt, kg_demo/meetings/run_20260509_154706/01-data-governance-review-customer-data-access-control-remediation-1.txt, kg_demo/meetings/run_20260509_154706/02-data-governance-review-customer-data-access-control-remediation-2.txt, kg_demo/meetings/run_20260509_154706/03-data-governance-review-customer-data-access-control-remediation-3.txt"
+    },
+    {
+      "id": "Project Helios",
+      "label": "technology",
+      "color": "#e15759",
+      "docs": "kg_demo/documents/run_20260509_115650/01-policy-customer-data-access-control-remediation.txt, kg_demo/documents/run_20260509_115650/02-report-customer-data-access-control-remediation.txt, kg_demo/documents/run_20260509_115650/03-memo-customer-data-access-control-remediation.txt, kg_demo/documents/run_20260509_154706/01-policy-customer-data-access-control-remediation.txt, kg_demo/documents/run_20260509_154706/02-report-customer-data-access-control-remediation.txt, kg_demo/documents/run_20260509_154706/03-memo-customer-data-access-control-remediation.txt, kg_demo/meetings/run_20260509_115650/01-data-governance-review-customer-data-access-control-remediation-1.txt, kg_demo/meetings/run_20260509_115650/02-data-governance-review-customer-data-access-control-remediation-2.txt, kg_demo/meetings/run_20260509_115650/03-data-governance-review-customer-data-access-control-remediation-3.txt, kg_demo/meetings/run_20260509_154706/01-data-governance-review-customer-data-access-control-remediation-1.txt, kg_demo/meetings/run_20260509_154706/02-data-governance-review-customer-data-access-control-remediation-2.txt, kg_demo/meetings/run_20260509_154706/03-data-governance-review-customer-data-access-control-remediation-3.txt"
+    },
+    {
+      "id": "Priya Nair",
+      "label": "person",
+      "color": "#4e79a7",
+      "docs": "kg_demo/meetings/run_20260509_105643/01-data-governance-review-customer-data-access-control-remediation-1.txt, kg_demo/meetings/run_20260509_105643/02-data-governance-review-customer-data-access-control-remediation-2.txt, kg_demo/meetings/run_20260509_105643/03-data-governance-review-customer-data-access-control-remediation-3.txt"
+    },
+    {
+      "id": "2026-05-16",
+      "label": "date",
+      "color": "#76b7b2",
+      "docs": "kg_demo/meetings/run_20260509_105643/01-data-governance-review-customer-data-access-control-remediation-1.txt, kg_demo/meetings/run_20260509_105643/02-data-governance-review-customer-data-access-control-remediation-2.txt, kg_demo/meetings/run_20260509_105643/03-data-governance-review-customer-data-access-control-remediation-3.txt, kg_demo/meetings/run_20260509_115650/01-data-governance-review-customer-data-access-control-remediation-1.txt, kg_demo/meetings/run_20260509_115650/02-data-governance-review-customer-data-access-control-remediation-2.txt, kg_demo/meetings/run_20260509_115650/03-data-governance-review-customer-data-access-control-remediation-3.txt, kg_demo/meetings/run_20260509_154706/01-data-governance-review-customer-data-access-control-remediation-1.txt, kg_demo/meetings/run_20260509_154706/02-data-governance-review-customer-data-access-control-remediation-2.txt, kg_demo/meetings/run_20260509_154706/03-data-governance-review-customer-data-access-control-remediation-3.txt"
+    },
+    {
+      "id": "Data Governance Review",
+      "label": "event",
+      "color": "#bab0ac",
+      "docs": "kg_demo/meetings/run_20260509_105643/02-data-governance-review-customer-data-access-control-remediation-2.txt, kg_demo/meetings/run_20260509_105643/03-data-governance-review-customer-data-access-control-remediation-3.txt"
+    },
+    {
+      "id": "customer data access control",
+      "label": "unknown",
+      "color": "#cccccc",
+      "docs": "",
+      "node_type": "entity"
+    },
+    {
+      "id": "meeting:11b23c0a-cbb7-4798-a74d-d28ea0905283",
+      "label": "meeting",
+      "title": "Data Governance Review - customer data access control remediation 1",
+      "docs": "",
+      "node_type": "asset",
+      "asset_type": "meeting",
+      "asset_id": "11b23c0a-cbb7-4798-a74d-d28ea0905283",
+      "color": "#f28e2b"
+    },
+    {
+      "id": "document:918066dc-7566-4f27-8113-d0ba9f922477",
+      "label": "document",
+      "title": "Policy - customer data access control remediation",
+      "docs": "",
+      "node_type": "asset",
+      "asset_type": "document",
+      "asset_id": "918066dc-7566-4f27-8113-d0ba9f922477",
+      "color": "#4e79a7"
+    },
+    {
+      "id": "document:6d011031-b3d0-48e4-8bdc-5bab97257f4e",
+      "label": "document",
+      "title": "Report - customer data access control remediation",
+      "docs": "",
+      "node_type": "asset",
+      "asset_type": "document",
+      "asset_id": "6d011031-b3d0-48e4-8bdc-5bab97257f4e",
+      "color": "#4e79a7"
+    },
+    {
+      "id": "document:4a9310f4-76dd-486d-b1c6-4874befe9af7",
+      "label": "document",
+      "title": "Memo - customer data access control remediation",
+      "docs": "",
+      "node_type": "asset",
+      "asset_type": "document",
+      "asset_id": "4a9310f4-76dd-486d-b1c6-4874befe9af7",
+      "color": "#4e79a7"
+    },
+    {
+      "id": "meeting:22fd52c5-3985-440f-94be-690f19ee402c",
+      "label": "meeting",
+      "title": "Data Governance Review - customer data access control remediation 2",
+      "docs": "",
+      "node_type": "asset",
+      "asset_type": "meeting",
+      "asset_id": "22fd52c5-3985-440f-94be-690f19ee402c",
+      "color": "#f28e2b"
+    },
+    {
+      "id": "meeting:ed73a86c-7bba-4be5-bede-3c59c0674bf2",
+      "label": "meeting",
+      "title": "Data Governance Review - customer data access control remediation 3",
+      "docs": "",
+      "node_type": "asset",
+      "asset_type": "meeting",
+      "asset_id": "ed73a86c-7bba-4be5-bede-3c59c0674bf2",
+      "color": "#f28e2b"
+    }
+  ],
+  "edges": [
+    {
+      "source": "Atlas Identity Gateway",
+      "target": "customer data access control",
+      "relation": "use",
+      "title": "use",
+      "label": "use",
+      "edge_type": "extracted_relation"
+    },
+    {
+      "source": "Atlas Identity Gateway",
+      "target": "customer data access control",
+      "relation": "use",
+      "title": "use",
+      "label": "use",
+      "edge_type": "extracted_relation"
+    },
+    {
+      "source": "Atlas Identity Gateway",
+      "target": "customer data access control",
+      "relation": "use",
+      "title": "use",
+      "label": "use",
+      "edge_type": "extracted_relation"
+    },
+    {
+      "source": "Maya Patel",
+      "target": "Northstar Bank",
+      "relation": "employer",
+      "title": "employer",
+      "label": "employer",
+      "edge_type": "extracted_relation"
+    },
+    {
+      "source": "Maya Patel",
+      "target": "Northstar Bank",
+      "relation": "employer",
+      "title": "employer",
+      "label": "employer",
+      "edge_type": "extracted_relation"
+    },
+    {
+      "source": "Maya Patel",
+      "target": "Northstar Bank",
+      "relation": "employer",
+      "title": "employer",
+      "label": "employer",
+      "edge_type": "extracted_relation"
+    },
+    {
+      "source": "Maya Patel",
+      "target": "Northstar Bank",
+      "relation": "employer",
+      "title": "employer",
+      "label": "employer",
+      "edge_type": "extracted_relation"
+    },
+    {
+      "source": "Northstar Bank",
+      "target": "Riyadh Operations Hub",
+      "relation": "subsidiary",
+      "title": "subsidiary",
+      "label": "subsidiary",
+      "edge_type": "extracted_relation"
+    },
+    {
+      "source": "Northstar Bank",
+      "target": "Riyadh Operations Hub",
+      "relation": "subsidiary",
+      "title": "subsidiary",
+      "label": "subsidiary",
+      "edge_type": "extracted_relation"
+    },
+    {
+      "source": "Northstar Bank",
+      "target": "Riyadh Operations Hub",
+      "relation": "subsidiary",
+      "title": "subsidiary",
+      "label": "subsidiary",
+      "edge_type": "extracted_relation"
+    },
+    {
+      "source": "Northstar Bank",
+      "target": "Riyadh Operations Hub",
+      "relation": "subsidiary",
+      "title": "subsidiary",
+      "label": "subsidiary",
+      "edge_type": "extracted_relation"
+    },
+    {
+      "source": "Northstar Bank",
+      "target": "Riyadh Operations Hub",
+      "relation": "subsidiary",
+      "title": "subsidiary",
+      "label": "subsidiary",
+      "edge_type": "extracted_relation"
+    },
+    {
+      "source": "Northstar Bank",
+      "target": "Riyadh Operations Hub",
+      "relation": "subsidiary",
+      "title": "subsidiary",
+      "label": "subsidiary",
+      "edge_type": "extracted_relation"
+    },
+    {
+      "source": "Northstar Bank",
+      "target": "Riyadh Operations Hub",
+      "relation": "subsidiary",
+      "title": "subsidiary",
+      "label": "subsidiary",
+      "edge_type": "extracted_relation"
+    },
+    {
+      "source": "Northstar Bank",
+      "target": "Riyadh Operations Hub",
+      "relation": "subsidiary",
+      "title": "subsidiary",
+      "label": "subsidiary",
+      "edge_type": "extracted_relation"
+    },
+    {
+      "source": "Omar Haddad",
+      "target": "Northstar Bank",
+      "relation": "employer",
+      "title": "employer",
+      "label": "employer",
+      "edge_type": "extracted_relation"
+    },
+    {
+      "source": "Omar Haddad",
+      "target": "Northstar Bank",
+      "relation": "employer",
+      "title": "employer",
+      "label": "employer",
+      "edge_type": "extracted_relation"
+    },
+    {
+      "source": "Omar Haddad",
+      "target": "Northstar Bank",
+      "relation": "employer",
+      "title": "employer",
+      "label": "employer",
+      "edge_type": "extracted_relation"
+    },
+    {
+      "source": "Omar Haddad",
+      "target": "Northstar Bank",
+      "relation": "employer",
+      "title": "employer",
+      "label": "employer",
+      "edge_type": "extracted_relation"
+    },
+    {
+      "source": "Omar Haddad",
+      "target": "Northstar Bank",
+      "relation": "employer",
+      "title": "employer",
+      "label": "employer",
+      "edge_type": "extracted_relation"
+    },
+    {
+      "source": "Omar Haddad",
+      "target": "Northstar Bank",
+      "relation": "employer",
+      "title": "employer",
+      "label": "employer",
+      "edge_type": "extracted_relation"
+    },
+    {
+      "source": "Omar Haddad",
+      "target": "Northstar Bank",
+      "relation": "employer",
+      "title": "employer",
+      "label": "employer",
+      "edge_type": "extracted_relation"
+    },
+    {
+      "source": "Omar Haddad",
+      "target": "Northstar Bank",
+      "relation": "employer",
+      "title": "employer",
+      "label": "employer",
+      "edge_type": "extracted_relation"
+    },
+    {
+      "source": "Omar Haddad",
+      "target": "Northstar Bank",
+      "relation": "employer",
+      "title": "employer",
+      "label": "employer",
+      "edge_type": "extracted_relation"
+    },
+    {
+      "source": "Omar Haddad",
+      "target": "Northstar Bank",
+      "relation": "employer",
+      "title": "employer",
+      "label": "employer",
+      "edge_type": "extracted_relation"
+    },
+    {
+      "source": "Riyadh Operations Hub",
+      "target": "Northstar Bank",
+      "relation": "parent organization",
+      "title": "parent organization",
+      "label": "parent organization",
+      "edge_type": "extracted_relation"
+    },
+    {
+      "source": "Riyadh Operations Hub",
+      "target": "Northstar Bank",
+      "relation": "parent organization",
+      "title": "parent organization",
+      "label": "parent organization",
+      "edge_type": "extracted_relation"
+    },
+    {
+      "source": "Riyadh Operations Hub",
+      "target": "Northstar Bank",
+      "relation": "parent organization",
+      "title": "parent organization",
+      "label": "parent organization",
+      "edge_type": "extracted_relation"
+    },
+    {
+      "source": "Riyadh Operations Hub",
+      "target": "Northstar Bank",
+      "relation": "parent organization",
+      "title": "parent organization",
+      "label": "parent organization",
+      "edge_type": "extracted_relation"
+    },
+    {
+      "source": "Riyadh Operations Hub",
+      "target": "Northstar Bank",
+      "relation": "parent organization",
+      "title": "parent organization",
+      "label": "parent organization",
+      "edge_type": "extracted_relation"
+    },
+    {
+      "source": "Riyadh Operations Hub",
+      "target": "Northstar Bank",
+      "relation": "parent organization",
+      "title": "parent organization",
+      "label": "parent organization",
+      "edge_type": "extracted_relation"
+    },
+    {
+      "source": "Riyadh Operations Hub",
+      "target": "Northstar Bank",
+      "relation": "parent organization",
+      "title": "parent organization",
+      "label": "parent organization",
+      "edge_type": "extracted_relation"
+    },
+    {
+      "source": "Riyadh Operations Hub",
+      "target": "Northstar Bank",
+      "relation": "parent organization",
+      "title": "parent organization",
+      "label": "parent organization",
+      "edge_type": "extracted_relation"
+    },
+    {
+      "source": "meeting:11b23c0a-cbb7-4798-a74d-d28ea0905283",
+      "target": "document:918066dc-7566-4f27-8113-d0ba9f922477",
+      "relation": "reviewed",
+      "title": "<b>reviewed</b><br>Composite: 0.995<br>Evidence confidence: 0.99<br>Semantic similarity: 0.91<br>Co-occurrence count: 12<br>Co-occurrence score: 0.88<br>Relationship weight: 0.82<br>Context match: 0.93<br>Evidence: The meeting and document both mention Northstar Bank, Atlas Identity Gateway, Customer Data Lake, SOC 2 Control AC-14; meeting title 'Data Governance Review - customer data access control remediation 1' is aligned to document 'Policy - customer data access control remediation'.",
+      "label": "reviewed",
+      "edge_type": "asset_lineage",
+      "relationship_type": "reviewed",
+      "composite_relationship_score": 0.995,
+      "evidence_confidence_score": 0.99,
+      "semantic_similarity_score": 0.91,
+      "cooccurrence_count": 12,
+      "cooccurrence_score": 0.88,
+      "relationship_type_weight": 0.82,
+      "context_match_score": 0.93,
+      "evidence_text": "The meeting and document both mention Northstar Bank, Atlas Identity Gateway, Customer Data Lake, SOC 2 Control AC-14; meeting title 'Data Governance Review - customer data access control remediation 1' is aligned to document 'Policy - customer data access control remediation'.",
+      "evidence_source": "deterministic_kg_demo_generator",
+      "extraction_method": "seeded_shared_entities",
+      "extraction_model": "deterministic-kg-demo",
+      "extraction_version": "kg_demo_deterministic_v1",
+      "properties": {
+        "theme": "customer data access control remediation",
+        "domain": "Cybersecurity",
+        "run_id": "run_20260509_115650",
+        "demo_prefix": "kg_demo",
+        "meeting_type": "data_governance_review",
+        "meeting_title": "Data Governance Review - customer data access control remediation 1",
+        "document_title": "Policy - customer data access control remediation",
+        "shared_entities": [
+          "Northstar Bank",
+          "Atlas Identity Gateway",
+          "Customer Data Lake",
+          "SOC 2 Control AC-14",
+          "Maya Patel",
+          "Omar Haddad",
+          "Iris Audit Console",
+          "Riyadh Operations Hub",
+          "Nexus Risk Register",
+          "Project Helios",
+          "Zara Khan",
+          "Q3 2026"
+        ],
+        "meeting_minio_key": "kg_demo/meetings/run_20260509_115650/01-data-governance-review-customer-data-access-control-remediation-1.txt",
+        "document_minio_key": "kg_demo/documents/run_20260509_115650/01-policy-customer-data-access-control-remediation.txt"
+      }
+    },
+    {
+      "source": "meeting:11b23c0a-cbb7-4798-a74d-d28ea0905283",
+      "target": "Northstar Bank",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:11b23c0a-cbb7-4798-a74d-d28ea0905283",
+      "target": "Northstar Bank",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:11b23c0a-cbb7-4798-a74d-d28ea0905283",
+      "target": "Northstar Bank",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:11b23c0a-cbb7-4798-a74d-d28ea0905283",
+      "target": "Atlas Identity Gateway",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:11b23c0a-cbb7-4798-a74d-d28ea0905283",
+      "target": "Atlas Identity Gateway",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:11b23c0a-cbb7-4798-a74d-d28ea0905283",
+      "target": "Atlas Identity Gateway",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:11b23c0a-cbb7-4798-a74d-d28ea0905283",
+      "target": "Customer Data Lake",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:11b23c0a-cbb7-4798-a74d-d28ea0905283",
+      "target": "Customer Data Lake",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:11b23c0a-cbb7-4798-a74d-d28ea0905283",
+      "target": "Customer Data Lake",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:11b23c0a-cbb7-4798-a74d-d28ea0905283",
+      "target": "SOC 2 Control AC-14",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:11b23c0a-cbb7-4798-a74d-d28ea0905283",
+      "target": "SOC 2 Control AC-14",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:11b23c0a-cbb7-4798-a74d-d28ea0905283",
+      "target": "SOC 2 Control AC-14",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:11b23c0a-cbb7-4798-a74d-d28ea0905283",
+      "target": "Maya Patel",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:11b23c0a-cbb7-4798-a74d-d28ea0905283",
+      "target": "Maya Patel",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:11b23c0a-cbb7-4798-a74d-d28ea0905283",
+      "target": "Maya Patel",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:11b23c0a-cbb7-4798-a74d-d28ea0905283",
+      "target": "Omar Haddad",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:11b23c0a-cbb7-4798-a74d-d28ea0905283",
+      "target": "Omar Haddad",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:11b23c0a-cbb7-4798-a74d-d28ea0905283",
+      "target": "Omar Haddad",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:11b23c0a-cbb7-4798-a74d-d28ea0905283",
+      "target": "Iris Audit Console",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:11b23c0a-cbb7-4798-a74d-d28ea0905283",
+      "target": "Iris Audit Console",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:11b23c0a-cbb7-4798-a74d-d28ea0905283",
+      "target": "Iris Audit Console",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:11b23c0a-cbb7-4798-a74d-d28ea0905283",
+      "target": "Riyadh Operations Hub",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:11b23c0a-cbb7-4798-a74d-d28ea0905283",
+      "target": "Riyadh Operations Hub",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:11b23c0a-cbb7-4798-a74d-d28ea0905283",
+      "target": "Riyadh Operations Hub",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:11b23c0a-cbb7-4798-a74d-d28ea0905283",
+      "target": "Nexus Risk Register",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:11b23c0a-cbb7-4798-a74d-d28ea0905283",
+      "target": "Nexus Risk Register",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:11b23c0a-cbb7-4798-a74d-d28ea0905283",
+      "target": "Nexus Risk Register",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:11b23c0a-cbb7-4798-a74d-d28ea0905283",
+      "target": "Project Helios",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:11b23c0a-cbb7-4798-a74d-d28ea0905283",
+      "target": "Project Helios",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:11b23c0a-cbb7-4798-a74d-d28ea0905283",
+      "target": "Project Helios",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:11b23c0a-cbb7-4798-a74d-d28ea0905283",
+      "target": "Zara Khan",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:11b23c0a-cbb7-4798-a74d-d28ea0905283",
+      "target": "Zara Khan",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:11b23c0a-cbb7-4798-a74d-d28ea0905283",
+      "target": "Zara Khan",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:11b23c0a-cbb7-4798-a74d-d28ea0905283",
+      "target": "Q3 2026",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:11b23c0a-cbb7-4798-a74d-d28ea0905283",
+      "target": "Q3 2026",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:11b23c0a-cbb7-4798-a74d-d28ea0905283",
+      "target": "Q3 2026",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:11b23c0a-cbb7-4798-a74d-d28ea0905283",
+      "target": "document:6d011031-b3d0-48e4-8bdc-5bab97257f4e",
+      "relation": "discussed",
+      "title": "<b>discussed</b><br>Composite: 0.995<br>Evidence confidence: 0.99<br>Semantic similarity: 0.91<br>Co-occurrence count: 12<br>Co-occurrence score: 0.88<br>Relationship weight: 0.82<br>Context match: 0.93<br>Evidence: The meeting and document both mention Northstar Bank, Atlas Identity Gateway, Customer Data Lake, SOC 2 Control AC-14; meeting title 'Data Governance Review - customer data access control remediation 1' is aligned to document 'Report - customer data access control remediation'.",
+      "label": "discussed",
+      "edge_type": "asset_lineage",
+      "relationship_type": "discussed",
+      "composite_relationship_score": 0.995,
+      "evidence_confidence_score": 0.99,
+      "semantic_similarity_score": 0.91,
+      "cooccurrence_count": 12,
+      "cooccurrence_score": 0.88,
+      "relationship_type_weight": 0.82,
+      "context_match_score": 0.93,
+      "evidence_text": "The meeting and document both mention Northstar Bank, Atlas Identity Gateway, Customer Data Lake, SOC 2 Control AC-14; meeting title 'Data Governance Review - customer data access control remediation 1' is aligned to document 'Report - customer data access control remediation'.",
+      "evidence_source": "deterministic_kg_demo_generator",
+      "extraction_method": "seeded_shared_entities",
+      "extraction_model": "deterministic-kg-demo",
+      "extraction_version": "kg_demo_deterministic_v1",
+      "properties": {
+        "theme": "customer data access control remediation",
+        "domain": "Cybersecurity",
+        "run_id": "run_20260509_115650",
+        "demo_prefix": "kg_demo",
+        "meeting_type": "data_governance_review",
+        "meeting_title": "Data Governance Review - customer data access control remediation 1",
+        "document_title": "Report - customer data access control remediation",
+        "shared_entities": [
+          "Northstar Bank",
+          "Atlas Identity Gateway",
+          "Customer Data Lake",
+          "SOC 2 Control AC-14",
+          "Maya Patel",
+          "Omar Haddad",
+          "Iris Audit Console",
+          "Riyadh Operations Hub",
+          "Nexus Risk Register",
+          "Project Helios",
+          "Zara Khan",
+          "Q3 2026"
+        ],
+        "meeting_minio_key": "kg_demo/meetings/run_20260509_115650/01-data-governance-review-customer-data-access-control-remediation-1.txt",
+        "document_minio_key": "kg_demo/documents/run_20260509_115650/02-report-customer-data-access-control-remediation.txt"
+      }
+    },
+    {
+      "source": "meeting:11b23c0a-cbb7-4798-a74d-d28ea0905283",
+      "target": "document:4a9310f4-76dd-486d-b1c6-4874befe9af7",
+      "relation": "discussed",
+      "title": "<b>discussed</b><br>Composite: 0.995<br>Evidence confidence: 0.99<br>Semantic similarity: 0.91<br>Co-occurrence count: 12<br>Co-occurrence score: 0.88<br>Relationship weight: 0.82<br>Context match: 0.93<br>Evidence: The meeting and document both mention Northstar Bank, Atlas Identity Gateway, Customer Data Lake, SOC 2 Control AC-14; meeting title 'Data Governance Review - customer data access control remediation 1' is aligned to document 'Memo - customer data access control remediation'.",
+      "label": "discussed",
+      "edge_type": "asset_lineage",
+      "relationship_type": "discussed",
+      "composite_relationship_score": 0.995,
+      "evidence_confidence_score": 0.99,
+      "semantic_similarity_score": 0.91,
+      "cooccurrence_count": 12,
+      "cooccurrence_score": 0.88,
+      "relationship_type_weight": 0.82,
+      "context_match_score": 0.93,
+      "evidence_text": "The meeting and document both mention Northstar Bank, Atlas Identity Gateway, Customer Data Lake, SOC 2 Control AC-14; meeting title 'Data Governance Review - customer data access control remediation 1' is aligned to document 'Memo - customer data access control remediation'.",
+      "evidence_source": "deterministic_kg_demo_generator",
+      "extraction_method": "seeded_shared_entities",
+      "extraction_model": "deterministic-kg-demo",
+      "extraction_version": "kg_demo_deterministic_v1",
+      "properties": {
+        "theme": "customer data access control remediation",
+        "domain": "Cybersecurity",
+        "run_id": "run_20260509_115650",
+        "demo_prefix": "kg_demo",
+        "meeting_type": "data_governance_review",
+        "meeting_title": "Data Governance Review - customer data access control remediation 1",
+        "document_title": "Memo - customer data access control remediation",
+        "shared_entities": [
+          "Northstar Bank",
+          "Atlas Identity Gateway",
+          "Customer Data Lake",
+          "SOC 2 Control AC-14",
+          "Maya Patel",
+          "Omar Haddad",
+          "Iris Audit Console",
+          "Riyadh Operations Hub",
+          "Nexus Risk Register",
+          "Project Helios",
+          "Zara Khan",
+          "Q3 2026"
+        ],
+        "meeting_minio_key": "kg_demo/meetings/run_20260509_115650/01-data-governance-review-customer-data-access-control-remediation-1.txt",
+        "document_minio_key": "kg_demo/documents/run_20260509_115650/03-memo-customer-data-access-control-remediation.txt"
+      }
+    },
+    {
+      "source": "document:918066dc-7566-4f27-8113-d0ba9f922477",
+      "target": "Northstar Bank",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:918066dc-7566-4f27-8113-d0ba9f922477",
+      "target": "Northstar Bank",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:918066dc-7566-4f27-8113-d0ba9f922477",
+      "target": "Northstar Bank",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:918066dc-7566-4f27-8113-d0ba9f922477",
+      "target": "Atlas Identity Gateway",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:918066dc-7566-4f27-8113-d0ba9f922477",
+      "target": "Atlas Identity Gateway",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:918066dc-7566-4f27-8113-d0ba9f922477",
+      "target": "Atlas Identity Gateway",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:918066dc-7566-4f27-8113-d0ba9f922477",
+      "target": "Customer Data Lake",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:918066dc-7566-4f27-8113-d0ba9f922477",
+      "target": "Customer Data Lake",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:918066dc-7566-4f27-8113-d0ba9f922477",
+      "target": "Customer Data Lake",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:918066dc-7566-4f27-8113-d0ba9f922477",
+      "target": "SOC 2 Control AC-14",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:918066dc-7566-4f27-8113-d0ba9f922477",
+      "target": "SOC 2 Control AC-14",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:918066dc-7566-4f27-8113-d0ba9f922477",
+      "target": "SOC 2 Control AC-14",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:918066dc-7566-4f27-8113-d0ba9f922477",
+      "target": "Maya Patel",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:918066dc-7566-4f27-8113-d0ba9f922477",
+      "target": "Maya Patel",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:918066dc-7566-4f27-8113-d0ba9f922477",
+      "target": "Maya Patel",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:918066dc-7566-4f27-8113-d0ba9f922477",
+      "target": "Omar Haddad",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:918066dc-7566-4f27-8113-d0ba9f922477",
+      "target": "Omar Haddad",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:918066dc-7566-4f27-8113-d0ba9f922477",
+      "target": "Omar Haddad",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:918066dc-7566-4f27-8113-d0ba9f922477",
+      "target": "Iris Audit Console",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:918066dc-7566-4f27-8113-d0ba9f922477",
+      "target": "Iris Audit Console",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:918066dc-7566-4f27-8113-d0ba9f922477",
+      "target": "Iris Audit Console",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:918066dc-7566-4f27-8113-d0ba9f922477",
+      "target": "Riyadh Operations Hub",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:918066dc-7566-4f27-8113-d0ba9f922477",
+      "target": "Riyadh Operations Hub",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:918066dc-7566-4f27-8113-d0ba9f922477",
+      "target": "Riyadh Operations Hub",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:918066dc-7566-4f27-8113-d0ba9f922477",
+      "target": "Nexus Risk Register",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:918066dc-7566-4f27-8113-d0ba9f922477",
+      "target": "Nexus Risk Register",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:918066dc-7566-4f27-8113-d0ba9f922477",
+      "target": "Nexus Risk Register",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:918066dc-7566-4f27-8113-d0ba9f922477",
+      "target": "Project Helios",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:918066dc-7566-4f27-8113-d0ba9f922477",
+      "target": "Project Helios",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:918066dc-7566-4f27-8113-d0ba9f922477",
+      "target": "Project Helios",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:918066dc-7566-4f27-8113-d0ba9f922477",
+      "target": "Zara Khan",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:918066dc-7566-4f27-8113-d0ba9f922477",
+      "target": "Zara Khan",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:918066dc-7566-4f27-8113-d0ba9f922477",
+      "target": "Zara Khan",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:918066dc-7566-4f27-8113-d0ba9f922477",
+      "target": "Q3 2026",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:918066dc-7566-4f27-8113-d0ba9f922477",
+      "target": "Q3 2026",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:918066dc-7566-4f27-8113-d0ba9f922477",
+      "target": "Q3 2026",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:6d011031-b3d0-48e4-8bdc-5bab97257f4e",
+      "target": "Northstar Bank",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:6d011031-b3d0-48e4-8bdc-5bab97257f4e",
+      "target": "Northstar Bank",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:6d011031-b3d0-48e4-8bdc-5bab97257f4e",
+      "target": "Northstar Bank",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:6d011031-b3d0-48e4-8bdc-5bab97257f4e",
+      "target": "Atlas Identity Gateway",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:6d011031-b3d0-48e4-8bdc-5bab97257f4e",
+      "target": "Atlas Identity Gateway",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:6d011031-b3d0-48e4-8bdc-5bab97257f4e",
+      "target": "Atlas Identity Gateway",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:6d011031-b3d0-48e4-8bdc-5bab97257f4e",
+      "target": "Customer Data Lake",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:6d011031-b3d0-48e4-8bdc-5bab97257f4e",
+      "target": "Customer Data Lake",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:6d011031-b3d0-48e4-8bdc-5bab97257f4e",
+      "target": "Customer Data Lake",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:6d011031-b3d0-48e4-8bdc-5bab97257f4e",
+      "target": "SOC 2 Control AC-14",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:6d011031-b3d0-48e4-8bdc-5bab97257f4e",
+      "target": "SOC 2 Control AC-14",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:6d011031-b3d0-48e4-8bdc-5bab97257f4e",
+      "target": "SOC 2 Control AC-14",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:6d011031-b3d0-48e4-8bdc-5bab97257f4e",
+      "target": "Maya Patel",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:6d011031-b3d0-48e4-8bdc-5bab97257f4e",
+      "target": "Maya Patel",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:6d011031-b3d0-48e4-8bdc-5bab97257f4e",
+      "target": "Maya Patel",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:6d011031-b3d0-48e4-8bdc-5bab97257f4e",
+      "target": "Omar Haddad",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:6d011031-b3d0-48e4-8bdc-5bab97257f4e",
+      "target": "Omar Haddad",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:6d011031-b3d0-48e4-8bdc-5bab97257f4e",
+      "target": "Omar Haddad",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:6d011031-b3d0-48e4-8bdc-5bab97257f4e",
+      "target": "Iris Audit Console",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:6d011031-b3d0-48e4-8bdc-5bab97257f4e",
+      "target": "Iris Audit Console",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:6d011031-b3d0-48e4-8bdc-5bab97257f4e",
+      "target": "Iris Audit Console",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:6d011031-b3d0-48e4-8bdc-5bab97257f4e",
+      "target": "Riyadh Operations Hub",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:6d011031-b3d0-48e4-8bdc-5bab97257f4e",
+      "target": "Riyadh Operations Hub",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:6d011031-b3d0-48e4-8bdc-5bab97257f4e",
+      "target": "Riyadh Operations Hub",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:6d011031-b3d0-48e4-8bdc-5bab97257f4e",
+      "target": "Nexus Risk Register",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:6d011031-b3d0-48e4-8bdc-5bab97257f4e",
+      "target": "Nexus Risk Register",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:6d011031-b3d0-48e4-8bdc-5bab97257f4e",
+      "target": "Nexus Risk Register",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:6d011031-b3d0-48e4-8bdc-5bab97257f4e",
+      "target": "Project Helios",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:6d011031-b3d0-48e4-8bdc-5bab97257f4e",
+      "target": "Project Helios",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:6d011031-b3d0-48e4-8bdc-5bab97257f4e",
+      "target": "Project Helios",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:6d011031-b3d0-48e4-8bdc-5bab97257f4e",
+      "target": "Zara Khan",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:6d011031-b3d0-48e4-8bdc-5bab97257f4e",
+      "target": "Zara Khan",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:6d011031-b3d0-48e4-8bdc-5bab97257f4e",
+      "target": "Zara Khan",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:6d011031-b3d0-48e4-8bdc-5bab97257f4e",
+      "target": "Q3 2026",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:6d011031-b3d0-48e4-8bdc-5bab97257f4e",
+      "target": "Q3 2026",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:6d011031-b3d0-48e4-8bdc-5bab97257f4e",
+      "target": "Q3 2026",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:4a9310f4-76dd-486d-b1c6-4874befe9af7",
+      "target": "Northstar Bank",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:4a9310f4-76dd-486d-b1c6-4874befe9af7",
+      "target": "Northstar Bank",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:4a9310f4-76dd-486d-b1c6-4874befe9af7",
+      "target": "Northstar Bank",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:4a9310f4-76dd-486d-b1c6-4874befe9af7",
+      "target": "Atlas Identity Gateway",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:4a9310f4-76dd-486d-b1c6-4874befe9af7",
+      "target": "Atlas Identity Gateway",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:4a9310f4-76dd-486d-b1c6-4874befe9af7",
+      "target": "Atlas Identity Gateway",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:4a9310f4-76dd-486d-b1c6-4874befe9af7",
+      "target": "Customer Data Lake",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:4a9310f4-76dd-486d-b1c6-4874befe9af7",
+      "target": "Customer Data Lake",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:4a9310f4-76dd-486d-b1c6-4874befe9af7",
+      "target": "Customer Data Lake",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:4a9310f4-76dd-486d-b1c6-4874befe9af7",
+      "target": "SOC 2 Control AC-14",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:4a9310f4-76dd-486d-b1c6-4874befe9af7",
+      "target": "SOC 2 Control AC-14",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:4a9310f4-76dd-486d-b1c6-4874befe9af7",
+      "target": "SOC 2 Control AC-14",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:4a9310f4-76dd-486d-b1c6-4874befe9af7",
+      "target": "Maya Patel",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:4a9310f4-76dd-486d-b1c6-4874befe9af7",
+      "target": "Maya Patel",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:4a9310f4-76dd-486d-b1c6-4874befe9af7",
+      "target": "Maya Patel",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:4a9310f4-76dd-486d-b1c6-4874befe9af7",
+      "target": "Omar Haddad",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:4a9310f4-76dd-486d-b1c6-4874befe9af7",
+      "target": "Omar Haddad",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:4a9310f4-76dd-486d-b1c6-4874befe9af7",
+      "target": "Omar Haddad",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:4a9310f4-76dd-486d-b1c6-4874befe9af7",
+      "target": "Iris Audit Console",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:4a9310f4-76dd-486d-b1c6-4874befe9af7",
+      "target": "Iris Audit Console",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:4a9310f4-76dd-486d-b1c6-4874befe9af7",
+      "target": "Iris Audit Console",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:4a9310f4-76dd-486d-b1c6-4874befe9af7",
+      "target": "Riyadh Operations Hub",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:4a9310f4-76dd-486d-b1c6-4874befe9af7",
+      "target": "Riyadh Operations Hub",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:4a9310f4-76dd-486d-b1c6-4874befe9af7",
+      "target": "Riyadh Operations Hub",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:4a9310f4-76dd-486d-b1c6-4874befe9af7",
+      "target": "Nexus Risk Register",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:4a9310f4-76dd-486d-b1c6-4874befe9af7",
+      "target": "Nexus Risk Register",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:4a9310f4-76dd-486d-b1c6-4874befe9af7",
+      "target": "Nexus Risk Register",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:4a9310f4-76dd-486d-b1c6-4874befe9af7",
+      "target": "Project Helios",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:4a9310f4-76dd-486d-b1c6-4874befe9af7",
+      "target": "Project Helios",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:4a9310f4-76dd-486d-b1c6-4874befe9af7",
+      "target": "Project Helios",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:4a9310f4-76dd-486d-b1c6-4874befe9af7",
+      "target": "Zara Khan",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:4a9310f4-76dd-486d-b1c6-4874befe9af7",
+      "target": "Zara Khan",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:4a9310f4-76dd-486d-b1c6-4874befe9af7",
+      "target": "Zara Khan",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:4a9310f4-76dd-486d-b1c6-4874befe9af7",
+      "target": "Q3 2026",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:4a9310f4-76dd-486d-b1c6-4874befe9af7",
+      "target": "Q3 2026",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "document:4a9310f4-76dd-486d-b1c6-4874befe9af7",
+      "target": "Q3 2026",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:22fd52c5-3985-440f-94be-690f19ee402c",
+      "target": "document:918066dc-7566-4f27-8113-d0ba9f922477",
+      "relation": "discussed",
+      "title": "<b>discussed</b><br>Composite: 0.995<br>Evidence confidence: 0.99<br>Semantic similarity: 0.91<br>Co-occurrence count: 12<br>Co-occurrence score: 0.88<br>Relationship weight: 0.82<br>Context match: 0.93<br>Evidence: The meeting and document both mention Northstar Bank, Atlas Identity Gateway, Customer Data Lake, SOC 2 Control AC-14; meeting title 'Data Governance Review - customer data access control remediation 2' is aligned to document 'Policy - customer data access control remediation'.",
+      "label": "discussed",
+      "edge_type": "asset_lineage",
+      "relationship_type": "discussed",
+      "composite_relationship_score": 0.995,
+      "evidence_confidence_score": 0.99,
+      "semantic_similarity_score": 0.91,
+      "cooccurrence_count": 12,
+      "cooccurrence_score": 0.88,
+      "relationship_type_weight": 0.82,
+      "context_match_score": 0.93,
+      "evidence_text": "The meeting and document both mention Northstar Bank, Atlas Identity Gateway, Customer Data Lake, SOC 2 Control AC-14; meeting title 'Data Governance Review - customer data access control remediation 2' is aligned to document 'Policy - customer data access control remediation'.",
+      "evidence_source": "deterministic_kg_demo_generator",
+      "extraction_method": "seeded_shared_entities",
+      "extraction_model": "deterministic-kg-demo",
+      "extraction_version": "kg_demo_deterministic_v1",
+      "properties": {
+        "theme": "customer data access control remediation",
+        "domain": "Cybersecurity",
+        "run_id": "run_20260509_115650",
+        "demo_prefix": "kg_demo",
+        "meeting_type": "data_governance_review",
+        "meeting_title": "Data Governance Review - customer data access control remediation 2",
+        "document_title": "Policy - customer data access control remediation",
+        "shared_entities": [
+          "Northstar Bank",
+          "Atlas Identity Gateway",
+          "Customer Data Lake",
+          "SOC 2 Control AC-14",
+          "Maya Patel",
+          "Omar Haddad",
+          "Iris Audit Console",
+          "Riyadh Operations Hub",
+          "Nexus Risk Register",
+          "Project Helios",
+          "Zara Khan",
+          "Q3 2026"
+        ],
+        "meeting_minio_key": "kg_demo/meetings/run_20260509_115650/02-data-governance-review-customer-data-access-control-remediation-2.txt",
+        "document_minio_key": "kg_demo/documents/run_20260509_115650/01-policy-customer-data-access-control-remediation.txt"
+      }
+    },
+    {
+      "source": "meeting:22fd52c5-3985-440f-94be-690f19ee402c",
+      "target": "Northstar Bank",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:22fd52c5-3985-440f-94be-690f19ee402c",
+      "target": "Northstar Bank",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:22fd52c5-3985-440f-94be-690f19ee402c",
+      "target": "Northstar Bank",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:22fd52c5-3985-440f-94be-690f19ee402c",
+      "target": "Atlas Identity Gateway",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:22fd52c5-3985-440f-94be-690f19ee402c",
+      "target": "Atlas Identity Gateway",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:22fd52c5-3985-440f-94be-690f19ee402c",
+      "target": "Atlas Identity Gateway",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:22fd52c5-3985-440f-94be-690f19ee402c",
+      "target": "Customer Data Lake",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:22fd52c5-3985-440f-94be-690f19ee402c",
+      "target": "Customer Data Lake",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:22fd52c5-3985-440f-94be-690f19ee402c",
+      "target": "Customer Data Lake",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:22fd52c5-3985-440f-94be-690f19ee402c",
+      "target": "SOC 2 Control AC-14",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:22fd52c5-3985-440f-94be-690f19ee402c",
+      "target": "SOC 2 Control AC-14",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:22fd52c5-3985-440f-94be-690f19ee402c",
+      "target": "SOC 2 Control AC-14",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:22fd52c5-3985-440f-94be-690f19ee402c",
+      "target": "Maya Patel",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:22fd52c5-3985-440f-94be-690f19ee402c",
+      "target": "Maya Patel",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:22fd52c5-3985-440f-94be-690f19ee402c",
+      "target": "Maya Patel",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:22fd52c5-3985-440f-94be-690f19ee402c",
+      "target": "Omar Haddad",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:22fd52c5-3985-440f-94be-690f19ee402c",
+      "target": "Omar Haddad",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:22fd52c5-3985-440f-94be-690f19ee402c",
+      "target": "Omar Haddad",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:22fd52c5-3985-440f-94be-690f19ee402c",
+      "target": "Iris Audit Console",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:22fd52c5-3985-440f-94be-690f19ee402c",
+      "target": "Iris Audit Console",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:22fd52c5-3985-440f-94be-690f19ee402c",
+      "target": "Iris Audit Console",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:22fd52c5-3985-440f-94be-690f19ee402c",
+      "target": "Riyadh Operations Hub",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:22fd52c5-3985-440f-94be-690f19ee402c",
+      "target": "Riyadh Operations Hub",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:22fd52c5-3985-440f-94be-690f19ee402c",
+      "target": "Riyadh Operations Hub",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:22fd52c5-3985-440f-94be-690f19ee402c",
+      "target": "Nexus Risk Register",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:22fd52c5-3985-440f-94be-690f19ee402c",
+      "target": "Nexus Risk Register",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:22fd52c5-3985-440f-94be-690f19ee402c",
+      "target": "Nexus Risk Register",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:22fd52c5-3985-440f-94be-690f19ee402c",
+      "target": "Project Helios",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:22fd52c5-3985-440f-94be-690f19ee402c",
+      "target": "Project Helios",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:22fd52c5-3985-440f-94be-690f19ee402c",
+      "target": "Project Helios",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:22fd52c5-3985-440f-94be-690f19ee402c",
+      "target": "Zara Khan",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:22fd52c5-3985-440f-94be-690f19ee402c",
+      "target": "Zara Khan",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:22fd52c5-3985-440f-94be-690f19ee402c",
+      "target": "Zara Khan",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:22fd52c5-3985-440f-94be-690f19ee402c",
+      "target": "Q3 2026",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:22fd52c5-3985-440f-94be-690f19ee402c",
+      "target": "Q3 2026",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:22fd52c5-3985-440f-94be-690f19ee402c",
+      "target": "Q3 2026",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:22fd52c5-3985-440f-94be-690f19ee402c",
+      "target": "document:6d011031-b3d0-48e4-8bdc-5bab97257f4e",
+      "relation": "reviewed",
+      "title": "<b>reviewed</b><br>Composite: 0.995<br>Evidence confidence: 0.99<br>Semantic similarity: 0.91<br>Co-occurrence count: 12<br>Co-occurrence score: 0.88<br>Relationship weight: 0.82<br>Context match: 0.93<br>Evidence: The meeting and document both mention Northstar Bank, Atlas Identity Gateway, Customer Data Lake, SOC 2 Control AC-14; meeting title 'Data Governance Review - customer data access control remediation 2' is aligned to document 'Report - customer data access control remediation'.",
+      "label": "reviewed",
+      "edge_type": "asset_lineage",
+      "relationship_type": "reviewed",
+      "composite_relationship_score": 0.995,
+      "evidence_confidence_score": 0.99,
+      "semantic_similarity_score": 0.91,
+      "cooccurrence_count": 12,
+      "cooccurrence_score": 0.88,
+      "relationship_type_weight": 0.82,
+      "context_match_score": 0.93,
+      "evidence_text": "The meeting and document both mention Northstar Bank, Atlas Identity Gateway, Customer Data Lake, SOC 2 Control AC-14; meeting title 'Data Governance Review - customer data access control remediation 2' is aligned to document 'Report - customer data access control remediation'.",
+      "evidence_source": "deterministic_kg_demo_generator",
+      "extraction_method": "seeded_shared_entities",
+      "extraction_model": "deterministic-kg-demo",
+      "extraction_version": "kg_demo_deterministic_v1",
+      "properties": {
+        "theme": "customer data access control remediation",
+        "domain": "Cybersecurity",
+        "run_id": "run_20260509_115650",
+        "demo_prefix": "kg_demo",
+        "meeting_type": "data_governance_review",
+        "meeting_title": "Data Governance Review - customer data access control remediation 2",
+        "document_title": "Report - customer data access control remediation",
+        "shared_entities": [
+          "Northstar Bank",
+          "Atlas Identity Gateway",
+          "Customer Data Lake",
+          "SOC 2 Control AC-14",
+          "Maya Patel",
+          "Omar Haddad",
+          "Iris Audit Console",
+          "Riyadh Operations Hub",
+          "Nexus Risk Register",
+          "Project Helios",
+          "Zara Khan",
+          "Q3 2026"
+        ],
+        "meeting_minio_key": "kg_demo/meetings/run_20260509_115650/02-data-governance-review-customer-data-access-control-remediation-2.txt",
+        "document_minio_key": "kg_demo/documents/run_20260509_115650/02-report-customer-data-access-control-remediation.txt"
+      }
+    },
+    {
+      "source": "meeting:22fd52c5-3985-440f-94be-690f19ee402c",
+      "target": "document:4a9310f4-76dd-486d-b1c6-4874befe9af7",
+      "relation": "discussed",
+      "title": "<b>discussed</b><br>Composite: 0.995<br>Evidence confidence: 0.99<br>Semantic similarity: 0.91<br>Co-occurrence count: 12<br>Co-occurrence score: 0.88<br>Relationship weight: 0.82<br>Context match: 0.93<br>Evidence: The meeting and document both mention Northstar Bank, Atlas Identity Gateway, Customer Data Lake, SOC 2 Control AC-14; meeting title 'Data Governance Review - customer data access control remediation 2' is aligned to document 'Memo - customer data access control remediation'.",
+      "label": "discussed",
+      "edge_type": "asset_lineage",
+      "relationship_type": "discussed",
+      "composite_relationship_score": 0.995,
+      "evidence_confidence_score": 0.99,
+      "semantic_similarity_score": 0.91,
+      "cooccurrence_count": 12,
+      "cooccurrence_score": 0.88,
+      "relationship_type_weight": 0.82,
+      "context_match_score": 0.93,
+      "evidence_text": "The meeting and document both mention Northstar Bank, Atlas Identity Gateway, Customer Data Lake, SOC 2 Control AC-14; meeting title 'Data Governance Review - customer data access control remediation 2' is aligned to document 'Memo - customer data access control remediation'.",
+      "evidence_source": "deterministic_kg_demo_generator",
+      "extraction_method": "seeded_shared_entities",
+      "extraction_model": "deterministic-kg-demo",
+      "extraction_version": "kg_demo_deterministic_v1",
+      "properties": {
+        "theme": "customer data access control remediation",
+        "domain": "Cybersecurity",
+        "run_id": "run_20260509_115650",
+        "demo_prefix": "kg_demo",
+        "meeting_type": "data_governance_review",
+        "meeting_title": "Data Governance Review - customer data access control remediation 2",
+        "document_title": "Memo - customer data access control remediation",
+        "shared_entities": [
+          "Northstar Bank",
+          "Atlas Identity Gateway",
+          "Customer Data Lake",
+          "SOC 2 Control AC-14",
+          "Maya Patel",
+          "Omar Haddad",
+          "Iris Audit Console",
+          "Riyadh Operations Hub",
+          "Nexus Risk Register",
+          "Project Helios",
+          "Zara Khan",
+          "Q3 2026"
+        ],
+        "meeting_minio_key": "kg_demo/meetings/run_20260509_115650/02-data-governance-review-customer-data-access-control-remediation-2.txt",
+        "document_minio_key": "kg_demo/documents/run_20260509_115650/03-memo-customer-data-access-control-remediation.txt"
+      }
+    },
+    {
+      "source": "meeting:ed73a86c-7bba-4be5-bede-3c59c0674bf2",
+      "target": "document:918066dc-7566-4f27-8113-d0ba9f922477",
+      "relation": "discussed",
+      "title": "<b>discussed</b><br>Composite: 0.995<br>Evidence confidence: 0.99<br>Semantic similarity: 0.91<br>Co-occurrence count: 12<br>Co-occurrence score: 0.88<br>Relationship weight: 0.82<br>Context match: 0.93<br>Evidence: The meeting and document both mention Northstar Bank, Atlas Identity Gateway, Customer Data Lake, SOC 2 Control AC-14; meeting title 'Data Governance Review - customer data access control remediation 3' is aligned to document 'Policy - customer data access control remediation'.",
+      "label": "discussed",
+      "edge_type": "asset_lineage",
+      "relationship_type": "discussed",
+      "composite_relationship_score": 0.995,
+      "evidence_confidence_score": 0.99,
+      "semantic_similarity_score": 0.91,
+      "cooccurrence_count": 12,
+      "cooccurrence_score": 0.88,
+      "relationship_type_weight": 0.82,
+      "context_match_score": 0.93,
+      "evidence_text": "The meeting and document both mention Northstar Bank, Atlas Identity Gateway, Customer Data Lake, SOC 2 Control AC-14; meeting title 'Data Governance Review - customer data access control remediation 3' is aligned to document 'Policy - customer data access control remediation'.",
+      "evidence_source": "deterministic_kg_demo_generator",
+      "extraction_method": "seeded_shared_entities",
+      "extraction_model": "deterministic-kg-demo",
+      "extraction_version": "kg_demo_deterministic_v1",
+      "properties": {
+        "theme": "customer data access control remediation",
+        "domain": "Cybersecurity",
+        "run_id": "run_20260509_115650",
+        "demo_prefix": "kg_demo",
+        "meeting_type": "data_governance_review",
+        "meeting_title": "Data Governance Review - customer data access control remediation 3",
+        "document_title": "Policy - customer data access control remediation",
+        "shared_entities": [
+          "Northstar Bank",
+          "Atlas Identity Gateway",
+          "Customer Data Lake",
+          "SOC 2 Control AC-14",
+          "Maya Patel",
+          "Omar Haddad",
+          "Iris Audit Console",
+          "Riyadh Operations Hub",
+          "Nexus Risk Register",
+          "Project Helios",
+          "Zara Khan",
+          "Q3 2026"
+        ],
+        "meeting_minio_key": "kg_demo/meetings/run_20260509_115650/03-data-governance-review-customer-data-access-control-remediation-3.txt",
+        "document_minio_key": "kg_demo/documents/run_20260509_115650/01-policy-customer-data-access-control-remediation.txt"
+      }
+    },
+    {
+      "source": "meeting:ed73a86c-7bba-4be5-bede-3c59c0674bf2",
+      "target": "Northstar Bank",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:ed73a86c-7bba-4be5-bede-3c59c0674bf2",
+      "target": "Northstar Bank",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:ed73a86c-7bba-4be5-bede-3c59c0674bf2",
+      "target": "Northstar Bank",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:ed73a86c-7bba-4be5-bede-3c59c0674bf2",
+      "target": "Atlas Identity Gateway",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:ed73a86c-7bba-4be5-bede-3c59c0674bf2",
+      "target": "Atlas Identity Gateway",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:ed73a86c-7bba-4be5-bede-3c59c0674bf2",
+      "target": "Atlas Identity Gateway",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:ed73a86c-7bba-4be5-bede-3c59c0674bf2",
+      "target": "Customer Data Lake",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:ed73a86c-7bba-4be5-bede-3c59c0674bf2",
+      "target": "Customer Data Lake",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:ed73a86c-7bba-4be5-bede-3c59c0674bf2",
+      "target": "Customer Data Lake",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:ed73a86c-7bba-4be5-bede-3c59c0674bf2",
+      "target": "SOC 2 Control AC-14",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:ed73a86c-7bba-4be5-bede-3c59c0674bf2",
+      "target": "SOC 2 Control AC-14",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:ed73a86c-7bba-4be5-bede-3c59c0674bf2",
+      "target": "SOC 2 Control AC-14",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:ed73a86c-7bba-4be5-bede-3c59c0674bf2",
+      "target": "Maya Patel",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:ed73a86c-7bba-4be5-bede-3c59c0674bf2",
+      "target": "Maya Patel",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:ed73a86c-7bba-4be5-bede-3c59c0674bf2",
+      "target": "Maya Patel",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:ed73a86c-7bba-4be5-bede-3c59c0674bf2",
+      "target": "Omar Haddad",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:ed73a86c-7bba-4be5-bede-3c59c0674bf2",
+      "target": "Omar Haddad",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:ed73a86c-7bba-4be5-bede-3c59c0674bf2",
+      "target": "Omar Haddad",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:ed73a86c-7bba-4be5-bede-3c59c0674bf2",
+      "target": "Iris Audit Console",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:ed73a86c-7bba-4be5-bede-3c59c0674bf2",
+      "target": "Iris Audit Console",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:ed73a86c-7bba-4be5-bede-3c59c0674bf2",
+      "target": "Iris Audit Console",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:ed73a86c-7bba-4be5-bede-3c59c0674bf2",
+      "target": "Riyadh Operations Hub",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:ed73a86c-7bba-4be5-bede-3c59c0674bf2",
+      "target": "Riyadh Operations Hub",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:ed73a86c-7bba-4be5-bede-3c59c0674bf2",
+      "target": "Riyadh Operations Hub",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:ed73a86c-7bba-4be5-bede-3c59c0674bf2",
+      "target": "Nexus Risk Register",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:ed73a86c-7bba-4be5-bede-3c59c0674bf2",
+      "target": "Nexus Risk Register",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:ed73a86c-7bba-4be5-bede-3c59c0674bf2",
+      "target": "Nexus Risk Register",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:ed73a86c-7bba-4be5-bede-3c59c0674bf2",
+      "target": "Project Helios",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:ed73a86c-7bba-4be5-bede-3c59c0674bf2",
+      "target": "Project Helios",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:ed73a86c-7bba-4be5-bede-3c59c0674bf2",
+      "target": "Project Helios",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:ed73a86c-7bba-4be5-bede-3c59c0674bf2",
+      "target": "Zara Khan",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:ed73a86c-7bba-4be5-bede-3c59c0674bf2",
+      "target": "Zara Khan",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:ed73a86c-7bba-4be5-bede-3c59c0674bf2",
+      "target": "Zara Khan",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:ed73a86c-7bba-4be5-bede-3c59c0674bf2",
+      "target": "Q3 2026",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:ed73a86c-7bba-4be5-bede-3c59c0674bf2",
+      "target": "Q3 2026",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:ed73a86c-7bba-4be5-bede-3c59c0674bf2",
+      "target": "Q3 2026",
+      "relation": "mentions",
+      "title": "Mentioned in asset lineage evidence",
+      "label": "mentions",
+      "edge_type": "asset_entity_mention"
+    },
+    {
+      "source": "meeting:ed73a86c-7bba-4be5-bede-3c59c0674bf2",
+      "target": "document:6d011031-b3d0-48e4-8bdc-5bab97257f4e",
+      "relation": "discussed",
+      "title": "<b>discussed</b><br>Composite: 0.995<br>Evidence confidence: 0.99<br>Semantic similarity: 0.91<br>Co-occurrence count: 12<br>Co-occurrence score: 0.88<br>Relationship weight: 0.82<br>Context match: 0.93<br>Evidence: The meeting and document both mention Northstar Bank, Atlas Identity Gateway, Customer Data Lake, SOC 2 Control AC-14; meeting title 'Data Governance Review - customer data access control remediation 3' is aligned to document 'Report - customer data access control remediation'.",
+      "label": "discussed",
+      "edge_type": "asset_lineage",
+      "relationship_type": "discussed",
+      "composite_relationship_score": 0.995,
+      "evidence_confidence_score": 0.99,
+      "semantic_similarity_score": 0.91,
+      "cooccurrence_count": 12,
+      "cooccurrence_score": 0.88,
+      "relationship_type_weight": 0.82,
+      "context_match_score": 0.93,
+      "evidence_text": "The meeting and document both mention Northstar Bank, Atlas Identity Gateway, Customer Data Lake, SOC 2 Control AC-14; meeting title 'Data Governance Review - customer data access control remediation 3' is aligned to document 'Report - customer data access control remediation'.",
+      "evidence_source": "deterministic_kg_demo_generator",
+      "extraction_method": "seeded_shared_entities",
+      "extraction_model": "deterministic-kg-demo",
+      "extraction_version": "kg_demo_deterministic_v1",
+      "properties": {
+        "theme": "customer data access control remediation",
+        "domain": "Cybersecurity",
+        "run_id": "run_20260509_115650",
+        "demo_prefix": "kg_demo",
+        "meeting_type": "data_governance_review",
+        "meeting_title": "Data Governance Review - customer data access control remediation 3",
+        "document_title": "Report - customer data access control remediation",
+        "shared_entities": [
+          "Northstar Bank",
+          "Atlas Identity Gateway",
+          "Customer Data Lake",
+          "SOC 2 Control AC-14",
+          "Maya Patel",
+          "Omar Haddad",
+          "Iris Audit Console",
+          "Riyadh Operations Hub",
+          "Nexus Risk Register",
+          "Project Helios",
+          "Zara Khan",
+          "Q3 2026"
+        ],
+        "meeting_minio_key": "kg_demo/meetings/run_20260509_115650/03-data-governance-review-customer-data-access-control-remediation-3.txt",
+        "document_minio_key": "kg_demo/documents/run_20260509_115650/02-report-customer-data-access-control-remediation.txt"
+      }
+    },
+    {
+      "source": "meeting:ed73a86c-7bba-4be5-bede-3c59c0674bf2",
+      "target": "document:4a9310f4-76dd-486d-b1c6-4874befe9af7",
+      "relation": "reviewed",
+      "title": "<b>reviewed</b><br>Composite: 0.995<br>Evidence confidence: 0.99<br>Semantic similarity: 0.91<br>Co-occurrence count: 12<br>Co-occurrence score: 0.88<br>Relationship weight: 0.82<br>Context match: 0.93<br>Evidence: The meeting and document both mention Northstar Bank, Atlas Identity Gateway, Customer Data Lake, SOC 2 Control AC-14; meeting title 'Data Governance Review - customer data access control remediation 3' is aligned to document 'Memo - customer data access control remediation'.",
+      "label": "reviewed",
+      "edge_type": "asset_lineage",
+      "relationship_type": "reviewed",
+      "composite_relationship_score": 0.995,
+      "evidence_confidence_score": 0.99,
+      "semantic_similarity_score": 0.91,
+      "cooccurrence_count": 12,
+      "cooccurrence_score": 0.88,
+      "relationship_type_weight": 0.82,
+      "context_match_score": 0.93,
+      "evidence_text": "The meeting and document both mention Northstar Bank, Atlas Identity Gateway, Customer Data Lake, SOC 2 Control AC-14; meeting title 'Data Governance Review - customer data access control remediation 3' is aligned to document 'Memo - customer data access control remediation'.",
+      "evidence_source": "deterministic_kg_demo_generator",
+      "extraction_method": "seeded_shared_entities",
+      "extraction_model": "deterministic-kg-demo",
+      "extraction_version": "kg_demo_deterministic_v1",
+      "properties": {
+        "theme": "customer data access control remediation",
+        "domain": "Cybersecurity",
+        "run_id": "run_20260509_115650",
+        "demo_prefix": "kg_demo",
+        "meeting_type": "data_governance_review",
+        "meeting_title": "Data Governance Review - customer data access control remediation 3",
+        "document_title": "Memo - customer data access control remediation",
+        "shared_entities": [
+          "Northstar Bank",
+          "Atlas Identity Gateway",
+          "Customer Data Lake",
+          "SOC 2 Control AC-14",
+          "Maya Patel",
+          "Omar Haddad",
+          "Iris Audit Console",
+          "Riyadh Operations Hub",
+          "Nexus Risk Register",
+          "Project Helios",
+          "Zara Khan",
+          "Q3 2026"
+        ],
+        "meeting_minio_key": "kg_demo/meetings/run_20260509_115650/03-data-governance-review-customer-data-access-control-remediation-3.txt",
+        "document_minio_key": "kg_demo/documents/run_20260509_115650/03-memo-customer-data-access-control-remediation.txt"
+      }
+    }
+  ]
+}

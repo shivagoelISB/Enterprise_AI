@@ -1,0 +1,18 @@
+# Grafana - auto-provision Postgres datasource for SQL observability views
+apiVersion: 1
+
+datasources:
+  - name: Postgres
+    uid: postgres
+    type: postgres
+    access: proxy
+    url: postgres:5432
+    user: aiuser
+    secureJsonData:
+      password: ${POSTGRES_PASSWORD}
+    jsonData:
+      database: enterprise_ai
+      sslmode: disable
+      postgresVersion: 1600
+      timescaledb: false
+    editable: false

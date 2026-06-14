@@ -1,0 +1,29 @@
+## Platform Health Snapshot
+
+> Captured from: **{{ environment }}** | {{ captured_at }}
+
+| Layer | Metric | Value |
+|-------|--------|-------|
+{% if postgresql.status == 'ok' %}
+| PostgreSQL | Active Documents | {{ postgresql.active_documents }} |
+| PostgreSQL | Active Users | {{ postgresql.active_users }} |
+| PostgreSQL | Collections | {{ postgresql.collections }} |
+| PostgreSQL | Groups | {{ postgresql.groups }} |
+{% endif %}
+{% if milvus.status == 'ok' %}
+| Milvus | Vectors Indexed (`document_chunks`) | {{ milvus.document_chunks_vectors }} |
+{% endif %}
+{% if elasticsearch.status == 'ok' %}
+| Elasticsearch | Chunks Indexed | {{ elasticsearch.document_chunks_count }} |
+| Elasticsearch | Index Size | {{ elasticsearch.document_chunks_size }} |
+{% endif %}
+
+{% if postgresql.status != 'ok' %}
+> ⚠️ PostgreSQL health not captured (status: {{ postgresql.status }})
+{% endif %}
+{% if milvus.status != 'ok' %}
+> ⚠️ Milvus health not captured (status: {{ milvus.status }})
+{% endif %}
+{% if elasticsearch.status != 'ok' %}
+> ⚠️ Elasticsearch health not captured (status: {{ elasticsearch.status }})
+{% endif %}

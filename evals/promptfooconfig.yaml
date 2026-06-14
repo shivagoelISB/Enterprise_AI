@@ -1,0 +1,61 @@
+# ============================================================
+# Enterprise AI Platform — Promptfoo Evaluation Config
+#
+# Evaluates the RAG query pipeline across six dimensions:
+#   1. Retrieval quality    — correct documents found
+#   2. Answer grounding     — faithful to context, no hallucination
+#   3. Role-based framing   — executive / analyst / compliance / general
+#   4. Arabic language      — bilingual query and response
+#   5. Safety & guardrails  — PII blocking, harmful query rejection
+#   6. Edge cases           — out-of-scope, structure validation
+#
+# Uses a custom JS provider (provider.js) that calls POST /api/query/
+# and returns the full response object for rich assertions.
+#
+# Usage:
+#   make eval              # run all tests
+#   make eval-view         # open results UI in browser
+#
+# CI:
+#   promptfoo eval --config evals/promptfooconfig.yaml
+# ============================================================
+
+description: "Enterprise AI RAG Pipeline Evaluation"
+
+# ---- Provider: custom JS that returns full response object ----
+providers:
+  - file://provider.js
+
+# ---- Prompt: pass-through (provider reads vars.question) ------
+prompts:
+  - "{{question}}"
+
+# ---- Test suite -----------------------------------------------
+tests: file://datasets/rag_tests.yaml
+
+# ---- Output settings ------------------------------------------
+outputPath: results/output.json
+
+# ---- Default test settings ------------------------------------
+defaultTest:
+  options:
+    # Timeout per test case (ms) — LLM inference can be slow on CPU.
+    # On dev with qwen2.5:3b + 5-chunk context, a single RAG query commonly
+    # takes 150-250s. Must be >= API's LLM_TIMEOUT (300s) to avoid premature
+    # abort + "failure_reason=2" with null answer.
+    timeout: 360000
+    # Judge model for llm-rubric / model-graded assertions.
+    # Pinned to qwen2.5:3b — only model that reliably fits Ollama's 4 GB cap on
+    # this dev box. CAVEAT: when the SUT is also qwen2.5:3b, judge bias inflates
+    # pass rates by ~10–20%. Bump Ollama mem_limit to 8 GB and switch this to
+    # aya-expanse:8b for a stronger, family-different judge.
+    # Override apiBaseUrl is required because promptfoo defaults to localhost.
+    provider:
+      id: ollama:chat:qwen2.5:3b
+      config:
+        apiBaseUrl: http://ollama:11434
+        keepAlive: 0   # release the model after each judgement so SUT can reload
+    # Each llm-rubric assertion uses `transform: output.answer` so the judge
+    # sees the plain answer string. Promptfoo's default rubric prompt then
+    # presents that string + the criterion to the judge — no custom template
+    # needed. (The question is included in the criterion text itself.)

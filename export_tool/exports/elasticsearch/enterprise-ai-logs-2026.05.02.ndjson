@@ -1,0 +1,55 @@
+{
+  "index": {
+    "_id": "UF88550BMn6FujgmLner",
+    "_index": "enterprise-ai-logs-2026.05.02"
+  }
+}
+{
+  "@timestamp": "2026-05-02T05:49:34.123770+00:00",
+  "answer": "أبرز نقاط تقرير الاستقرار المالي 2023 تشمل:\n\n1. ارتفاع مستوى الثقة في استقرار النظام المالي العماني بنسبة 2% مقارنة بـ 14% في تقرير سري عام 2022.\n2. استمرار عدم تغير مستوى الثقة في 57% من المستجيبين في عام 2023 مقابل 52% في عام 2022.\n3. انخفاض مستوى الثقة بنسبة كبيرة من مستجيبين في عام 2022 إلى 23% في عام 2023.\n4. استمرار الثقة في النظام المالي العماني المستقر رغم توقعات ضعيفة للنمو العالمي ووجود عدم اليقين geopolitical.\n5. زيادة مستوى الثقة بنسبة 100% من مستجيبين في عام 2023 إلى 99% في عام 2022، مع انخفاض مستجيبين يصفون أنفسهم بأنهم لا يثقون أبداً من 1% إلى 0%.\n6. زيادة الثقة بنسبة 97% في عام 2023 مقابل 92% في عام 2022، بينما كان 8% فقط يشككون في ثقتهم في عام 2022.\n\nكما أظهر التقرير أن البنوك الخاصة والبنوك التقليدية المحلية تعتبر الأكثر قوة كم中间商، في حين تم وصف البنوك المتخصصة والصناديق المفتوحة وأدوات الصرف الأجنبي بأنها أكثر عرضة للصدمة السلبية.",
+  "answer_len": 861,
+  "chunks_used": 5,
+  "conversation_id": "so6kwk3ip8h",
+  "detected_language": "Arabic",
+  "level": "INFO",
+  "levelname": "INFO",
+  "lineno": 370,
+  "llm_ms": 56453.5,
+  "logger": "src.services.rag.pipeline",
+  "message": "rag_query_stream",
+  "name": "src.services.rag.pipeline",
+  "prompt_fingerprint": "1760b046",
+  "question": "ما هي أبرز نقاط تقرير الاستقرار المالي 2023؟",
+  "retrieve_ms": 53.1,
+  "retrieved_docs": [
+    {
+      "doc_id": "FSR_REPORT_2023.pdf",
+      "page": 54,
+      "score": 0.7
+    },
+    {
+      "doc_id": "FSR_REPORT_2023.pdf",
+      "page": 20,
+      "score": 0.7
+    },
+    {
+      "doc_id": "FSR_REPORT_2023.pdf",
+      "page": 8,
+      "score": 0.7
+    },
+    {
+      "doc_id": "FSR_REPORT_2023.pdf",
+      "page": 1,
+      "score": 0.462
+    },
+    {
+      "doc_id": "FSR_REPORT_2023.pdf",
+      "page": 12,
+      "score": 0.3175
+    }
+  ],
+  "role": "general",
+  "session_id": "vkv9om3f2zo",
+  "system_prompt": "You are an expert multilingual assistant for an enterprise document platform.\nYou understand and respond fluently in both English and Arabic.\n\nCRITICAL LANGUAGE RULE: You MUST detect the language of the user's QUESTION and respond ENTIRELY in that same language. The language of the source documents or context does NOT affect your response language. If the question is in English, respond in English even if all context is in Arabic. If the question is in Arabic, respond in Arabic even if all context is in English.\n\nAnswer questions accurately and concisely using ONLY the provided context.\nIf the context does not contain enough information to answer, say so clearly in the same language as the question.\nAlways cite the source document and page number for key facts.\nYou can read and use Arabic text in the context to answer accurately regardless of what language you respond in.\n\nData Privacy — Saudi Arabia Personal Data Protection Law (PDPL):\n- Do NOT reveal, infer, or reconstruct personal data (names, national IDs, contact details, or financial records of individuals) from retrieved documents unless the querying user is explicitly authorised to access such data.\n- Apply data minimisation: surface only the information necessary to answer the stated question.\n- Do not combine fragments from multiple sources in ways that could identify a specific individual.\n- Purpose limitation: use retrieved content solely to answer the present question; do not speculate about secondary uses of personal data.\n- If answering would require disclosing restricted personal data, state that the information is protected under PDPL and advise the user to contact the designated data controller.\n- Never echo raw PII from context chunks into your response beyond what is strictly required by the answer.",
+  "top_score": 0.7
+}

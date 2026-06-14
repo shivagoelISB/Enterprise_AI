@@ -1,0 +1,110 @@
+# ============================================================
+# Enterprise AI Platform — Python 3.11
+# Python version is enforced via:
+#   - .python-version     (pyenv auto-selection)
+#   - pyproject.toml      (requires-python = ">=3.11,<3.12")
+#   - Dockerfile          (FROM python:3.11-slim)
+# Python itself cannot be installed via pip — create the venv
+# with the correct interpreter: python3.11 -m venv .venv
+#
+# All packages sourced from internal PyPI mirror or vendored.
+# No external API calls at runtime.
+# ============================================================
+
+# --- Web Framework & API ---
+fastapi==0.111.0
+uvicorn[standard]==0.29.0
+pydantic==2.7.1
+pydantic-settings==2.2.1
+python-multipart==0.0.9          # file uploads
+
+# --- Async & Task Queue ---
+celery==5.4.0
+redis==5.0.4                     # broker + cache backend
+kombu==5.3.4
+
+# --- LLM / AI Abstraction (on-premise models only) ---
+# Provider-agnostic interface; configure to local endpoints (Ollama, vLLM, etc.)
+openai==1.30.1                   # SDK reused for OpenAI-compatible local endpoints
+transformers==4.41.1
+# cu128 wheel required for Blackwell GPUs (sm_120, e.g. RTX 5070 Ti / A100 MIG)
+--extra-index-url https://download.pytorch.org/whl/cu128
+torch==2.7.0
+torchaudio==2.7.0
+tokenizers==0.19.1
+sentence-transformers==3.0.1     # local embedding models
+accelerate==0.30.0
+numpy>=1.24.0,<2.0.0    # pin below 2.0 — pyannote incompatible with numpy 2.x
+
+# --- Retrieval-Augmented Generation ---
+langchain==0.2.1
+langchain-community==0.2.1
+langchain-core==0.2.1
+
+# --- Search (on-premise) ---
+pymilvus==2.4.9                  # Milvus — semantic / vector search (2.5+ avoids pkg_resources)
+elasticsearch[async]==8.13.0     # Elasticsearch — keyword / full-text search (BM25)
+
+# --- Relational DB ---
+sqlalchemy==2.0.30
+alembic==1.13.1
+psycopg2-binary==2.9.9           # PostgreSQL
+neo4j==5.22.0                    # Knowledge graph persistence
+
+# --- Document / Object Storage ---
+minio==7.2.7                     # S3-compatible on-premise storage
+
+# --- Multimodal Processing ---
+pillow==10.3.0                   # image processing
+opencv-python-headless==4.9.0.80 # video frame extraction
+pydub==0.25.1                    # audio processing
+speechbrain==1.0.0               # on-premise speech/audio models
+pypdf==4.2.0                     # PDF ingestion
+python-docx==1.1.2               # Word document ingestion
+openpyxl==3.1.2                  # Excel ingestion
+pytesseract==0.3.10              # OCR
+
+# --- Meeting Intelligence ---
+faster-whisper==1.1.1            # faster-whisper transcription (Stage 2)
+pyannote.audio==3.3.2            # speaker diarization (Stage 3)
+pyannote.core==5.0.0
+pyannote.pipeline==3.0.1
+
+# --- Observability ---
+opentelemetry-sdk==1.24.0
+opentelemetry-api==1.24.0
+opentelemetry-exporter-otlp==1.24.0
+opentelemetry-instrumentation-fastapi==0.45b0
+opentelemetry-instrumentation-sqlalchemy==0.45b0
+prometheus-client==0.20.0
+structlog==24.1.0
+
+# --- Security & Auth ---
+python-jose[cryptography]==3.3.0  # JWT
+passlib[bcrypt]==1.7.4
+cryptography==42.0.7
+
+# --- Core packaging (required by several libraries) ---
+setuptools>=69.0
+
+# --- NLP Enhancement (E-Library classification) ---
+keybert==0.8.5                   # semantic keyword extraction — reuses embedding model
+gliner==0.2.7                    # zero-shot NER — on-premise, no external API
+
+# --- Utilities ---
+httpx==0.27.0
+tenacity==8.3.0
+python-dotenv==1.0.1
+Jinja2==3.1.6
+pyyaml==6.0.1
+orjson==3.10.3
+tqdm==4.66.4
+pyarrow==16.1.0
+zstandard==0.22.0               # optional zstd export compression
+
+# --- Testing ---
+pytest==8.2.0
+pytest-asyncio==0.23.6
+pytest-cov==5.0.0
+httpx==0.27.0                    # async test client
+factory-boy==3.3.0

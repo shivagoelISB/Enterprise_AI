@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(docker version *)",
+      "Bash(echo \"Docker engine ready: $\\(docker version --format '{{.Server.Version}}'\\)\")",
+      "Bash(docker compose *)",
+      "Bash(curl -s -o /dev/null -w \"frontend\\(5173/3011\\) HTTP %{http_code}  time=%{time_total}s\\\\n\" http://localhost:3011/)",
+      "Bash(curl -s http://localhost:3011/)",
+      "Bash(curl -s -o /dev/null -w \"api /health HTTP %{http_code}\\\\n\" http://localhost:8000/health)",
+      "Bash(curl -s http://localhost:8000/health)",
+      "Bash(curl *)",
+      "Bash(docker exec *)",
+      "Bash(python -c \"import json,sys; d=json.load\\(sys.stdin\\); print\\('answer:', d.get\\('answer',''\\)[:300]\\); print\\('chunks_used:', d.get\\('chunks_used'\\)\\); print\\('model:', d.get\\('model'\\)\\); print\\('sources:', len\\(d.get\\('sources',[]\\)\\)\\)\")",
+      "Bash(python -c \"import json,sys; d=json.load\\(sys.stdin\\); h=d['hits']['hits'][0]['_source']; print\\('title:', h.get\\('title',''\\)\\); print\\('text:', \\(h.get\\('text',''\\) or ''\\)[:200]\\)\")",
+      "Bash(grep -E \"^\\(i18next|react-i18next\\)$\")",
+      "Bash(docker restart *)",
+      "Bash(python -c \"import minio, dotenv\")",
+      "Bash(python scripts/minio_upload.py data/ --recursive --bucket enterprise-ai-docs)",
+      "Bash(MSYS_NO_PATHCONV=1 docker exec -d -e PYTHONUTF8=1 -e PYTHONIOENCODING=utf-8 enterprise_ai_api bash -c \"python /app/scripts/run_pipeline.py --clean > /tmp/pipeline.log 2>&1; echo \\\\\"EXIT \\\\$?\\\\\" >> /tmp/pipeline.log\")",
+      "PowerShell(Out-Null *)",
+      "PowerShell(docker exec enterprise_ai_ollama *)",
+      "PowerShell(docker compose *)",
+      "Bash(git pull *)"
+    ]
+  }
+}

@@ -1,0 +1,617 @@
+# ============================================================
+# Enterprise AI Platform — Docker Compose
+# On-premise deployment, no external network egress required.
+# All service images must be available in the local registry.
+# ============================================================
+
+# ---- Shared network (isolated, no external routing) --------
+# Use internal: true in networks ai_internal and ai_observability. 
+# if all external APIs need to be blocked.
+# API access will be done through RBAC instead of this setting. 
+networks:
+  ai_internal:
+    driver: bridge
+    internal: false
+  ai_observability:
+    driver: bridge
+    internal: false
+
+# ---- Named volumes for persistent data ---------------------
+volumes:
+  postgres_data:
+  redis_data:
+  milvus_data:
+  etcd_data:
+  minio_data:
+  elasticsearch_data:
+  neo4j_data:
+  ollama_models:
+  otel_data:
+  prometheus_data:
+  tempo_data:
+
+# ============================================================
+# Resource Allocation Summary (tuned for Ubuntu dev machine)
+# Host: 32GB RAM | 24 CPU cores | 12GB VRAM (RTX 5070 Ti)
+#
+# mem_limit = hard cap (OOM kill threshold), not a reservation.
+# Typical active usage for 2 meetings + 10 docs: ~12-15GB RAM.
+#
+# Service              mem_limit   cpus
+# ─────────────────────────────────────
+# api                  3g          2.0
+# worker               4g          3.0   concurrency=2
+# worker-meeting       6g          4.0   concurrency=1
+# postgres             2g          1.0
+# redis                1g          0.5
+# etcd                 512m        0.5
+# milvus               3g          1.5
+# pgadmin              512m        0.25
+# attu                 256m        0.25
+# minio                1g          0.5
+# elasticsearch        1.5g        1.0   heap=512m
+# neo4j                2g          1.0
+# kibana               1.5g        0.5
+# filebeat             256m        0.25
+# ollama               4g          2.0   GPU: 1x RTX 5070 Ti
+# otel-collector       512m        0.5
+# prometheus           1g          0.5
+# frontend             256m        0.25
+# tempo                1g          0.5
+# grafana              512m        0.5
+# ─────────────────────────────────────
+# Total cap            ~31.5g      ~20.5 CPUs
+# ============================================================
+
+# ============================================================
+services:
+
+  # ----------------------------------------------------------
+  # API — Core application
+  # ----------------------------------------------------------
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        APP_ENV: production
+    image: enterprise-ai/api:latest
+    container_name: enterprise_ai_api
+    restart: unless-stopped
+    mem_limit: 3g
+    cpus: 2.0
+    env_file: .env
+    environment:
+      DATABASE_URL: postgresql://aiuser:${POSTGRES_PASSWORD}@postgres:5432/enterprise_ai
+      REDIS_URL: redis://:${REDIS_PASSWORD}@redis:6379/0
+      MILVUS_HOST: milvus
+      MILVUS_PORT: 19530
+      ELASTICSEARCH_URL: http://elasticsearch:9200
+      MINIO_ENDPOINT: minio:9000
+      LLM_BASE_URL: http://ollama:11434   # on-premise LLM endpoint
+      OTEL_EXPORTER_OTLP_ENDPOINT: http://otel-collector:4317
+      PUSHGATEWAY_URL: http://pushgateway:9091
+      TRANSFORMERS_CACHE: /cache/huggingface
+      HF_HOME: /cache/huggingface
+      HF_HUB_DISABLE_XET: "1"
+    ports:
+      - "8000:8000"
+    healthcheck:
+      test: ["CMD", "curl", "-sf", "http://localhost:8000/docs"]
+      interval: 15s
+      timeout: 10s
+      retries: 5
+      start_period: 30s
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+      milvus:
+        condition: service_healthy
+      elasticsearch:
+        condition: service_healthy
+    networks:
+      - ai_internal
+      - ai_observability
+    volumes:
+      - ./src:/app/src:ro          # read-only in production
+      - ./evals:/app/evals:ro      # eval dataset for /api/evals/tests endpoint
+      - ${MODELS_DIR:-./models}:/models:ro   # pre-downloaded ML models
+
+  # ----------------------------------------------------------
+  # Celery Worker — async task processing
+  # ----------------------------------------------------------
+  worker:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: enterprise-ai/worker:latest
+    container_name: enterprise_ai_worker
+    restart: unless-stopped
+    mem_limit: 4g
+    cpus: 3.0
+    command: celery -A src.services.tasks worker --loglevel=info --concurrency=2
+    healthcheck:
+      disable: true
+    env_file: .env
+    environment:
+      DATABASE_URL: postgresql://aiuser:${POSTGRES_PASSWORD}@postgres:5432/enterprise_ai
+      REDIS_URL: redis://:${REDIS_PASSWORD}@redis:6379/0
+      MILVUS_HOST: milvus
+      MILVUS_PORT: 19530
+      ELASTICSEARCH_URL: http://elasticsearch:9200
+      MINIO_ENDPOINT: minio:9000
+      LLM_BASE_URL: http://ollama:11434
+      OTEL_EXPORTER_OTLP_ENDPOINT: http://otel-collector:4317
+      PUSHGATEWAY_URL: http://pushgateway:9091
+      TRANSFORMERS_CACHE: /cache/huggingface
+      HF_HOME: /cache/huggingface
+      HF_HUB_DISABLE_XET: "1"
+      MEETING_INTELLIGENCE_ENABLED: "false"   # meeting tasks handled by worker-meeting
+      HOME: /app                              # promptfoo writes ~/.promptfoo; appuser has no real $HOME
+      EVAL_API_URL: http://api:8000           # promptfoo provider hits the API on the docker network
+      OLLAMA_BASE_URL: http://ollama:11434    # promptfoo's ollama provider (for llm-rubric judge)
+    volumes:
+      - ${MODELS_DIR:-./models}:/models:ro   # pre-downloaded ML models
+      - ./evals:/app/evals                    # promptfoo config + results (read/write)
+    depends_on:
+      - redis
+      - postgres
+    networks:
+      - ai_internal
+
+  # ----------------------------------------------------------
+  # Meeting Intelligence Worker — dedicated Celery worker
+  # Handles meeting.process tasks: ASR, diarization, embedding,
+  # summarization. Runs separately from the base worker to avoid
+  # memory contention with document pipeline tasks.
+  # ----------------------------------------------------------
+  worker-meeting:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: enterprise-ai/worker:latest
+    container_name: enterprise_ai_worker_meeting
+    restart: unless-stopped
+    mem_limit: 6g
+    cpus: 4.0
+    command: >
+      celery -A src.services.tasks worker
+      --loglevel=info
+      --concurrency=1
+      -Q meeting
+    healthcheck:
+      disable: true
+    env_file: .env
+    environment:
+      DATABASE_URL: postgresql://aiuser:${POSTGRES_PASSWORD}@postgres:5432/enterprise_ai
+      REDIS_URL: redis://:${REDIS_PASSWORD}@redis:6379/0
+      LLM_BASE_URL: http://ollama:11434
+      PUSHGATEWAY_URL: http://pushgateway:9091
+      ELASTICSEARCH_URL: http://elasticsearch:9200
+      MILVUS_HOST: milvus
+      MILVUS_PORT: "19530"
+      MINIO_ENDPOINT: minio:9000
+      TRANSFORMERS_CACHE: /cache/huggingface
+      HF_HOME: /cache/huggingface
+      HF_HUB_DISABLE_XET: "1"
+      HF_HUB_OFFLINE: "1"
+      MEETING_INTELLIGENCE_ENABLED: "true"
+      MPLCONFIGDIR: /tmp/matplotlib
+    volumes:
+      - ${MODELS_DIR:-./models}:/models:ro
+    depends_on:
+      - redis
+      - postgres
+    networks:
+      - ai_internal
+  # ----------------------------------------------------------
+  # PostgreSQL — relational store
+  # ----------------------------------------------------------
+  postgres:
+    image: postgres:16-alpine
+    container_name: enterprise_ai_postgres
+    restart: unless-stopped
+    mem_limit: 2g
+    cpus: 1.0
+    environment:
+      POSTGRES_DB: enterprise_ai
+      POSTGRES_USER: aiuser
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+    ports:
+      - "127.0.0.1:5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./infra/docker/postgres:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U aiuser -d enterprise_ai"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    networks:
+      - ai_internal
+
+  # ----------------------------------------------------------
+  # Redis — cache + Celery broker
+  # ----------------------------------------------------------
+  redis:
+    image: redis:7-alpine
+    container_name: enterprise_ai_redis
+    restart: unless-stopped
+    mem_limit: 1g
+    cpus: 0.5
+    command: redis-server --requirepass ${REDIS_PASSWORD} --save 60 1 --maxmemory 768mb --maxmemory-policy allkeys-lru
+    volumes:
+      - redis_data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "--no-auth-warning", "-a", "${REDIS_PASSWORD}", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    networks:
+      - ai_internal
+
+  # ----------------------------------------------------------
+  # etcd — Milvus metadata store
+  # ----------------------------------------------------------
+  etcd:
+    image: quay.io/coreos/etcd:v3.5.14
+    container_name: enterprise_ai_etcd
+    restart: unless-stopped
+    mem_limit: 512m
+    cpus: 0.5
+    command: >
+      etcd
+      --advertise-client-urls=http://etcd:2379
+      --listen-client-urls=http://0.0.0.0:2379
+      --data-dir=/etcd
+      --auto-compaction-mode=revision
+      --auto-compaction-retention=1000
+      --quota-backend-bytes=4294967296
+      --snapshot-count=50000
+    volumes:
+      - etcd_data:/etcd
+    healthcheck:
+      test: ["CMD", "etcdctl", "endpoint", "health"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    networks:
+      - ai_internal
+
+  # ----------------------------------------------------------
+  # Milvus — enterprise vector store (standalone mode)
+  # ----------------------------------------------------------
+  milvus:
+    image: milvusdb/milvus:v2.4.3
+    container_name: enterprise_ai_milvus
+    restart: unless-stopped
+    mem_limit: 3g
+    cpus: 1.5
+    command: milvus run standalone
+    environment:
+      ETCD_ENDPOINTS: etcd:2379
+      MINIO_ADDRESS: minio:9000
+      MINIO_ACCESS_KEY_ID: ${MINIO_ROOT_USER}
+      MINIO_SECRET_ACCESS_KEY: ${MINIO_ROOT_PASSWORD}
+    volumes:
+      - milvus_data:/var/lib/milvus
+    ports:
+      - "19530:19530"    # gRPC SDK port
+      - "9091:9091"      # HTTP / health endpoint
+    depends_on:
+      etcd:
+        condition: service_healthy
+      minio:
+        condition: service_started
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:9091/healthz"]
+      interval: 15s
+      timeout: 10s
+      retries: 5
+      start_period: 30s
+    networks:
+      - ai_internal
+
+  # ----------------------------------------------------------
+  # pgAdmin — PostgreSQL web UI
+  # ----------------------------------------------------------
+  pgadmin:
+    image: dpage/pgadmin4:latest
+    container_name: enterprise_ai_pgadmin
+    restart: unless-stopped
+    mem_limit: 512m
+    cpus: 0.25
+    environment:
+      PGADMIN_DEFAULT_EMAIL: admin@admin.com
+      PGADMIN_DEFAULT_PASSWORD: ${PGADMIN_PASSWORD:-admin}
+      PGADMIN_CONFIG_SERVER_MODE: "False"
+      PGADMIN_CONFIG_MASTER_PASSWORD_REQUIRED: "False"
+    volumes:
+      - ./infra/docker/pgadmin/servers.json:/pgadmin4/servers.json:ro
+      - ./infra/docker/pgadmin/pgpass:/pgpass:ro
+    ports:
+      - "5050:80"
+    depends_on:
+      postgres:
+        condition: service_healthy
+    networks:
+      - ai_internal
+
+  # ----------------------------------------------------------
+  # Attu — Milvus admin UI
+  # ----------------------------------------------------------
+  attu:
+    image: zilliz/attu:v2.4
+    container_name: enterprise_ai_attu
+    restart: unless-stopped
+    mem_limit: 256m
+    cpus: 0.25
+    environment:
+      MILVUS_URL: localhost:19530
+    ports:
+      - "3001:3000"
+    depends_on:
+      - milvus
+    networks:
+      - ai_internal
+
+  # ----------------------------------------------------------
+  # MinIO — on-premise S3-compatible object storage
+  # ----------------------------------------------------------
+  minio:
+    image: minio/minio:latest
+    container_name: enterprise_ai_minio
+    restart: unless-stopped
+    mem_limit: 1g
+    cpus: 0.5
+    command: server /data --console-address ":9001"
+    environment:
+      MINIO_ROOT_USER: ${MINIO_ROOT_USER}
+      MINIO_ROOT_PASSWORD: ${MINIO_ROOT_PASSWORD}
+    volumes:
+      - minio_data:/data
+    ports:
+      - "9000:9000"
+      - "9001:9001"      # MinIO console
+    networks:
+      - ai_internal
+
+  # ----------------------------------------------------------
+  # Elasticsearch — keyword / full-text search (BM25)
+  # Complements Milvus which handles semantic / vector search.
+  # ----------------------------------------------------------
+  elasticsearch:
+    image: docker.elastic.co/elasticsearch/elasticsearch:8.13.4
+    container_name: enterprise_ai_elasticsearch
+    restart: unless-stopped
+    mem_limit: 1.5g
+    cpus: 1.0
+    environment:
+      discovery.type: single-node
+      xpack.security.enabled: "false"      # internal network — no TLS needed
+      ES_JAVA_OPTS: "-Xms512m -Xmx512m"   # limit heap; tune for available RAM
+      cluster.name: enterprise-ai
+    volumes:
+      - elasticsearch_data:/usr/share/elasticsearch/data
+    ports:
+      - "9200:9200"    # REST API
+    healthcheck:
+      test: ["CMD-SHELL", "curl -sf http://localhost:9200/_cluster/health || exit 1"]
+      interval: 20s
+      timeout: 10s
+      retries: 10
+      start_period: 120s
+    networks:
+      - ai_internal
+
+  # ----------------------------------------------------------
+  # Neo4j — persistent knowledge graph store
+  # Browser: http://localhost:7474
+  # Bolt:    bolt://localhost:7687
+  # ----------------------------------------------------------
+  neo4j:
+    image: neo4j:5.22-community
+    container_name: enterprise_ai_neo4j
+    restart: unless-stopped
+    mem_limit: 2g
+    cpus: 1.0
+    environment:
+      NEO4J_AUTH: neo4j/${NEO4J_PASSWORD:-devpassword}
+      NEO4J_server_memory_heap_initial__size: 512m
+      NEO4J_server_memory_heap_max__size: 1g
+      NEO4J_server_memory_pagecache_size: 512m
+      NEO4J_dbms_security_procedures_unrestricted: apoc.*
+    volumes:
+      - neo4j_data:/data
+    ports:
+      - "7474:7474"    # Neo4j Browser
+      - "7687:7687"    # Bolt driver
+    healthcheck:
+      test: ["CMD-SHELL", "cypher-shell -u neo4j -p ${NEO4J_PASSWORD:-devpassword} 'RETURN 1'"]
+      interval: 20s
+      timeout: 10s
+      retries: 10
+      start_period: 60s
+    networks:
+      - ai_internal
+
+  # ----------------------------------------------------------
+  # Kibana — Elasticsearch web UI
+  # ----------------------------------------------------------
+  kibana:
+    image: docker.elastic.co/kibana/kibana:8.13.4
+    container_name: enterprise_ai_kibana
+    restart: unless-stopped
+    mem_limit: 1.5g
+    cpus: 0.5
+    environment:
+      ELASTICSEARCH_HOSTS: http://elasticsearch:9200
+      SERVER_NAME: enterprise-ai-kibana
+      TELEMETRY_ENABLED: "false"
+      NODE_OPTIONS: "--max-old-space-size=1536"
+    ports:
+      - "5601:5601"
+    depends_on:
+      elasticsearch:
+        condition: service_healthy
+    networks:
+      - ai_internal
+
+  # ----------------------------------------------------------
+  # Filebeat — ships API container logs to Elasticsearch
+  # Reads Docker container stdout, parses JSON, forwards to ES.
+  # ----------------------------------------------------------
+  filebeat:
+    image: docker.elastic.co/beats/filebeat:8.13.4
+    container_name: enterprise_ai_filebeat
+    restart: unless-stopped
+    mem_limit: 256m
+    cpus: 0.25
+    user: root                          # required to read /var/lib/docker/containers
+    command: filebeat -e --strict.perms=false
+    volumes:
+      - ./infra/docker/filebeat/filebeat.yml:/usr/share/filebeat/filebeat.yml:ro
+      - /var/lib/docker/containers:/var/lib/docker/containers:ro
+      - /var/run/docker.sock:/var/run/docker.sock:ro
+    depends_on:
+      elasticsearch:
+        condition: service_healthy
+    networks:
+      - ai_internal
+
+  # ----------------------------------------------------------
+  # Ollama — on-premise LLM inference server
+  # ----------------------------------------------------------
+  ollama:
+    image: ollama/ollama:latest
+    container_name: enterprise_ai_ollama
+    restart: unless-stopped
+    mem_limit: 6g
+    cpus: 2.0
+    volumes:
+      - ollama_models:/root/.ollama
+    environment:
+      OLLAMA_HOST: 0.0.0.0
+      OLLAMA_NUM_PARALLEL: "1"       # serialize requests — prevents concurrent OOM kills
+      OLLAMA_MAX_LOADED_MODELS: "1"
+    ports:
+      - "11434:11434"
+    networks:
+      - ai_internal
+  # ----------------------------------------------------------
+  # OpenTelemetry Collector — observability pipeline
+  # ----------------------------------------------------------
+  otel-collector:
+    image: otel/opentelemetry-collector-contrib:0.100.0
+    container_name: enterprise_ai_otel
+    restart: unless-stopped
+    mem_limit: 512m
+    cpus: 0.5
+    command: ["--config=/etc/otel/config.yaml"]
+    volumes:
+      - ./infra/docker/otel/config.yaml:/etc/otel/config.yaml:ro
+    ports:
+      - "4317:4317"    # OTLP gRPC
+      - "4318:4318"    # OTLP HTTP
+    networks:
+      - ai_internal
+      - ai_observability
+
+  # ----------------------------------------------------------
+  # Prometheus — metrics scraping
+  # ----------------------------------------------------------
+  prometheus:
+    image: prom/prometheus:v2.52.0
+    container_name: enterprise_ai_prometheus
+    restart: unless-stopped
+    mem_limit: 1g
+    cpus: 0.5
+    command:
+      - "--config.file=/etc/prometheus/prometheus.yml"
+      - "--storage.tsdb.retention.time=7d"
+    volumes:
+      - ./infra/docker/prometheus/prometheus.yml:/etc/prometheus/prometheus.yml:ro
+      - ./infra/docker/prometheus/alerts.yml:/etc/prometheus/alerts.yml:ro
+      - prometheus_data:/prometheus
+    ports:
+      - "9090:9090"
+    networks:
+      - ai_observability
+
+  # ----------------------------------------------------------
+  # Pushgateway — scrape bridge for one-shot batch scripts
+  # ----------------------------------------------------------
+  pushgateway:
+    image: prom/pushgateway:v1.9.0
+    container_name: enterprise_ai_pushgateway
+    restart: unless-stopped
+    mem_limit: 256m
+    cpus: 0.25
+    ports:
+      - "9092:9091"
+    networks:
+      - ai_observability
+      - ai_internal
+
+  # ----------------------------------------------------------
+  # Frontend — React + Vite (production: nginx serving built assets)
+  # ----------------------------------------------------------
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    image: enterprise-ai/frontend:latest
+    container_name: enterprise_ai_frontend
+    restart: unless-stopped
+    mem_limit: 256m
+    cpus: 0.25
+    ports:
+      - "3010:80"       # nginx on port 80 inside, exposed as 3010
+    depends_on:
+      - api
+    networks:
+      - ai_internal
+
+  # ----------------------------------------------------------
+  # Grafana Tempo — distributed trace backend
+  # Receives traces from OTel Collector; queried by Grafana.
+  # ----------------------------------------------------------
+  tempo:
+    image: grafana/tempo:2.4.1
+    container_name: enterprise_ai_tempo
+    restart: unless-stopped
+    mem_limit: 1g
+    cpus: 0.5
+    command: ["-config.file=/etc/tempo/tempo.yaml"]
+    volumes:
+      - ./infra/docker/tempo/tempo.yaml:/etc/tempo/tempo.yaml:ro
+      - tempo_data:/var/tempo
+    ports:
+      - "3200:3200"    # Tempo HTTP API (queried by Grafana)
+    networks:
+      - ai_observability
+
+  # ----------------------------------------------------------
+  # Grafana — dashboards
+  # ----------------------------------------------------------
+  grafana:
+    image: grafana/grafana:10.4.2
+    container_name: enterprise_ai_grafana
+    restart: unless-stopped
+    mem_limit: 512m
+    cpus: 0.5
+    environment:
+      GF_SECURITY_ADMIN_PASSWORD: ${GRAFANA_ADMIN_PASSWORD}
+      GF_SERVER_ROOT_URL: http://localhost:3000
+      GF_ANALYTICS_REPORTING_ENABLED: "false"
+      GF_ANALYTICS_CHECK_FOR_UPDATES: "false"
+    volumes:
+      - ./infra/docker/grafana/provisioning:/etc/grafana/provisioning:ro
+    ports:
+      - "3000:3000"
+    depends_on:
+      - prometheus
+    networks:
+      - ai_observability

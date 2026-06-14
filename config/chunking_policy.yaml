@@ -1,0 +1,62 @@
+# ============================================================
+# Chunking Policy — per-doc-type strategy configuration
+# ============================================================
+# The orchestrator reads this file to set tokenisation parameters
+# for each document type.  Strategy routing is code-driven; this
+# file only controls tunables.
+#
+# Values here override the built-in defaults.
+# ============================================================
+
+defaults:
+  max_tokens: 600
+  min_tokens: 30
+  overlap_fraction: 0.15
+  respect_sentences: true
+
+strategies:
+  # Legal / compliance documents — prefer larger chunks to keep
+  # clauses intact; tighter minimum to allow short definitional clauses.
+  policy:
+    max_tokens: 800
+    min_tokens: 40
+    overlap_fraction: 0.10
+
+  contract:
+    max_tokens: 800
+    min_tokens: 40
+    overlap_fraction: 0.10
+
+  # Reports and memos — standard sizing
+  report:
+    max_tokens: 600
+    min_tokens: 50
+    overlap_fraction: 0.15
+
+  memo:
+    max_tokens: 500
+    min_tokens: 40
+    overlap_fraction: 0.15
+
+  internal_communication:
+    max_tokens: 500
+    min_tokens: 40
+    overlap_fraction: 0.15
+
+  # Spreadsheets — smaller chunks because each row is self-contained
+  spreadsheet:
+    max_tokens: 400
+    min_tokens: 20
+    overlap_fraction: 0.0
+
+  # Slides — one slide per chunk where possible
+  slides:
+    max_tokens: 600
+    min_tokens: 20
+    overlap_fraction: 0.0
+
+  # Meeting transcripts — moderate window
+  transcript:
+    max_tokens: 500
+    min_tokens: 40
+    overlap_fraction: 0.10

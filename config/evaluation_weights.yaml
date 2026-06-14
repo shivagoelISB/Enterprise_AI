@@ -1,0 +1,13 @@
+# ============================================================
+# Evaluation Weights — dimension importance for scoring
+# ============================================================
+# The EvaluationRunner uses these weights to compute a single
+# weighted score per strategy.  Weights must sum to 1.0.
+# ============================================================
+
+weights:
+  retrieval_quality: 0.35
+  structural_quality: 0.20
+  rag_usefulness: 0.20
+  governance_traceability: 0.15
+  operational_efficiency: 0.10

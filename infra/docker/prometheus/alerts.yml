@@ -1,0 +1,65 @@
+groups:
+  - name: rag_observability
+    rules:
+
+      # Fires when retrieval returns results but with low similarity scores —
+      # documents are being returned but they are a poor match for the query.
+      # This is the "RAG silent failure" — no error is raised but quality is low.
+      - alert: RAGLowRetrievalScore
+        expr: |
+          histogram_quantile(0.5,
+            rate(enterprise_ai_rag_retrieval_score_bucket{search_type="hybrid"}[5m])
+          ) < 0.3
+        for: 5m
+        labels:
+          severity: warning
+        annotations:
+          summary: "RAG retrieval quality degraded"
+          description: >
+            Median hybrid retrieval score has dropped below 0.3 for 5 minutes.
+            Retrieved documents may not be relevant to queries (silent failure).
+            Check embedding drift or corpus changes.
+
+      # Fires when a significant share of queries return zero chunks.
+      - alert: RAGHighNoResultRate
+        expr: |
+          rate(enterprise_ai_rag_no_results_total[5m]) /
+          rate(enterprise_ai_query_requests_total[5m]) > 0.2
+        for: 5m
+        labels:
+          severity: warning
+        annotations:
+          summary: "High rate of RAG queries returning no results"
+          description: >
+            More than 20% of queries are returning zero chunks.
+            Possible causes: index empty, Milvus/Elasticsearch unavailable,
+            or query language mismatch with indexed documents.
+
+      # Fires when LLM latency p95 exceeds 30 seconds.
+      - alert: LLMHighLatency
+        expr: |
+          histogram_quantile(0.95,
+            rate(enterprise_ai_llm_latency_seconds_bucket[5m])
+          ) > 30
+        for: 5m
+        labels:
+          severity: warning
+        annotations:
+          summary: "LLM response latency is high"
+          description: >
+            95th percentile LLM latency exceeds 30s. Ollama may be overloaded
+            or the model is too large for available hardware.
+
+      # Fires when LLM error rate exceeds 10%.
+      - alert: LLMHighErrorRate
+        expr: |
+          rate(enterprise_ai_llm_requests_total{status="error"}[5m]) /
+          rate(enterprise_ai_llm_requests_total[5m]) > 0.1
+        for: 5m
+        labels:
+          severity: critical
+        annotations:
+          summary: "LLM error rate exceeded 10%"
+          description: >
+            More than 10% of LLM requests are failing.
+            Check Ollama container health and model availability.

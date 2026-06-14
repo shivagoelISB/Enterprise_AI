@@ -1,0 +1,389 @@
+{
+  "index": {
+    "_id": "Lrl9DJ4BQP37K_lH7O9N",
+    "_index": "enterprise-ai-logs-2026.05.09"
+  }
+}
+{
+  "@timestamp": "2026-05-09T11:27:19.627757+00:00",
+  "answer": "The provided context does not contain any information about an individual named Maya Patel or the projects she has worked on. Therefore, I am unable to answer the question based on the given documents. \n\n**Source:** No relevant document contains details about Maya Patel or her project involvement.",
+  "answer_len": 298,
+  "chunks_used": 5,
+  "conversation_id": "u4qcsntsxx",
+  "detected_language": "English",
+  "level": "INFO",
+  "levelname": "INFO",
+  "lineage_edges": 0,
+  "lineno": 434,
+  "llm_ms": 3803.5,
+  "logger": "src.services.rag.pipeline",
+  "message": "rag_query_stream",
+  "name": "src.services.rag.pipeline",
+  "prompt_fingerprint": "e5949fae",
+  "question": "Who is Maya Patel? What projects has she worked on?",
+  "retrieve_ms": 17.8,
+  "retrieved_docs": [
+    {
+      "doc_id": "Currency Security Features 6th series.pdf",
+      "page": 2,
+      "score": 0.7
+    },
+    {
+      "doc_id": "evaluation_Ar/memo/public/economics-memo-public-03.txt",
+      "page": 1,
+      "score": 0.5519
+    },
+    {
+      "doc_id": "Currency Security Features 6th series.pdf",
+      "page": 28,
+      "score": 0.4022
+    },
+    {
+      "doc_id": "evaluation_En/report/public/energy-report-public-02.txt",
+      "page": 1,
+      "score": 0.3573
+    },
+    {
+      "doc_id": "evaluation_Ar/memo/internal/cybersecurity-memo-internal-05.txt",
+      "page": 1,
+      "score": 0.3303
+    }
+  ],
+  "role": "general",
+  "session_id": "tcpqibcwfz8",
+  "system_prompt": "You are an expert multilingual assistant for an enterprise document platform.\nYou understand and respond fluently in both English and Arabic.\n\nCRITICAL LANGUAGE RULE: You MUST detect the language of the user's QUESTION and respond ENTIRELY in that same language. The language of the source documents or context does NOT affect your response language. If the question is in English, respond in English even if all context is in Arabic. If the question is in Arabic, respond in Arabic even if all context is in English.\n\nAnswer questions accurately and concisely using ONLY the provided context.\nIf the context does not contain enough information to answer, say so clearly in the same language as the question.\nAlways cite the source document and page number for key facts.\nYou can read and use Arabic text in the context to answer accurately regardless of what language you respond in.\n\nData Privacy — Saudi Arabia Personal Data Protection Law (PDPL):\n- Do NOT reveal, infer, or reconstruct personal data (names, national IDs, contact details, or financial records of individuals) from retrieved documents unless the querying user is explicitly authorised to access such data.\n- Apply data minimisation: surface only the information necessary to answer the stated question.\n- Do not combine fragments from multiple sources in ways that could identify a specific individual.\n- Purpose limitation: use retrieved content solely to answer the present question; do not speculate about secondary uses of personal data.\n- If answering would require disclosing restricted personal data, state that the information is protected under PDPL and advise the user to contact the designated data controller.\n- Never echo raw PII from context chunks into your response beyond what is strictly required by the answer.\n\nFINAL DIRECTIVE: The user question is in English. Respond in English ONLY.",
+  "top_score": 0.7
+}
+{
+  "index": {
+    "_id": "Lbl8DJ4BQP37K_lHbe_e",
+    "_index": "enterprise-ai-logs-2026.05.09"
+  }
+}
+{
+  "@timestamp": "2026-05-09T11:25:41.724393+00:00",
+  "answer": "Maya Patel is an individual mentioned across multiple meetings and documents related to the \"Data Governance Review - customer data access control remediation\" series. The evidence links her involvement to several key projects focused on enhancing data governance and access controls:\n\n1. **Policy - Customer Data Access Control Remediation**: Maya Patel participated in meetings that approved this policy document, indicating her role in defining standards for customer data access control remediation.\n\n2. **Report - Customer Data Access Control Remediation**: She was involved in discussions and approvals of reports detailing the outcomes and recommendations for improving data access controls.\n\n3. **Memo - Customer Data Access Control Remediation**: Maya Patel contributed to meetings that approved this memo, which likely outlines actionable steps or interim measures for addressing data access control issues.\n\nAcross these documents, Maya Patel's work centers on ensuring robust governance over customer data access, particularly in environments involving Northstar Bank and the Atlas Identity Gateway. Her efforts are aimed at aligning with SOC 2 Control AC-14 standards to safeguard sensitive data within the Customer Data Lake.\n\nIn summary, Maya Patel has been instrumental in projects focused on policy formulation, reporting, and memoranda related to customer data access control remediation, all targeting improvements in data governance frameworks.",
+  "answer_len": 1464,
+  "chunks_used": 5,
+  "conversation_id": "u4qcsntsxx",
+  "detected_language": "English",
+  "level": "INFO",
+  "levelname": "INFO",
+  "lineage_edges": 12,
+  "lineno": 434,
+  "llm_ms": 18905.6,
+  "logger": "src.services.rag.pipeline",
+  "message": "rag_query_stream",
+  "name": "src.services.rag.pipeline",
+  "prompt_fingerprint": "e3519520",
+  "question": "Who is Maya Patel? What projects has she worked on?",
+  "retrieve_ms": 18.3,
+  "retrieved_docs": [
+    {
+      "doc_id": "Currency Security Features 6th series.pdf",
+      "page": 2,
+      "score": 0.7
+    },
+    {
+      "doc_id": "evaluation_Ar/memo/public/economics-memo-public-03.txt",
+      "page": 1,
+      "score": 0.5519
+    },
+    {
+      "doc_id": "Currency Security Features 6th series.pdf",
+      "page": 28,
+      "score": 0.4022
+    },
+    {
+      "doc_id": "evaluation_En/report/public/energy-report-public-02.txt",
+      "page": 1,
+      "score": 0.3573
+    },
+    {
+      "doc_id": "evaluation_Ar/memo/internal/cybersecurity-memo-internal-05.txt",
+      "page": 1,
+      "score": 0.3303
+    }
+  ],
+  "role": "general",
+  "session_id": "tcpqibcwfz8",
+  "system_prompt": "You are an expert multilingual assistant for an enterprise document platform.\nYou understand and respond fluently in both English and Arabic.\n\nCRITICAL LANGUAGE RULE: You MUST detect the language of the user's QUESTION and respond ENTIRELY in that same language. The language of the source documents or context does NOT affect your response language. If the question is in English, respond in English even if all context is in Arabic. If the question is in Arabic, respond in Arabic even if all context is in English.\n\nAnswer questions accurately and concisely using ONLY the provided context.\nIf the context does not contain enough information to answer, say so clearly in the same language as the question.\nAlways cite the source document and page number for key facts.\nYou can read and use Arabic text in the context to answer accurately regardless of what language you respond in.\n\nData Privacy — Saudi Arabia Personal Data Protection Law (PDPL):\n- Do NOT reveal, infer, or reconstruct personal data (names, national IDs, contact details, or financial records of individuals) from retrieved documents unless the querying user is explicitly authorised to access such data.\n- Apply data minimisation: surface only the information necessary to answer the stated question.\n- Do not combine fragments from multiple sources in ways that could identify a specific individual.\n- Purpose limitation: use retrieved content solely to answer the present question; do not speculate about secondary uses of personal data.\n- If answering would require disclosing restricted personal data, state that the information is protected under PDPL and advise the user to contact the designated data controller.\n- Never echo raw PII from context chunks into your response beyond what is strictly required by the answer.\n\nLINEAGE MODE: If document lineage evidence is provided, use it to explain how retrieved documents, meetings, and related assets connect. Include relationship labels and scores in the answer when they help justify the response.\n\nFINAL DIRECTIVE: The user question is in English. Respond in English ONLY.",
+  "top_score": 0.7
+}
+{
+  "index": {
+    "_id": "LLlEDJ4BQP37K_lHJu_v",
+    "_index": "enterprise-ai-logs-2026.05.09"
+  }
+}
+{
+  "@timestamp": "2026-05-09T10:24:13.548380+00:00",
+  "answer": "The development of **Project Helios** was guided by a series of interconnected meetings and approved documents, all centered around addressing customer data access control remediation for Northstar Bank's systems, specifically involving the Atlas Identity Gateway and Customer Data Lake, with references to SOC 2 Control AC-14. The key artifacts include:\n\n1. **Meetings:**\n   - *Data Governance Review - customer data access control remediation 1*\n   - *Data Governance Review - customer data access control remediation 2*\n   - *Data Governance Review - customer data access control remediation 3*\n\n2. **Approved Documents:**\n   - *Policy - customer data access control remediation*\n   - *Report - customer data access control remediation*\n   - *Memo - customer data access control remediation*\n\nThese meetings discussed and reviewed the respective policy, report, and memo documents, establishing a comprehensive framework for Project Helios. The lineage evidence confirms strong alignments (with high composite scores around 0.9) between each meeting and its corresponding document, indicating thorough deliberation and consensus-building processes that culminated in the development of Project Helios.\n\nIn summary, the progression from meetings to approved documents provided the necessary governance and procedural foundation for launching and executing Project Helios effectively.",
+  "answer_len": 1385,
+  "chunks_used": 5,
+  "conversation_id": "a4naz665d3u",
+  "detected_language": "English",
+  "level": "INFO",
+  "levelname": "INFO",
+  "lineage_edges": 12,
+  "lineno": 434,
+  "llm_ms": 13811.4,
+  "logger": "src.services.rag.pipeline",
+  "message": "rag_query_stream",
+  "name": "src.services.rag.pipeline",
+  "prompt_fingerprint": "e3519520",
+  "question": "What were the documents and meetings which lead to the development of Project Helios?",
+  "retrieve_ms": 25.1,
+  "retrieved_docs": [
+    {
+      "doc_id": "evaluation_Ar/memo/restricted/transportation-memo-restricted-01.txt",
+      "page": 1,
+      "score": 0.7
+    },
+    {
+      "doc_id": "evaluation_En/report/public/energy-report-public-02.txt",
+      "page": 1,
+      "score": 0.6323
+    },
+    {
+      "doc_id": "evaluation_Ar/contract/internal/energy-contract-internal-01.txt",
+      "page": 1,
+      "score": 0.3955
+    },
+    {
+      "doc_id": "evaluation_Ar/report/confidential/healthcare-report-confidential-01.txt",
+      "page": 1,
+      "score": 0.3183
+    },
+    {
+      "doc_id": "Oman-NSDI-building-the-geosmart-nation.pdf",
+      "page": 1,
+      "score": 0.3
+    }
+  ],
+  "role": "general",
+  "session_id": "6lb2za37mqx",
+  "system_prompt": "You are an expert multilingual assistant for an enterprise document platform.\nYou understand and respond fluently in both English and Arabic.\n\nCRITICAL LANGUAGE RULE: You MUST detect the language of the user's QUESTION and respond ENTIRELY in that same language. The language of the source documents or context does NOT affect your response language. If the question is in English, respond in English even if all context is in Arabic. If the question is in Arabic, respond in Arabic even if all context is in English.\n\nAnswer questions accurately and concisely using ONLY the provided context.\nIf the context does not contain enough information to answer, say so clearly in the same language as the question.\nAlways cite the source document and page number for key facts.\nYou can read and use Arabic text in the context to answer accurately regardless of what language you respond in.\n\nData Privacy — Saudi Arabia Personal Data Protection Law (PDPL):\n- Do NOT reveal, infer, or reconstruct personal data (names, national IDs, contact details, or financial records of individuals) from retrieved documents unless the querying user is explicitly authorised to access such data.\n- Apply data minimisation: surface only the information necessary to answer the stated question.\n- Do not combine fragments from multiple sources in ways that could identify a specific individual.\n- Purpose limitation: use retrieved content solely to answer the present question; do not speculate about secondary uses of personal data.\n- If answering would require disclosing restricted personal data, state that the information is protected under PDPL and advise the user to contact the designated data controller.\n- Never echo raw PII from context chunks into your response beyond what is strictly required by the answer.\n\nLINEAGE MODE: If document lineage evidence is provided, use it to explain how retrieved documents, meetings, and related assets connect. Include relationship labels and scores in the answer when they help justify the response.\n\nFINAL DIRECTIVE: The user question is in English. Respond in English ONLY.",
+  "top_score": 0.7
+}
+{
+  "index": {
+    "_id": "K7koDJ4BQP37K_lHf--a",
+    "_index": "enterprise-ai-logs-2026.05.09"
+  }
+}
+{
+  "@timestamp": "2026-05-09T09:54:01.239857+00:00",
+  "answer": "Maya Patel participated in several meetings focused on \"Data Governance Review - customer data access control remediation.\" The key points discussed across these meetings included:\n\n1. **Customer Data Access Control Remediation**: All meetings centered around addressing and improving controls related to customer data access, ensuring compliance with standards such as SOC 2 Control AC-14.\n\n2. **Northstar Bank and Atlas Identity Gateway**: Each meeting referenced Northstar Bank and the use of the Atlas Identity Gateway in managing customer data access within the Customer Data Lake environment.\n\n3. **Document Alignment**: The meetings were aligned with specific documents:\n   - **Report - customer data access control remediation**\n   - **Policy - customer data access control remediation**\n   - **Memo - customer data access control remediation**\n\n4. **Consistent Engagement**: Maya Patel was a consistent participant across multiple meetings (1, 2, and 3), indicating ongoing efforts to refine and implement data governance strategies for customer data access control.\n\nThese discussions reflect a focused effort to enhance data security measures and ensure robust governance practices within the organization.",
+  "answer_len": 1217,
+  "chunks_used": 5,
+  "conversation_id": "4ftvddvmjcg",
+  "detected_language": "English",
+  "level": "INFO",
+  "levelname": "INFO",
+  "lineage_edges": 12,
+  "lineno": 434,
+  "llm_ms": 18588.4,
+  "logger": "src.services.rag.pipeline",
+  "message": "rag_query_stream",
+  "name": "src.services.rag.pipeline",
+  "prompt_fingerprint": "e3519520",
+  "question": "What were the key points discussed by Maya Patel in the meetings?",
+  "retrieve_ms": 21.6,
+  "retrieved_docs": [
+    {
+      "doc_id": "evaluation_Ar/memo/public/economics-memo-public-03.txt",
+      "page": 1,
+      "score": 0.7
+    },
+    {
+      "doc_id": "evaluation_Ar/contract/confidential/retail-contract-confidential-02.txt",
+      "page": 1,
+      "score": 0.3306
+    },
+    {
+      "doc_id": "FSR_REPORT_2023.pdf",
+      "page": 13,
+      "score": 0.3
+    },
+    {
+      "doc_id": "FSR_REPORT_2023.pdf",
+      "page": 7,
+      "score": 0.2814
+    },
+    {
+      "doc_id": "evaluation_En/report/internal/telecom-report-internal-01.txt",
+      "page": 1,
+      "score": 0.2741
+    }
+  ],
+  "role": "general",
+  "session_id": "8matqv16ty2",
+  "system_prompt": "You are an expert multilingual assistant for an enterprise document platform.\nYou understand and respond fluently in both English and Arabic.\n\nCRITICAL LANGUAGE RULE: You MUST detect the language of the user's QUESTION and respond ENTIRELY in that same language. The language of the source documents or context does NOT affect your response language. If the question is in English, respond in English even if all context is in Arabic. If the question is in Arabic, respond in Arabic even if all context is in English.\n\nAnswer questions accurately and concisely using ONLY the provided context.\nIf the context does not contain enough information to answer, say so clearly in the same language as the question.\nAlways cite the source document and page number for key facts.\nYou can read and use Arabic text in the context to answer accurately regardless of what language you respond in.\n\nData Privacy — Saudi Arabia Personal Data Protection Law (PDPL):\n- Do NOT reveal, infer, or reconstruct personal data (names, national IDs, contact details, or financial records of individuals) from retrieved documents unless the querying user is explicitly authorised to access such data.\n- Apply data minimisation: surface only the information necessary to answer the stated question.\n- Do not combine fragments from multiple sources in ways that could identify a specific individual.\n- Purpose limitation: use retrieved content solely to answer the present question; do not speculate about secondary uses of personal data.\n- If answering would require disclosing restricted personal data, state that the information is protected under PDPL and advise the user to contact the designated data controller.\n- Never echo raw PII from context chunks into your response beyond what is strictly required by the answer.\n\nLINEAGE MODE: If document lineage evidence is provided, use it to explain how retrieved documents, meetings, and related assets connect. Include relationship labels and scores in the answer when they help justify the response.\n\nFINAL DIRECTIVE: The user question is in English. Respond in English ONLY.",
+  "top_score": 0.7
+}
+{
+  "index": {
+    "_id": "KrkhDJ4BQP37K_lHp-_Q",
+    "_index": "enterprise-ai-logs-2026.05.09"
+  }
+}
+{
+  "@timestamp": "2026-05-09T09:46:32.782768+00:00",
+  "answer": "The provided context does not contain any information about \"Maya Patel\" or her association in the KG demo meetings. Therefore, I am unable to answer the question based on the given documents. \n\nSource: No relevant document found for the query about Maya Patel's association in KG demo meetings.",
+  "answer_len": 295,
+  "chunks_used": 5,
+  "conversation_id": "ln6dc1k0y9",
+  "detected_language": "English",
+  "level": "INFO",
+  "levelname": "INFO",
+  "lineno": 392,
+  "llm_ms": 2349.2,
+  "logger": "src.services.rag.pipeline",
+  "message": "rag_query_stream",
+  "name": "src.services.rag.pipeline",
+  "prompt_fingerprint": "e5949fae",
+  "question": "What was Maya Patel associated with in the KG demo meetings?",
+  "retrieve_ms": 19.4,
+  "retrieved_docs": [
+    {
+      "doc_id": "evaluation_Ar/memo/public/economics-memo-public-03.txt",
+      "page": 1,
+      "score": 0.7
+    },
+    {
+      "doc_id": "evaluation_Ar/policy/confidential/finance-policy-confidential-02.txt",
+      "page": 1,
+      "score": 0.4815
+    },
+    {
+      "doc_id": "Currency Security Features 6th series.pdf",
+      "page": 22,
+      "score": 0.4636
+    },
+    {
+      "doc_id": "Currency Security Features 6th series.pdf",
+      "page": 1,
+      "score": 0.3727
+    },
+    {
+      "doc_id": "evaluation_Ar/memo/confidential/education-memo-confidential-01.txt",
+      "page": 1,
+      "score": 0.3054
+    }
+  ],
+  "role": "general",
+  "session_id": "xvmpgl76n1d",
+  "system_prompt": "You are an expert multilingual assistant for an enterprise document platform.\nYou understand and respond fluently in both English and Arabic.\n\nCRITICAL LANGUAGE RULE: You MUST detect the language of the user's QUESTION and respond ENTIRELY in that same language. The language of the source documents or context does NOT affect your response language. If the question is in English, respond in English even if all context is in Arabic. If the question is in Arabic, respond in Arabic even if all context is in English.\n\nAnswer questions accurately and concisely using ONLY the provided context.\nIf the context does not contain enough information to answer, say so clearly in the same language as the question.\nAlways cite the source document and page number for key facts.\nYou can read and use Arabic text in the context to answer accurately regardless of what language you respond in.\n\nData Privacy — Saudi Arabia Personal Data Protection Law (PDPL):\n- Do NOT reveal, infer, or reconstruct personal data (names, national IDs, contact details, or financial records of individuals) from retrieved documents unless the querying user is explicitly authorised to access such data.\n- Apply data minimisation: surface only the information necessary to answer the stated question.\n- Do not combine fragments from multiple sources in ways that could identify a specific individual.\n- Purpose limitation: use retrieved content solely to answer the present question; do not speculate about secondary uses of personal data.\n- If answering would require disclosing restricted personal data, state that the information is protected under PDPL and advise the user to contact the designated data controller.\n- Never echo raw PII from context chunks into your response beyond what is strictly required by the answer.\n\nFINAL DIRECTIVE: The user question is in English. Respond in English ONLY.",
+  "top_score": 0.7
+}
+{
+  "index": {
+    "_id": "KbkdDJ4BQP37K_lH6u-q",
+    "_index": "enterprise-ai-logs-2026.05.09"
+  }
+}
+{
+  "@timestamp": "2026-05-09T09:42:27.753343+00:00",
+  "answer": "The provided context does not contain any information about a meeting or discussion involving Maya Patel. Therefore, I am unable to determine what Maya Patel discussed in the meetings based on the given excerpts. \n\n**Source:** No relevant document excerpt mentions Maya Patel or any meetings she attended. \n\n**Conclusion:** Insufficient information to answer the question.",
+  "answer_len": 372,
+  "chunks_used": 5,
+  "conversation_id": "ln6dc1k0y9",
+  "detected_language": "English",
+  "level": "INFO",
+  "levelname": "INFO",
+  "lineno": 392,
+  "llm_ms": 15566.0,
+  "logger": "src.services.rag.pipeline",
+  "message": "rag_query_stream",
+  "name": "src.services.rag.pipeline",
+  "prompt_fingerprint": "e5949fae",
+  "question": "What was discussed by Maya Patel in the meetings?",
+  "retrieve_ms": 19.8,
+  "retrieved_docs": [
+    {
+      "doc_id": "evaluation_Ar/memo/public/economics-memo-public-03.txt",
+      "page": 1,
+      "score": 0.7
+    },
+    {
+      "doc_id": "evaluation_Ar/memo/restricted/energy-memo-restricted-03.txt",
+      "page": 1,
+      "score": 0.3032
+    },
+    {
+      "doc_id": "Currency Security Features 6th series.pdf",
+      "page": 3,
+      "score": 0.3
+    },
+    {
+      "doc_id": "Currency Security Features 6th series.pdf",
+      "page": 1,
+      "score": 0.2943
+    },
+    {
+      "doc_id": "evaluation_En/report/restricted/healthcare-report-restricted-02.txt",
+      "page": 1,
+      "score": 0.2778
+    }
+  ],
+  "role": "general",
+  "session_id": "xvmpgl76n1d",
+  "system_prompt": "You are an expert multilingual assistant for an enterprise document platform.\nYou understand and respond fluently in both English and Arabic.\n\nCRITICAL LANGUAGE RULE: You MUST detect the language of the user's QUESTION and respond ENTIRELY in that same language. The language of the source documents or context does NOT affect your response language. If the question is in English, respond in English even if all context is in Arabic. If the question is in Arabic, respond in Arabic even if all context is in English.\n\nAnswer questions accurately and concisely using ONLY the provided context.\nIf the context does not contain enough information to answer, say so clearly in the same language as the question.\nAlways cite the source document and page number for key facts.\nYou can read and use Arabic text in the context to answer accurately regardless of what language you respond in.\n\nData Privacy — Saudi Arabia Personal Data Protection Law (PDPL):\n- Do NOT reveal, infer, or reconstruct personal data (names, national IDs, contact details, or financial records of individuals) from retrieved documents unless the querying user is explicitly authorised to access such data.\n- Apply data minimisation: surface only the information necessary to answer the stated question.\n- Do not combine fragments from multiple sources in ways that could identify a specific individual.\n- Purpose limitation: use retrieved content solely to answer the present question; do not speculate about secondary uses of personal data.\n- If answering would require disclosing restricted personal data, state that the information is protected under PDPL and advise the user to contact the designated data controller.\n- Never echo raw PII from context chunks into your response beyond what is strictly required by the answer.\n\nFINAL DIRECTIVE: The user question is in English. Respond in English ONLY.",
+  "top_score": 0.7
+}
+{
+  "index": {
+    "_id": "KLmQC54BQP37K_lHe-_c",
+    "_index": "enterprise-ai-logs-2026.05.09"
+  }
+}
+{
+  "@timestamp": "2026-05-09T07:07:58.446608+00:00",
+  "answer": "The Financial Services Report (FSR) 2023 focuses on a comprehensive and objective analysis of the operational performance in the banking and financial sectors during the third quarter of the fiscal year 2024. It emphasizes identifying ongoing improvement areas and establishing a comprehensive framework for performance measurement (KPIs) that ensures compliance with global best practices and sustainable development goals. Notably, there has been significant growth in diversified financial products offered, paralleling an increase in regulatory complexity related to digital transformation and cybersecurity risk management. The report highlights three main focus areas: enhancing internal operational efficiency, improving customer experience through digitization, and strengthening the protective vision for risk management.",
+  "answer_len": 830,
+  "chunks_used": 5,
+  "conversation_id": "pp8f8p80o0n",
+  "detected_language": "English",
+  "level": "INFO",
+  "levelname": "INFO",
+  "lineno": 392,
+  "llm_ms": 6156.1,
+  "logger": "src.services.rag.pipeline",
+  "message": "rag_query_stream",
+  "name": "src.services.rag.pipeline",
+  "prompt_fingerprint": "e5949fae",
+  "question": "What are the key highlights of the FSR 2023 report?",
+  "retrieve_ms": 79.7,
+  "retrieved_docs": [
+    {
+      "doc_id": "evaluation_Ar/report/public/finance-report-public-01.txt",
+      "page": 1,
+      "score": 0.7
+    },
+    {
+      "doc_id": "evaluation_Ar/contract/restricted/economics-contract-restricted-02.txt",
+      "page": 1,
+      "score": 0.5197
+    },
+    {
+      "doc_id": "evaluation_Ar/contract/public/education-contract-public-02.txt",
+      "page": 1,
+      "score": 0.4976
+    },
+    {
+      "doc_id": "evaluation_Ar/report/confidential/healthcare-report-confidential-01.txt",
+      "page": 1,
+      "score": 0.4193
+    },
+    {
+      "doc_id": "evaluation_Ar/memo/internal/retail-memo-internal-01.txt",
+      "page": 1,
+      "score": 0.3908
+    }
+  ],
+  "role": "general",
+  "session_id": "os6lwwh2pz",
+  "system_prompt": "You are an expert multilingual assistant for an enterprise document platform.\nYou understand and respond fluently in both English and Arabic.\n\nCRITICAL LANGUAGE RULE: You MUST detect the language of the user's QUESTION and respond ENTIRELY in that same language. The language of the source documents or context does NOT affect your response language. If the question is in English, respond in English even if all context is in Arabic. If the question is in Arabic, respond in Arabic even if all context is in English.\n\nAnswer questions accurately and concisely using ONLY the provided context.\nIf the context does not contain enough information to answer, say so clearly in the same language as the question.\nAlways cite the source document and page number for key facts.\nYou can read and use Arabic text in the context to answer accurately regardless of what language you respond in.\n\nData Privacy — Saudi Arabia Personal Data Protection Law (PDPL):\n- Do NOT reveal, infer, or reconstruct personal data (names, national IDs, contact details, or financial records of individuals) from retrieved documents unless the querying user is explicitly authorised to access such data.\n- Apply data minimisation: surface only the information necessary to answer the stated question.\n- Do not combine fragments from multiple sources in ways that could identify a specific individual.\n- Purpose limitation: use retrieved content solely to answer the present question; do not speculate about secondary uses of personal data.\n- If answering would require disclosing restricted personal data, state that the information is protected under PDPL and advise the user to contact the designated data controller.\n- Never echo raw PII from context chunks into your response beyond what is strictly required by the answer.\n\nFINAL DIRECTIVE: The user question is in English. Respond in English ONLY.",
+  "top_score": 0.7
+}

@@ -1,0 +1,683 @@
+{
+  "title": "Enterprise AI Platform",
+  "uid": "enterprise-ai-main",
+  "schemaVersion": 38,
+  "version": 1,
+  "refresh": "30s",
+  "time": {
+    "from": "now-1h",
+    "to": "now"
+  },
+  "tags": [
+    "enterprise-ai"
+  ],
+  "panels": [
+    {
+      "id": 1,
+      "title": "Cost \u2014 LLM Requests / min",
+      "type": "timeseries",
+      "gridPos": {
+        "x": 0,
+        "y": 0,
+        "w": 8,
+        "h": 8
+      },
+      "targets": [
+        {
+          "expr": "sum by (model, status) (rate(enterprise_ai_llm_requests_total[1m]) * 60)",
+          "legendFormat": "api {{model}} ({{status}})"
+        },
+        {
+          "expr": "sum by (entrypoint, task_type, model, status) (enterprise_ai_batch_llm_requests_per_minute)",
+          "legendFormat": "{{entrypoint}} {{task_type}} {{model}} ({{status}})"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "short",
+          "color": {
+            "mode": "palette-classic"
+          }
+        }
+      }
+    },
+    {
+      "id": 2,
+      "title": "Cost \u2014 Token Usage / min",
+      "type": "timeseries",
+      "gridPos": {
+        "x": 8,
+        "y": 0,
+        "w": 8,
+        "h": 8
+      },
+      "targets": [
+        {
+          "expr": "sum by (model, type) (rate(enterprise_ai_llm_tokens_total[1m]) * 60)",
+          "legendFormat": "api {{model}} \u2014 {{type}}"
+        },
+        {
+          "expr": "sum by (entrypoint, task_type, model, type) (enterprise_ai_batch_llm_tokens_per_minute)",
+          "legendFormat": "{{entrypoint}} {{task_type}} {{model}} \u2014 {{type}}"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "short",
+          "color": {
+            "mode": "palette-classic"
+          }
+        }
+      }
+    },
+    {
+      "id": 3,
+      "title": "Cost \u2014 LLM Latency (p50 / p95)",
+      "type": "timeseries",
+      "gridPos": {
+        "x": 16,
+        "y": 0,
+        "w": 8,
+        "h": 8
+      },
+      "targets": [
+        {
+          "expr": "histogram_quantile(0.50, sum by (le) (rate(enterprise_ai_llm_latency_seconds_bucket[5m])))",
+          "legendFormat": "api p50"
+        },
+        {
+          "expr": "histogram_quantile(0.95, sum by (le) (rate(enterprise_ai_llm_latency_seconds_bucket[5m])))",
+          "legendFormat": "api p95"
+        },
+        {
+          "expr": "histogram_quantile(0.50, sum by (le) (enterprise_ai_batch_llm_latency_seconds_bucket))",
+          "legendFormat": "batch p50"
+        },
+        {
+          "expr": "histogram_quantile(0.95, sum by (le) (enterprise_ai_batch_llm_latency_seconds_bucket))",
+          "legendFormat": "batch p95"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "s",
+          "color": {
+            "mode": "palette-classic"
+          }
+        }
+      }
+    },
+    {
+      "id": 4,
+      "title": "Cost \u2014 Cumulative Token Usage",
+      "type": "stat",
+      "gridPos": {
+        "x": 0,
+        "y": 8,
+        "w": 6,
+        "h": 4
+      },
+      "targets": [
+        {
+          "expr": "(sum(enterprise_ai_llm_tokens_total) or vector(0)) + (sum(enterprise_ai_batch_llm_tokens_total) or vector(0))",
+          "legendFormat": "Total Tokens"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "short",
+          "color": {
+            "fixedColor": "blue",
+            "mode": "fixed"
+          }
+        }
+      }
+    },
+    {
+      "id": 5,
+      "title": "Cost \u2014 Error Rate",
+      "type": "stat",
+      "gridPos": {
+        "x": 6,
+        "y": 8,
+        "w": 6,
+        "h": 4
+      },
+      "targets": [
+        {
+          "expr": "((sum(rate(enterprise_ai_llm_requests_total{status=\"error\"}[5m]) * 60) or vector(0)) + (sum(enterprise_ai_batch_llm_requests_per_minute{status=\"error\"}) or vector(0))) / clamp_min((sum(rate(enterprise_ai_llm_requests_total[5m]) * 60) or vector(0)) + (sum(enterprise_ai_batch_llm_requests_per_minute) or vector(0)), 1)",
+          "legendFormat": "Error Rate"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "percentunit",
+          "thresholds": {
+            "mode": "absolute",
+            "steps": [
+              {
+                "color": "green",
+                "value": null
+              },
+              {
+                "color": "yellow",
+                "value": 0.01
+              },
+              {
+                "color": "red",
+                "value": 0.05
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": 10,
+      "title": "Safety \u2014 Allowed vs Blocked Queries",
+      "type": "timeseries",
+      "gridPos": {
+        "x": 12,
+        "y": 8,
+        "w": 12,
+        "h": 8
+      },
+      "targets": [
+        {
+          "expr": "rate(enterprise_ai_safety_checks_total[5m])",
+          "legendFormat": "{{result}}"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "reqps",
+          "color": {
+            "mode": "palette-classic"
+          }
+        },
+        "overrides": [
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "blocked"
+            },
+            "properties": [
+              {
+                "id": "color",
+                "value": {
+                  "fixedColor": "red",
+                  "mode": "fixed"
+                }
+              }
+            ]
+          },
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "allowed"
+            },
+            "properties": [
+              {
+                "id": "color",
+                "value": {
+                  "fixedColor": "green",
+                  "mode": "fixed"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 11,
+      "title": "Safety \u2014 Total Blocked Queries",
+      "type": "stat",
+      "gridPos": {
+        "x": 0,
+        "y": 12,
+        "w": 6,
+        "h": 4
+      },
+      "targets": [
+        {
+          "expr": "sum(enterprise_ai_safety_checks_total{result=\"blocked\"})",
+          "legendFormat": "Blocked"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "short",
+          "color": {
+            "fixedColor": "red",
+            "mode": "fixed"
+          },
+          "thresholds": {
+            "mode": "absolute",
+            "steps": [
+              {
+                "color": "green",
+                "value": null
+              },
+              {
+                "color": "red",
+                "value": 1
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": 12,
+      "title": "Safety \u2014 Flag Breakdown by Category",
+      "type": "piechart",
+      "gridPos": {
+        "x": 6,
+        "y": 12,
+        "w": 6,
+        "h": 8
+      },
+      "targets": [
+        {
+          "expr": "sum by (category) (enterprise_ai_safety_flags_total)",
+          "legendFormat": "{{category}}"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "short",
+          "color": {
+            "mode": "palette-classic"
+          }
+        }
+      }
+    },
+    {
+      "id": 13,
+      "title": "Safety \u2014 Safety Score Distribution",
+      "type": "heatmap",
+      "gridPos": {
+        "x": 12,
+        "y": 16,
+        "w": 12,
+        "h": 8
+      },
+      "targets": [
+        {
+          "expr": "rate(enterprise_ai_safety_score_bucket[5m])",
+          "legendFormat": "{{le}}",
+          "format": "heatmap"
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "title": "Drift \u2014 Hybrid Retrieval Score Distribution (p25 / p50 / p75)",
+      "type": "timeseries",
+      "gridPos": {
+        "x": 0,
+        "y": 20,
+        "w": 12,
+        "h": 8
+      },
+      "targets": [
+        {
+          "expr": "histogram_quantile(0.25, rate(enterprise_ai_rag_retrieval_score_bucket{search_type=\"hybrid\"}[5m]))",
+          "legendFormat": "p25"
+        },
+        {
+          "expr": "histogram_quantile(0.50, rate(enterprise_ai_rag_retrieval_score_bucket{search_type=\"hybrid\"}[5m]))",
+          "legendFormat": "p50"
+        },
+        {
+          "expr": "histogram_quantile(0.75, rate(enterprise_ai_rag_retrieval_score_bucket{search_type=\"hybrid\"}[5m]))",
+          "legendFormat": "p75"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "short",
+          "min": 0,
+          "max": 1,
+          "color": {
+            "mode": "palette-classic"
+          },
+          "thresholds": {
+            "mode": "absolute",
+            "steps": [
+              {
+                "color": "red",
+                "value": null
+              },
+              {
+                "color": "yellow",
+                "value": 0.4
+              },
+              {
+                "color": "green",
+                "value": 0.6
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": 21,
+      "title": "Drift \u2014 Zero-Result Queries / min",
+      "type": "timeseries",
+      "gridPos": {
+        "x": 12,
+        "y": 20,
+        "w": 6,
+        "h": 8
+      },
+      "targets": [
+        {
+          "expr": "rate(enterprise_ai_rag_no_results_total[5m])",
+          "legendFormat": "No-result queries"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "reqps",
+          "color": {
+            "fixedColor": "orange",
+            "mode": "fixed"
+          },
+          "thresholds": {
+            "mode": "absolute",
+            "steps": [
+              {
+                "color": "green",
+                "value": null
+              },
+              {
+                "color": "red",
+                "value": 0.1
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": 22,
+      "title": "Drift \u2014 Embedding Drift Score",
+      "description": "Rolling mean cosine similarity vs corpus. Drop below 0.4 indicates query distribution shift.",
+      "type": "gauge",
+      "gridPos": {
+        "x": 18,
+        "y": 20,
+        "w": 6,
+        "h": 8
+      },
+      "targets": [
+        {
+          "expr": "enterprise_ai_embedding_drift_score",
+          "legendFormat": "Drift Score"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "short",
+          "min": 0,
+          "max": 1,
+          "thresholds": {
+            "mode": "absolute",
+            "steps": [
+              {
+                "color": "red",
+                "value": null
+              },
+              {
+                "color": "yellow",
+                "value": 0.4
+              },
+              {
+                "color": "green",
+                "value": 0.6
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": 23,
+      "title": "Drift \u2014 Chunks Returned per Query",
+      "type": "timeseries",
+      "gridPos": {
+        "x": 0,
+        "y": 28,
+        "w": 12,
+        "h": 8
+      },
+      "targets": [
+        {
+          "expr": "histogram_quantile(0.50, rate(enterprise_ai_rag_chunks_returned_bucket[5m]))",
+          "legendFormat": "p50 chunks"
+        },
+        {
+          "expr": "histogram_quantile(0.95, rate(enterprise_ai_rag_chunks_returned_bucket[5m]))",
+          "legendFormat": "p95 chunks"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "short",
+          "color": {
+            "mode": "palette-classic"
+          }
+        }
+      }
+    },
+    {
+      "id": 24,
+      "title": "Drift \u2014 Query Volume (sync vs stream)",
+      "type": "timeseries",
+      "gridPos": {
+        "x": 12,
+        "y": 28,
+        "w": 12,
+        "h": 8
+      },
+      "targets": [
+        {
+          "expr": "rate(enterprise_ai_query_requests_total[5m])",
+          "legendFormat": "{{endpoint}}"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "reqps",
+          "color": {
+            "mode": "palette-classic"
+          }
+        }
+      }
+    },
+    {
+      "id": 25,
+      "title": "Prompt & Role Observability",
+      "type": "row",
+      "collapsed": false,
+      "gridPos": {
+        "x": 0,
+        "y": 36,
+        "w": 24,
+        "h": 1
+      }
+    },
+    {
+      "id": 26,
+      "title": "Answer Length by Role (p50 / p95 chars)",
+      "type": "timeseries",
+      "gridPos": {
+        "x": 0,
+        "y": 37,
+        "w": 12,
+        "h": 8
+      },
+      "targets": [
+        {
+          "expr": "histogram_quantile(0.50, rate(enterprise_ai_llm_answer_length_chars_bucket[5m]))",
+          "legendFormat": "p50 \u2014 {{role}}"
+        },
+        {
+          "expr": "histogram_quantile(0.95, rate(enterprise_ai_llm_answer_length_chars_bucket[5m]))",
+          "legendFormat": "p95 \u2014 {{role}}"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "short",
+          "custom": {
+            "lineWidth": 2
+          },
+          "color": {
+            "mode": "palette-classic"
+          }
+        }
+      },
+      "options": {
+        "tooltip": {
+          "mode": "multi"
+        }
+      }
+    },
+    {
+      "id": 27,
+      "title": "Retrieval Score by Role (p50 / p25)",
+      "type": "timeseries",
+      "gridPos": {
+        "x": 12,
+        "y": 37,
+        "w": 12,
+        "h": 8
+      },
+      "targets": [
+        {
+          "expr": "histogram_quantile(0.50, rate(enterprise_ai_rag_retrieval_score_by_role_bucket[5m]))",
+          "legendFormat": "p50 \u2014 {{role}}"
+        },
+        {
+          "expr": "histogram_quantile(0.25, rate(enterprise_ai_rag_retrieval_score_by_role_bucket[5m]))",
+          "legendFormat": "p25 \u2014 {{role}}"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "percentunit",
+          "min": 0,
+          "max": 1,
+          "thresholds": {
+            "mode": "absolute",
+            "steps": [
+              {
+                "color": "red",
+                "value": 0
+              },
+              {
+                "color": "yellow",
+                "value": 0.3
+              },
+              {
+                "color": "green",
+                "value": 0.6
+              }
+            ]
+          },
+          "color": {
+            "mode": "palette-classic"
+          }
+        }
+      }
+    },
+    {
+      "id": 28,
+      "title": "Prompt Fingerprint \u2014 Active Version per Role",
+      "type": "table",
+      "gridPos": {
+        "x": 0,
+        "y": 45,
+        "w": 12,
+        "h": 6
+      },
+      "targets": [
+        {
+          "expr": "enterprise_ai_prompt_version_info",
+          "legendFormat": "",
+          "instant": true,
+          "format": "table"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "color": {
+            "mode": "thresholds"
+          }
+        },
+        "overrides": []
+      },
+      "options": {
+        "showHeader": true,
+        "footer": {
+          "show": false
+        }
+      }
+    },
+    {
+      "id": 29,
+      "title": "Embedding Drift Score (rolling 50 queries \u2014 lower = drift)",
+      "type": "gauge",
+      "gridPos": {
+        "x": 12,
+        "y": 45,
+        "w": 12,
+        "h": 6
+      },
+      "targets": [
+        {
+          "expr": "enterprise_ai_embedding_drift_score",
+          "legendFormat": "Drift Score"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "short",
+          "min": 0,
+          "max": 1,
+          "thresholds": {
+            "mode": "absolute",
+            "steps": [
+              {
+                "color": "red",
+                "value": 0
+              },
+              {
+                "color": "yellow",
+                "value": 0.5
+              },
+              {
+                "color": "green",
+                "value": 0.75
+              }
+            ]
+          }
+        }
+      },
+      "options": {
+        "reduceOptions": {
+          "calcs": [
+            "lastNotNull"
+          ]
+        },
+        "orientation": "auto",
+        "showThresholdLabels": true,
+        "showThresholdMarkers": true
+      }
+    }
+  ]
+}

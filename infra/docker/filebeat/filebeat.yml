@@ -1,0 +1,37 @@
+filebeat.inputs:
+  - type: container
+    paths:
+      - /var/lib/docker/containers/*/*.log
+    processors:
+      # Parse the JSON log line emitted by our _JsonFormatter
+      - decode_json_fields:
+          fields: ["message"]
+          target: ""
+          overwrite_keys: true
+      # Only forward log records from our API container
+      - drop_event:
+          when:
+            not:
+              or:
+                - equals:
+                    container.name: "enterprise_ai_api"
+                - equals:
+                    container.name: "enterprise_ai_worker"
+
+processors:
+  # Add Docker container metadata (name, image, labels) to every event
+  - add_docker_metadata:
+      host: "unix:///var/run/docker.sock"
+
+output.elasticsearch:
+  hosts: ["http://elasticsearch:9200"]
+  index: "enterprise-ai-logs-%{+yyyy.MM.dd}"
+
+setup.template:
+  name: "enterprise-ai-logs"
+  pattern: "enterprise-ai-logs-*"
+  overwrite: true
+
+setup.ilm.enabled: false
+
+logging.level: warning

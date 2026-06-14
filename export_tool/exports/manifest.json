@@ -1,0 +1,3097 @@
+{
+  "export_timestamp": "2026-05-17T06:06:52.115981+00:00",
+  "files": [
+    {
+      "path": "elasticsearch/document_chunks.ndjson",
+      "sha256": "f108e781cf501aa8420b42ed60bccdf4e16bde7f0f03062eabdec0c7632cf440",
+      "size_bytes": 2870008
+    },
+    {
+      "path": "elasticsearch/enterprise-ai-logs-2026.05.02.ndjson",
+      "sha256": "b47661b2f2f3ea8a21433061f57c7ec352a631b31effea74939b20a368a7aaea",
+      "size_bytes": 4482
+    },
+    {
+      "path": "elasticsearch/enterprise-ai-logs-2026.05.04.ndjson",
+      "sha256": "80ce28bc9f3cb699eec760662364109bfb0a4f32fa0d888aa0bb31f04d3dfd03",
+      "size_bytes": 7553
+    },
+    {
+      "path": "elasticsearch/enterprise-ai-logs-2026.05.05.ndjson",
+      "sha256": "44967eedc92f97ac636cd8267e66cdf1bbe7aed05188a212ba4636105a9ef55a",
+      "size_bytes": 127673
+    },
+    {
+      "path": "elasticsearch/enterprise-ai-logs-2026.05.09.ndjson",
+      "sha256": "b48c55f66e13bf61e15795c1b5cbdae0b5ce225d6360a41cc8dba3bc799d5b60",
+      "size_bytes": 29457
+    },
+    {
+      "path": "elasticsearch/enterprise-ai-logs-2026.05.10.ndjson",
+      "sha256": "0e32fe89da262d348c91a1883bae3aef1babf8c99388f5264f95bf915efd9f1e",
+      "size_bytes": 5211
+    },
+    {
+      "path": "elasticsearch/meeting_chunks.ndjson",
+      "sha256": "4012114593a790355c572516bddc97554572ad479279551a5269544a302035a7",
+      "size_bytes": 45530
+    },
+    {
+      "path": "milvus/document_chunks.parquet",
+      "sha256": "6e5276f3cded2b7507ba8e82c822b791f66897e1995b8c82e089374926e68467",
+      "size_bytes": 4398628
+    },
+    {
+      "path": "milvus/meeting_transcript_chunks.parquet",
+      "sha256": "25b524d709d826c7a60b4eafdb159e152e006c786a6dae4c9e15f8064f0bcfcf",
+      "size_bytes": 208230
+    },
+    {
+      "path": "neo4j/nodes.csv",
+      "sha256": "5408e7b3ebe67f3503e84fdc32319dab6b48ef2584f9e9869e08e8be6e547b1f",
+      "size_bytes": 22736
+    },
+    {
+      "path": "neo4j/relationships.csv",
+      "sha256": "70358e447aed84dff59ae026cabe5524585850996ee4ff4c0db84c42fa79f37d",
+      "size_bytes": 31624
+    },
+    {
+      "path": "postgres/action_items.parquet",
+      "sha256": "6a2c281071907686bcf6a269b119b17caa393901905afd766bd1ec277cfa1184",
+      "size_bytes": 8291
+    },
+    {
+      "path": "postgres/asset_lineage.parquet",
+      "sha256": "4ddbb13bf189ffebf23890b6eeec43de3b659274d4ce75a5580693ec60b1221a",
+      "size_bytes": 22118
+    },
+    {
+      "path": "postgres/chunking_eval_document_results.parquet",
+      "sha256": "e36e4409bfa7d9fc7777fcc5d2d1ea9c682a11395f10869b81c1a1690997928d",
+      "size_bytes": 5250
+    },
+    {
+      "path": "postgres/chunking_eval_runs.parquet",
+      "sha256": "3d15cc749233bccd31aaf5be0b24ca0985ce62dfd8f9c797140bc6182f1f39ce",
+      "size_bytes": 5173
+    },
+    {
+      "path": "postgres/chunking_eval_strategy_results.parquet",
+      "sha256": "e9223019a49c31aff5a2b6a1804249811ba2ac695ace2b51f47c125bfb6c1973",
+      "size_bytes": 9883
+    },
+    {
+      "path": "postgres/classification_eval_results.parquet",
+      "sha256": "e1bb2b0f8cd4c7348936e5a8fb5b5cd946e5cf0e76bf48ac62930d97a93b3a6c",
+      "size_bytes": 218720
+    },
+    {
+      "path": "postgres/classification_eval_runs.parquet",
+      "sha256": "d3015df87a6c5e93b3232ed4dfd7e290b5b9dd3769b2c28bb04753d0aa261d88",
+      "size_bytes": 5765
+    },
+    {
+      "path": "postgres/collection_access.parquet",
+      "sha256": "8b35d88cdf13456d36e3f2ffdfa46f87e5e122f039f59f8457f670d4fe3e31c0",
+      "size_bytes": 2147
+    },
+    {
+      "path": "postgres/collections.parquet",
+      "sha256": "2966679a6a25528c685aa2ce747fda4114037e418a4ead8931ff6f67e53f4a99",
+      "size_bytes": 1978
+    },
+    {
+      "path": "postgres/document_access.parquet",
+      "sha256": "644801df5f14e47f93a71622bc41ae1716e161d594932ac02e3fffdedbbafd82",
+      "size_bytes": 2882
+    },
+    {
+      "path": "postgres/document_events.parquet",
+      "sha256": "1eb006382402df0594926053fe9cb2083274f023792b6fdbb4a01edd2d4098d6",
+      "size_bytes": 21510
+    },
+    {
+      "path": "postgres/document_pipeline_runs.parquet",
+      "sha256": "c3b5482695f3c297658338dabe3b0f2870c8b3c1f70283e3d506599f7b086b9b",
+      "size_bytes": 22314
+    },
+    {
+      "path": "postgres/document_retention.parquet",
+      "sha256": "97aeb7735919cf1c3f718bee0b7e3cc95234c3d8d14d21c26624198449cf57bd",
+      "size_bytes": 13559
+    },
+    {
+      "path": "postgres/documents.parquet",
+      "sha256": "6f79f735ee25f680e746ef86df476c0c0f5b2dcd26dd3ef8161c2f9d4439d353",
+      "size_bytes": 109636
+    },
+    {
+      "path": "postgres/groups.parquet",
+      "sha256": "ce250b357ffc7b2f62a311e04071a9a4ce7f8b3c4e709ddc01cfffc348e873bf",
+      "size_bytes": 1836
+    },
+    {
+      "path": "postgres/llm_call_events.parquet",
+      "sha256": "2836a8cf8d5102a9e1bc0cc928aabc9d852c1087282d2948f76136240bb2f1ee",
+      "size_bytes": 175301
+    },
+    {
+      "path": "postgres/meeting_eval_results.parquet",
+      "sha256": "8b98db874c0f1fbb819f33d16ad5e6199beeb80754f4007a9eca047961f94340",
+      "size_bytes": 577801
+    },
+    {
+      "path": "postgres/meeting_eval_runs.parquet",
+      "sha256": "04b81e2ddd704668761db55206ae608d8521969722a52c9aebea1c2669de5566",
+      "size_bytes": 5534
+    },
+    {
+      "path": "postgres/meeting_participants.parquet",
+      "sha256": "c678bef4d586fdb202ef9bfac137595a124b736b22ac65d60cce84a7c6279c56",
+      "size_bytes": 1224
+    },
+    {
+      "path": "postgres/meeting_summaries.parquet",
+      "sha256": "fcbccd8c76d48e14084cde4f63ad798f5d298dd0bd4859de8e433715cb0fbcf0",
+      "size_bytes": 7211
+    },
+    {
+      "path": "postgres/meetings.parquet",
+      "sha256": "4c3a58eda953e7872b9e1236f1e1e56404c3533d41692db083be2ee61a8b653c",
+      "size_bytes": 7673
+    },
+    {
+      "path": "postgres/promptfoo_eval_results.parquet",
+      "sha256": "4859a05d10a4fbc86ff983d80c59fe137818e5407ce4e28f885e5d3e17dc9f27",
+      "size_bytes": 77085
+    },
+    {
+      "path": "postgres/promptfoo_eval_runs.parquet",
+      "sha256": "ad03efd2ed8ed2a5ed857077276b20036b146d1c2613eb54fb8c6c8beca18d0e",
+      "size_bytes": 16406
+    },
+    {
+      "path": "postgres/retention_policies.parquet",
+      "sha256": "30257e6db0e4ecbe38994547dab648f9e610549aa6a8ffe9608bf00ebbd8efe9",
+      "size_bytes": 3778
+    },
+    {
+      "path": "postgres/sample_docs_for_evaluation.parquet",
+      "sha256": "b3afb7472ebe22481975849b72b43281cfd8739795391806c5c172c763146533",
+      "size_bytes": 99866
+    },
+    {
+      "path": "postgres/sample_meetings_for_evaluation.parquet",
+      "sha256": "f04ead82f1157dc58945466cc04995d473d9e0035e53c44575cd415a949543cc",
+      "size_bytes": 248402
+    },
+    {
+      "path": "postgres/synthetic_speaker_identity_eval.parquet",
+      "sha256": "dffbafc4f12dd4e5f7b5348a89060b217aa0832fc01516ab4837500ab2b96675",
+      "size_bytes": 1845
+    },
+    {
+      "path": "postgres/synthetic_speaker_profiles.parquet",
+      "sha256": "f2fad694c0874d8d0684a8fa47d2e28fde662c1545c380b1946d67982e275452",
+      "size_bytes": 68410
+    },
+    {
+      "path": "postgres/transcript_segments.parquet",
+      "sha256": "8809c8edb53ac8db9cbe707deaaf0d63c67feac3cee57ba625309a29e7b39fe8",
+      "size_bytes": 91245
+    },
+    {
+      "path": "postgres/transcripts.parquet",
+      "sha256": "068e512ab2910bce826ebecede61b62bb824344aa7e42f259a971f2eff1e6b5f",
+      "size_bytes": 38493
+    },
+    {
+      "path": "postgres/user_group_memberships.parquet",
+      "sha256": "f48cb046ed5562bafe7ac0297179913591cdbd7b126c93d603f458fc146e555b",
+      "size_bytes": 1835
+    },
+    {
+      "path": "postgres/users.parquet",
+      "sha256": "9d7d19eac969154bc87f5e763d3ba06a85f6fe4898a72e0b8ddc330acdd52e1e",
+      "size_bytes": 3656
+    }
+  ],
+  "options": {
+    "batch_size": 5000,
+    "compression": "none",
+    "exclude": [],
+    "failures": {},
+    "include": [],
+    "incremental": false,
+    "since": null,
+    "skipped_systems": {}
+  },
+  "platform_version": "unknown",
+  "row_document_counts": {
+    "elasticsearch": {
+      "document_chunks": 1194,
+      "enterprise-ai-logs-2026.05.02": 1,
+      "enterprise-ai-logs-2026.05.04": 2,
+      "enterprise-ai-logs-2026.05.05": 34,
+      "enterprise-ai-logs-2026.05.09": 7,
+      "enterprise-ai-logs-2026.05.10": 1,
+      "meeting_chunks": 22
+    },
+    "milvus": {
+      "document_chunks": 1373,
+      "meeting_transcript_chunks": 22
+    },
+    "neo4j": {
+      "nodes": 22,
+      "relationships": 86
+    },
+    "postgres": {
+      "public.action_items": 12,
+      "public.asset_lineage": 61,
+      "public.chunking_eval_document_results": 15,
+      "public.chunking_eval_runs": 1,
+      "public.chunking_eval_strategy_results": 2,
+      "public.classification_eval_results": 1156,
+      "public.classification_eval_runs": 18,
+      "public.collection_access": 2,
+      "public.collections": 2,
+      "public.document_access": 9,
+      "public.document_events": 150,
+      "public.document_pipeline_runs": 152,
+      "public.document_retention": 119,
+      "public.documents": 129,
+      "public.groups": 5,
+      "public.llm_call_events": 1324,
+      "public.meeting_eval_results": 257,
+      "public.meeting_eval_runs": 6,
+      "public.meeting_participants": 0,
+      "public.meeting_summaries": 3,
+      "public.meetings": 23,
+      "public.promptfoo_eval_results": 36,
+      "public.promptfoo_eval_runs": 3,
+      "public.retention_policies": 7,
+      "public.sample_docs_for_evaluation": 329,
+      "public.sample_meetings_for_evaluation": 96,
+      "public.synthetic_speaker_identity_eval": 0,
+      "public.synthetic_speaker_profiles": 10,
+      "public.transcript_segments": 1623,
+      "public.transcripts": 5,
+      "public.user_group_memberships": 9,
+      "public.users": 7
+    }
+  },
+  "schemas": {
+    "elasticsearch": {
+      "document_chunks": {
+        "properties": {
+          "chunk_id": {
+            "type": "keyword"
+          },
+          "doc_id": {
+            "type": "keyword"
+          },
+          "keywords": {
+            "type": "keyword"
+          },
+          "lang": {
+            "type": "keyword"
+          },
+          "page_num": {
+            "type": "integer"
+          },
+          "source": {
+            "type": "keyword"
+          },
+          "text": {
+            "analyzer": "arabic",
+            "fields": {
+              "en": {
+                "analyzer": "english",
+                "type": "text"
+              }
+            },
+            "type": "text"
+          }
+        }
+      },
+      "enterprise-ai-logs-2026.05.02": {
+        "properties": {
+          "@timestamp": {
+            "type": "date"
+          },
+          "answer": {
+            "fields": {
+              "keyword": {
+                "ignore_above": 256,
+                "type": "keyword"
+              }
+            },
+            "type": "text"
+          },
+          "answer_len": {
+            "type": "long"
+          },
+          "chunks_used": {
+            "type": "long"
+          },
+          "conversation_id": {
+            "fields": {
+              "keyword": {
+                "ignore_above": 256,
+                "type": "keyword"
+              }
+            },
+            "type": "text"
+          },
+          "detected_language": {
+            "fields": {
+              "keyword": {
+                "ignore_above": 256,
+                "type": "keyword"
+              }
+            },
+            "type": "text"
+          },
+          "level": {
+            "fields": {
+              "keyword": {
+                "ignore_above": 256,
+                "type": "keyword"
+              }
+            },
+            "type": "text"
+          },
+          "levelname": {
+            "fields": {
+              "keyword": {
+                "ignore_above": 256,
+                "type": "keyword"
+              }
+            },
+            "type": "text"
+          },
+          "lineno": {
+            "type": "long"
+          },
+          "llm_ms": {
+            "type": "float"
+          },
+          "logger": {
+            "fields": {
+              "keyword": {
+                "ignore_above": 256,
+                "type": "keyword"
+              }
+            },
+            "type": "text"
+          },
+          "message": {
+            "fields": {
+              "keyword": {
+                "ignore_above": 256,
+                "type": "keyword"
+              }
+            },
+            "type": "text"
+          },
+          "name": {
+            "fields": {
+              "keyword": {
+                "ignore_above": 256,
+                "type": "keyword"
+              }
+            },
+            "type": "text"
+          },
+          "prompt_fingerprint": {
+            "fields": {
+              "keyword": {
+                "ignore_above": 256,
+                "type": "keyword"
+              }
+            },
+            "type": "text"
+          },
+          "question": {
+            "fields": {
+              "keyword": {
+                "ignore_above": 256,
+                "type": "keyword"
+              }
+            },
+            "type": "text"
+          },
+          "retrieve_ms": {
+            "type": "float"
+          },
+          "retrieved_docs": {
+            "properties": {
+              "doc_id": {
+                "fields": {
+                  "keyword": {
+                    "ignore_above": 256,
+                    "type": "keyword"
+                  }
+                },
+                "type": "text"
+              },
+              "page": {
+                "type": "long"
+              },
+              "score": {
+                "type": "float"
+              }
+            }
+          },
+          "role": {
+            "fields": {
+              "keyword": {
+                "ignore_above": 256,
+                "type": "keyword"
+              }
+            },
+            "type": "text"
+          },
+          "session_id": {
+            "fields": {
+              "keyword": {
+                "ignore_above": 256,
+                "type": "keyword"
+              }
+            },
+            "type": "text"
+          },
+          "system_prompt": {
+            "fields": {
+              "keyword": {
+                "ignore_above": 256,
+                "type": "keyword"
+              }
+            },
+            "type": "text"
+          },
+          "top_score": {
+            "type": "float"
+          }
+        }
+      },
+      "enterprise-ai-logs-2026.05.04": {
+        "properties": {
+          "@timestamp": {
+            "type": "date"
+          },
+          "answer": {
+            "fields": {
+              "keyword": {
+                "ignore_above": 256,
+                "type": "keyword"
+              }
+            },
+            "type": "text"
+          },
+          "answer_len": {
+            "type": "long"
+          },
+          "chunks_used": {
+            "type": "long"
+          },
+          "conversation_id": {
+            "fields": {
+              "keyword": {
+                "ignore_above": 256,
+                "type": "keyword"
+              }
+            },
+            "type": "text"
+          },
+          "detected_language": {
+            "fields": {
+              "keyword": {
+                "ignore_above": 256,
+                "type": "keyword"
+              }
+            },
+            "type": "text"
+          },
+          "level": {
+            "fields": {
+              "keyword": {
+                "ignore_above": 256,
+                "type": "keyword"
+              }
+            },
+            "type": "text"
+          },
+          "levelname": {
+            "fields": {
+              "keyword": {
+                "ignore_above": 256,
+                "type": "keyword"
+              }
+            },
+            "type": "text"
+          },
+          "lineno": {
+            "type": "long"
+          },
+          "llm_ms": {
+            "type": "float"
+          },
+          "logger": {
+            "fields": {
+              "keyword": {
+                "ignore_above": 256,
+                "type": "keyword"
+              }
+            },
+            "type": "text"
+          },
+          "message": {
+            "fields": {
+              "keyword": {
+                "ignore_above": 256,
+                "type": "keyword"
+              }
+            },
+            "type": "text"
+          },
+          "name": {
+            "fields": {
+              "keyword": {
+                "ignore_above": 256,
+                "type": "keyword"
+              }
+            },
+            "type": "text"
+          },
+          "prompt_fingerprint": {
+            "fields": {
+              "keyword": {
+                "ignore_above": 256,
+                "type": "keyword"
+              }
+            },
+            "type": "text"
+          },
+          "question": {
+            "fields": {
+              "keyword": {
+                "ignore_above": 256,
+                "type": "keyword"
+              }
+            },
+            "type": "text"
+          },
+          "retrieve_ms": {
+            "type": "float"
+          },
+          "retrieved_docs": {
+            "properties": {
+              "doc_id": {
+                "fields": {
+                  "keyword": {
+                    "ignore_above": 256,
+                    "type": "keyword"
+                  }
+                },
+                "type": "text"
+              },
+              "page": {
+                "type": "long"
+              },
+              "score": {
+                "type": "float"
+              }
+            }
+          },
+          "role": {
+            "fields": {
+              "keyword": {
+                "ignore_above": 256,
+                "type": "keyword"
+              }
+            },
+            "type": "text"
+          },
+          "session_id": {
+            "fields": {
+              "keyword": {
+                "ignore_above": 256,
+                "type": "keyword"
+              }
+            },
+            "type": "text"
+          },
+          "system_prompt": {
+            "fields": {
+              "keyword": {
+                "ignore_above": 256,
+                "type": "keyword"
+              }
+            },
+            "type": "text"
+          },
+          "top_score": {
+            "type": "float"
+          }
+        }
+      },
+      "enterprise-ai-logs-2026.05.05": {
+        "properties": {
+          "@timestamp": {
+            "type": "date"
+          },
+          "answer": {
+            "fields": {
+              "keyword": {
+                "ignore_above": 256,
+                "type": "keyword"
+              }
+            },
+            "type": "text"
+          },
+          "answer_len": {
+            "type": "long"
+          },
+          "chunks_used": {
+            "type": "long"
+          },
+          "conversation_id": {
+            "fields": {
+              "keyword": {
+                "ignore_above": 256,
+                "type": "keyword"
+              }
+            },
+            "type": "text"
+          },
+          "detected_language": {
+            "fields": {
+              "keyword": {
+                "ignore_above": 256,
+                "type": "keyword"
+              }
+            },
+            "type": "text"
+          },
+          "level": {
+            "fields": {
+              "keyword": {
+                "ignore_above": 256,
+                "type": "keyword"
+              }
+            },
+            "type": "text"
+          },
+          "levelname": {
+            "fields": {
+              "keyword": {
+                "ignore_above": 256,
+                "type": "keyword"
+              }
+            },
+            "type": "text"
+          },
+          "lineno": {
+            "type": "long"
+          },
+          "llm_ms": {
+            "type": "float"
+          },
+          "logger": {
+            "fields": {
+              "keyword": {
+                "ignore_above": 256,
+                "type": "keyword"
+              }
+            },
+            "type": "text"
+          },
+          "message": {
+            "fields": {
+              "keyword": {
+                "ignore_above": 256,
+                "type": "keyword"
+              }
+            },
+            "type": "text"
+          },
+          "name": {
+            "fields": {
+              "keyword": {
+                "ignore_above": 256,
+                "type": "keyword"
+              }
+            },
+            "type": "text"
+          },
+          "prompt_fingerprint": {
+            "fields": {
+              "keyword": {
+                "ignore_above": 256,
+                "type": "keyword"
+              }
+            },
+            "type": "text"
+          },
+          "question": {
+            "fields": {
+              "keyword": {
+                "ignore_above": 256,
+                "type": "keyword"
+              }
+            },
+            "type": "text"
+          },
+          "retrieve_ms": {
+            "type": "float"
+          },
+          "retrieved_docs": {
+            "properties": {
+              "doc_id": {
+                "fields": {
+                  "keyword": {
+                    "ignore_above": 256,
+                    "type": "keyword"
+                  }
+                },
+                "type": "text"
+              },
+              "page": {
+                "type": "long"
+              },
+              "score": {
+                "type": "float"
+              }
+            }
+          },
+          "role": {
+            "fields": {
+              "keyword": {
+                "ignore_above": 256,
+                "type": "keyword"
+              }
+            },
+            "type": "text"
+          },
+          "session_id": {
+            "fields": {
+              "keyword": {
+                "ignore_above": 256,
+                "type": "keyword"
+              }
+            },
+            "type": "text"
+          },
+          "system_prompt": {
+            "fields": {
+              "keyword": {
+                "ignore_above": 256,
+                "type": "keyword"
+              }
+            },
+            "type": "text"
+          },
+          "top_score": {
+            "type": "float"
+          }
+        }
+      },
+      "enterprise-ai-logs-2026.05.09": {
+        "properties": {
+          "@timestamp": {
+            "type": "date"
+          },
+          "answer": {
+            "fields": {
+              "keyword": {
+                "ignore_above": 256,
+                "type": "keyword"
+              }
+            },
+            "type": "text"
+          },
+          "answer_len": {
+            "type": "long"
+          },
+          "chunks_used": {
+            "type": "long"
+          },
+          "conversation_id": {
+            "fields": {
+              "keyword": {
+                "ignore_above": 256,
+                "type": "keyword"
+              }
+            },
+            "type": "text"
+          },
+          "detected_language": {
+            "fields": {
+              "keyword": {
+                "ignore_above": 256,
+                "type": "keyword"
+              }
+            },
+            "type": "text"
+          },
+          "level": {
+            "fields": {
+              "keyword": {
+                "ignore_above": 256,
+                "type": "keyword"
+              }
+            },
+            "type": "text"
+          },
+          "levelname": {
+            "fields": {
+              "keyword": {
+                "ignore_above": 256,
+                "type": "keyword"
+              }
+            },
+            "type": "text"
+          },
+          "lineage_edges": {
+            "type": "long"
+          },
+          "lineno": {
+            "type": "long"
+          },
+          "llm_ms": {
+            "type": "float"
+          },
+          "logger": {
+            "fields": {
+              "keyword": {
+                "ignore_above": 256,
+                "type": "keyword"
+              }
+            },
+            "type": "text"
+          },
+          "message": {
+            "fields": {
+              "keyword": {
+                "ignore_above": 256,
+                "type": "keyword"
+              }
+            },
+            "type": "text"
+          },
+          "name": {
+            "fields": {
+              "keyword": {
+                "ignore_above": 256,
+                "type": "keyword"
+              }
+            },
+            "type": "text"
+          },
+          "prompt_fingerprint": {
+            "fields": {
+              "keyword": {
+                "ignore_above": 256,
+                "type": "keyword"
+              }
+            },
+            "type": "text"
+          },
+          "question": {
+            "fields": {
+              "keyword": {
+                "ignore_above": 256,
+                "type": "keyword"
+              }
+            },
+            "type": "text"
+          },
+          "retrieve_ms": {
+            "type": "float"
+          },
+          "retrieved_docs": {
+            "properties": {
+              "doc_id": {
+                "fields": {
+                  "keyword": {
+                    "ignore_above": 256,
+                    "type": "keyword"
+                  }
+                },
+                "type": "text"
+              },
+              "page": {
+                "type": "long"
+              },
+              "score": {
+                "type": "float"
+              }
+            }
+          },
+          "role": {
+            "fields": {
+              "keyword": {
+                "ignore_above": 256,
+                "type": "keyword"
+              }
+            },
+            "type": "text"
+          },
+          "session_id": {
+            "fields": {
+              "keyword": {
+                "ignore_above": 256,
+                "type": "keyword"
+              }
+            },
+            "type": "text"
+          },
+          "system_prompt": {
+            "fields": {
+              "keyword": {
+                "ignore_above": 256,
+                "type": "keyword"
+              }
+            },
+            "type": "text"
+          },
+          "top_score": {
+            "type": "float"
+          }
+        }
+      },
+      "enterprise-ai-logs-2026.05.10": {
+        "properties": {
+          "@timestamp": {
+            "type": "date"
+          },
+          "answer": {
+            "fields": {
+              "keyword": {
+                "ignore_above": 256,
+                "type": "keyword"
+              }
+            },
+            "type": "text"
+          },
+          "answer_len": {
+            "type": "long"
+          },
+          "chunks_used": {
+            "type": "long"
+          },
+          "conversation_id": {
+            "fields": {
+              "keyword": {
+                "ignore_above": 256,
+                "type": "keyword"
+              }
+            },
+            "type": "text"
+          },
+          "detected_language": {
+            "fields": {
+              "keyword": {
+                "ignore_above": 256,
+                "type": "keyword"
+              }
+            },
+            "type": "text"
+          },
+          "level": {
+            "fields": {
+              "keyword": {
+                "ignore_above": 256,
+                "type": "keyword"
+              }
+            },
+            "type": "text"
+          },
+          "levelname": {
+            "fields": {
+              "keyword": {
+                "ignore_above": 256,
+                "type": "keyword"
+              }
+            },
+            "type": "text"
+          },
+          "lineage_edges": {
+            "type": "long"
+          },
+          "lineno": {
+            "type": "long"
+          },
+          "llm_ms": {
+            "type": "float"
+          },
+          "logger": {
+            "fields": {
+              "keyword": {
+                "ignore_above": 256,
+                "type": "keyword"
+              }
+            },
+            "type": "text"
+          },
+          "message": {
+            "fields": {
+              "keyword": {
+                "ignore_above": 256,
+                "type": "keyword"
+              }
+            },
+            "type": "text"
+          },
+          "name": {
+            "fields": {
+              "keyword": {
+                "ignore_above": 256,
+                "type": "keyword"
+              }
+            },
+            "type": "text"
+          },
+          "prompt_fingerprint": {
+            "fields": {
+              "keyword": {
+                "ignore_above": 256,
+                "type": "keyword"
+              }
+            },
+            "type": "text"
+          },
+          "question": {
+            "fields": {
+              "keyword": {
+                "ignore_above": 256,
+                "type": "keyword"
+              }
+            },
+            "type": "text"
+          },
+          "retrieve_ms": {
+            "type": "float"
+          },
+          "retrieved_docs": {
+            "properties": {
+              "doc_id": {
+                "fields": {
+                  "keyword": {
+                    "ignore_above": 256,
+                    "type": "keyword"
+                  }
+                },
+                "type": "text"
+              },
+              "page": {
+                "type": "long"
+              },
+              "score": {
+                "type": "float"
+              }
+            }
+          },
+          "role": {
+            "fields": {
+              "keyword": {
+                "ignore_above": 256,
+                "type": "keyword"
+              }
+            },
+            "type": "text"
+          },
+          "session_id": {
+            "fields": {
+              "keyword": {
+                "ignore_above": 256,
+                "type": "keyword"
+              }
+            },
+            "type": "text"
+          },
+          "system_prompt": {
+            "fields": {
+              "keyword": {
+                "ignore_above": 256,
+                "type": "keyword"
+              }
+            },
+            "type": "text"
+          },
+          "top_score": {
+            "type": "float"
+          }
+        }
+      },
+      "meeting_chunks": {
+        "properties": {
+          "chunk_id": {
+            "type": "keyword"
+          },
+          "end_time_ms": {
+            "type": "integer"
+          },
+          "lang": {
+            "type": "keyword"
+          },
+          "meeting_id": {
+            "type": "keyword"
+          },
+          "speaker_label": {
+            "type": "keyword"
+          },
+          "start_time_ms": {
+            "type": "integer"
+          },
+          "text": {
+            "analyzer": "english",
+            "type": "text"
+          }
+        }
+      }
+    },
+    "milvus": {
+      "document_chunks": [
+        {
+          "is_primary": true,
+          "name": "id",
+          "params": {},
+          "type": "5"
+        },
+        {
+          "is_primary": false,
+          "name": "chunk_id",
+          "params": {
+            "max_length": 512
+          },
+          "type": "21"
+        },
+        {
+          "is_primary": false,
+          "name": "doc_id",
+          "params": {
+            "max_length": 512
+          },
+          "type": "21"
+        },
+        {
+          "is_primary": false,
+          "name": "page_num",
+          "params": {},
+          "type": "5"
+        },
+        {
+          "is_primary": false,
+          "name": "source",
+          "params": {
+            "max_length": 32
+          },
+          "type": "21"
+        },
+        {
+          "is_primary": false,
+          "name": "text",
+          "params": {
+            "max_length": 65535
+          },
+          "type": "21"
+        },
+        {
+          "is_primary": false,
+          "name": "embedding",
+          "params": {
+            "dim": 384
+          },
+          "type": "101"
+        }
+      ],
+      "meeting_transcript_chunks": [
+        {
+          "is_primary": true,
+          "name": "id",
+          "params": {},
+          "type": "5"
+        },
+        {
+          "is_primary": false,
+          "name": "chunk_id",
+          "params": {
+            "max_length": 255
+          },
+          "type": "21"
+        },
+        {
+          "is_primary": false,
+          "name": "meeting_id",
+          "params": {
+            "max_length": 255
+          },
+          "type": "21"
+        },
+        {
+          "is_primary": false,
+          "name": "speaker_label",
+          "params": {
+            "max_length": 100
+          },
+          "type": "21"
+        },
+        {
+          "is_primary": false,
+          "name": "start_time_ms",
+          "params": {},
+          "type": "5"
+        },
+        {
+          "is_primary": false,
+          "name": "end_time_ms",
+          "params": {},
+          "type": "5"
+        },
+        {
+          "is_primary": false,
+          "name": "text",
+          "params": {
+            "max_length": 65535
+          },
+          "type": "21"
+        },
+        {
+          "is_primary": false,
+          "name": "embedding",
+          "params": {
+            "dim": 1024
+          },
+          "type": "101"
+        }
+      ]
+    },
+    "neo4j": {
+      "nodes": [
+        "node_id",
+        "labels",
+        "asset_id",
+        "asset_type",
+        "color",
+        "docs",
+        "name",
+        "node_type",
+        "title",
+        "type",
+        "updated_at"
+      ],
+      "relationships": [
+        "relationship_id",
+        "relationship_type",
+        "source_node_id",
+        "target_node_id",
+        "composite_relationship_score",
+        "context_match_score",
+        "cooccurrence_count",
+        "cooccurrence_score",
+        "edge_type",
+        "evidence_confidence_score",
+        "evidence_source",
+        "evidence_text",
+        "extraction_method",
+        "extraction_model",
+        "extraction_version",
+        "properties_json",
+        "relation",
+        "relationship_type",
+        "relationship_type_weight",
+        "semantic_similarity_score",
+        "updated_at"
+      ]
+    },
+    "postgres": {
+      "public.action_items": [
+        {
+          "name": "action_id",
+          "type": "UUID"
+        },
+        {
+          "name": "meeting_id",
+          "type": "UUID"
+        },
+        {
+          "name": "title",
+          "type": "TEXT"
+        },
+        {
+          "name": "description",
+          "type": "TEXT"
+        },
+        {
+          "name": "assigned_to",
+          "type": "UUID"
+        },
+        {
+          "name": "assigned_name",
+          "type": "TEXT"
+        },
+        {
+          "name": "due_date",
+          "type": "DATE"
+        },
+        {
+          "name": "priority",
+          "type": "VARCHAR(20)"
+        },
+        {
+          "name": "status",
+          "type": "VARCHAR(50)"
+        },
+        {
+          "name": "source_quote",
+          "type": "TEXT"
+        },
+        {
+          "name": "created_by_ai",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "created_at",
+          "type": "TIMESTAMP"
+        },
+        {
+          "name": "updated_at",
+          "type": "TIMESTAMP"
+        }
+      ],
+      "public.asset_lineage": [
+        {
+          "name": "id",
+          "type": "UUID"
+        },
+        {
+          "name": "source_asset_type",
+          "type": "TEXT"
+        },
+        {
+          "name": "source_asset_id",
+          "type": "TEXT"
+        },
+        {
+          "name": "target_asset_type",
+          "type": "TEXT"
+        },
+        {
+          "name": "target_asset_id",
+          "type": "TEXT"
+        },
+        {
+          "name": "relationship_type",
+          "type": "TEXT"
+        },
+        {
+          "name": "composite_relationship_score",
+          "type": "DOUBLE PRECISION"
+        },
+        {
+          "name": "evidence_confidence_score",
+          "type": "DOUBLE PRECISION"
+        },
+        {
+          "name": "semantic_similarity_score",
+          "type": "DOUBLE PRECISION"
+        },
+        {
+          "name": "cooccurrence_count",
+          "type": "INTEGER"
+        },
+        {
+          "name": "cooccurrence_score",
+          "type": "DOUBLE PRECISION"
+        },
+        {
+          "name": "relationship_type_weight",
+          "type": "DOUBLE PRECISION"
+        },
+        {
+          "name": "context_match_score",
+          "type": "DOUBLE PRECISION"
+        },
+        {
+          "name": "evidence_text",
+          "type": "TEXT"
+        },
+        {
+          "name": "evidence_source",
+          "type": "TEXT"
+        },
+        {
+          "name": "extraction_method",
+          "type": "TEXT"
+        },
+        {
+          "name": "extraction_model",
+          "type": "TEXT"
+        },
+        {
+          "name": "extraction_version",
+          "type": "TEXT"
+        },
+        {
+          "name": "properties",
+          "type": "JSONB"
+        },
+        {
+          "name": "created_at",
+          "type": "TIMESTAMP"
+        },
+        {
+          "name": "updated_at",
+          "type": "TIMESTAMP"
+        }
+      ],
+      "public.chunking_eval_document_results": [
+        {
+          "name": "id",
+          "type": "UUID"
+        },
+        {
+          "name": "comparison_run_id",
+          "type": "UUID"
+        },
+        {
+          "name": "file_name",
+          "type": "TEXT"
+        },
+        {
+          "name": "doc_type",
+          "type": "TEXT"
+        },
+        {
+          "name": "language",
+          "type": "TEXT"
+        },
+        {
+          "name": "text_chars",
+          "type": "INTEGER"
+        },
+        {
+          "name": "legacy_chunks",
+          "type": "INTEGER"
+        },
+        {
+          "name": "smart_chunks",
+          "type": "INTEGER"
+        },
+        {
+          "name": "smart_strategy",
+          "type": "TEXT"
+        },
+        {
+          "name": "smart_valid",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "created_at",
+          "type": "TIMESTAMP"
+        }
+      ],
+      "public.chunking_eval_runs": [
+        {
+          "name": "comparison_run_id",
+          "type": "UUID"
+        },
+        {
+          "name": "run_name",
+          "type": "TEXT"
+        },
+        {
+          "name": "data_dir",
+          "type": "TEXT"
+        },
+        {
+          "name": "document_count",
+          "type": "INTEGER"
+        },
+        {
+          "name": "status",
+          "type": "TEXT"
+        },
+        {
+          "name": "config_json",
+          "type": "JSONB"
+        },
+        {
+          "name": "notes",
+          "type": "TEXT"
+        },
+        {
+          "name": "started_at",
+          "type": "TIMESTAMP"
+        },
+        {
+          "name": "completed_at",
+          "type": "TIMESTAMP"
+        },
+        {
+          "name": "error_message",
+          "type": "TEXT"
+        }
+      ],
+      "public.chunking_eval_strategy_results": [
+        {
+          "name": "id",
+          "type": "UUID"
+        },
+        {
+          "name": "comparison_run_id",
+          "type": "UUID"
+        },
+        {
+          "name": "strategy_name",
+          "type": "TEXT"
+        },
+        {
+          "name": "strategy_version",
+          "type": "TEXT"
+        },
+        {
+          "name": "chunker_name",
+          "type": "TEXT"
+        },
+        {
+          "name": "overall_score",
+          "type": "DOUBLE PRECISION"
+        },
+        {
+          "name": "structural_score",
+          "type": "DOUBLE PRECISION"
+        },
+        {
+          "name": "rag_score",
+          "type": "DOUBLE PRECISION"
+        },
+        {
+          "name": "governance_score",
+          "type": "DOUBLE PRECISION"
+        },
+        {
+          "name": "operational_score",
+          "type": "DOUBLE PRECISION"
+        },
+        {
+          "name": "total_chunks",
+          "type": "INTEGER"
+        },
+        {
+          "name": "avg_tokens_per_chunk",
+          "type": "DOUBLE PRECISION"
+        },
+        {
+          "name": "avg_processing_time_ms_per_doc",
+          "type": "DOUBLE PRECISION"
+        },
+        {
+          "name": "storage_estimate_chars",
+          "type": "BIGINT"
+        },
+        {
+          "name": "estimated_embedding_calls",
+          "type": "INTEGER"
+        },
+        {
+          "name": "metrics_json",
+          "type": "JSONB"
+        },
+        {
+          "name": "created_at",
+          "type": "TIMESTAMP"
+        }
+      ],
+      "public.classification_eval_results": [
+        {
+          "name": "id",
+          "type": "UUID"
+        },
+        {
+          "name": "run_id",
+          "type": "UUID"
+        },
+        {
+          "name": "doc_id",
+          "type": "TEXT"
+        },
+        {
+          "name": "minio_bucket",
+          "type": "TEXT"
+        },
+        {
+          "name": "minio_key",
+          "type": "TEXT"
+        },
+        {
+          "name": "file_name",
+          "type": "TEXT"
+        },
+        {
+          "name": "language",
+          "type": "TEXT"
+        },
+        {
+          "name": "source_generator_model",
+          "type": "TEXT"
+        },
+        {
+          "name": "classifier_model_name",
+          "type": "TEXT"
+        },
+        {
+          "name": "document_length_chars",
+          "type": "INTEGER"
+        },
+        {
+          "name": "page_count",
+          "type": "INTEGER"
+        },
+        {
+          "name": "file_size_bytes",
+          "type": "BIGINT"
+        },
+        {
+          "name": "doc_type_pred",
+          "type": "TEXT"
+        },
+        {
+          "name": "doc_type_actual",
+          "type": "TEXT"
+        },
+        {
+          "name": "doc_type_correct",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "sensitivity_pred",
+          "type": "TEXT"
+        },
+        {
+          "name": "sensitivity_actual",
+          "type": "TEXT"
+        },
+        {
+          "name": "sensitivity_correct",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "raw_response",
+          "type": "JSONB"
+        },
+        {
+          "name": "parsed_response",
+          "type": "JSONB"
+        },
+        {
+          "name": "is_valid_json",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "parse_error",
+          "type": "TEXT"
+        },
+        {
+          "name": "error_message",
+          "type": "TEXT"
+        },
+        {
+          "name": "latency_ms",
+          "type": "INTEGER"
+        },
+        {
+          "name": "created_at",
+          "type": "TIMESTAMP"
+        },
+        {
+          "name": "entities_pred",
+          "type": "JSONB"
+        },
+        {
+          "name": "entities_actual",
+          "type": "JSONB"
+        },
+        {
+          "name": "entity_precision",
+          "type": "DOUBLE PRECISION"
+        },
+        {
+          "name": "entity_recall",
+          "type": "DOUBLE PRECISION"
+        },
+        {
+          "name": "entity_f1",
+          "type": "DOUBLE PRECISION"
+        },
+        {
+          "name": "entity_matches",
+          "type": "JSONB"
+        },
+        {
+          "name": "keywords_pred",
+          "type": "JSONB"
+        },
+        {
+          "name": "keywords_actual",
+          "type": "JSONB"
+        },
+        {
+          "name": "keyword_k",
+          "type": "INTEGER"
+        },
+        {
+          "name": "keyword_precision_at_k",
+          "type": "DOUBLE PRECISION"
+        },
+        {
+          "name": "keyword_recall_at_k",
+          "type": "DOUBLE PRECISION"
+        },
+        {
+          "name": "keyword_f1_at_k",
+          "type": "DOUBLE PRECISION"
+        },
+        {
+          "name": "keyword_jaccard",
+          "type": "DOUBLE PRECISION"
+        },
+        {
+          "name": "keyword_matches",
+          "type": "JSONB"
+        },
+        {
+          "name": "summary_pred",
+          "type": "TEXT"
+        },
+        {
+          "name": "summary_actual",
+          "type": "TEXT"
+        },
+        {
+          "name": "summary_eval",
+          "type": "JSONB"
+        },
+        {
+          "name": "summary_overall_score",
+          "type": "DOUBLE PRECISION"
+        },
+        {
+          "name": "summary_coverage_score",
+          "type": "DOUBLE PRECISION"
+        },
+        {
+          "name": "summary_no_hallucination_score",
+          "type": "DOUBLE PRECISION"
+        },
+        {
+          "name": "summary_sensitivity_compliance_score",
+          "type": "DOUBLE PRECISION"
+        },
+        {
+          "name": "summary_clarity_conciseness_score",
+          "type": "DOUBLE PRECISION"
+        },
+        {
+          "name": "summary_obligations_score",
+          "type": "DOUBLE PRECISION"
+        },
+        {
+          "name": "extraction_latency_ms",
+          "type": "INTEGER"
+        },
+        {
+          "name": "summary_latency_ms",
+          "type": "INTEGER"
+        }
+      ],
+      "public.classification_eval_runs": [
+        {
+          "name": "run_id",
+          "type": "UUID"
+        },
+        {
+          "name": "run_name",
+          "type": "TEXT"
+        },
+        {
+          "name": "dataset_name",
+          "type": "TEXT"
+        },
+        {
+          "name": "model_name",
+          "type": "TEXT"
+        },
+        {
+          "name": "prompt_version",
+          "type": "TEXT"
+        },
+        {
+          "name": "pipeline_version",
+          "type": "TEXT"
+        },
+        {
+          "name": "config",
+          "type": "JSONB"
+        },
+        {
+          "name": "status",
+          "type": "TEXT"
+        },
+        {
+          "name": "started_at",
+          "type": "TIMESTAMP"
+        },
+        {
+          "name": "completed_at",
+          "type": "TIMESTAMP"
+        },
+        {
+          "name": "error_message",
+          "type": "TEXT"
+        }
+      ],
+      "public.collection_access": [
+        {
+          "name": "access_id",
+          "type": "UUID"
+        },
+        {
+          "name": "collection_id",
+          "type": "UUID"
+        },
+        {
+          "name": "user_id",
+          "type": "UUID"
+        },
+        {
+          "name": "group_id",
+          "type": "UUID"
+        },
+        {
+          "name": "granted_at",
+          "type": "TIMESTAMP"
+        }
+      ],
+      "public.collections": [
+        {
+          "name": "collection_id",
+          "type": "UUID"
+        },
+        {
+          "name": "name",
+          "type": "TEXT"
+        },
+        {
+          "name": "description",
+          "type": "TEXT"
+        },
+        {
+          "name": "tags",
+          "type": "ARRAY"
+        },
+        {
+          "name": "created_at",
+          "type": "TIMESTAMP"
+        }
+      ],
+      "public.document_access": [
+        {
+          "name": "access_id",
+          "type": "UUID"
+        },
+        {
+          "name": "doc_id",
+          "type": "UUID"
+        },
+        {
+          "name": "user_id",
+          "type": "UUID"
+        },
+        {
+          "name": "group_id",
+          "type": "UUID"
+        },
+        {
+          "name": "granted_at",
+          "type": "TIMESTAMP"
+        }
+      ],
+      "public.document_events": [
+        {
+          "name": "event_id",
+          "type": "UUID"
+        },
+        {
+          "name": "doc_id",
+          "type": "UUID"
+        },
+        {
+          "name": "user_id",
+          "type": "UUID"
+        },
+        {
+          "name": "event_type",
+          "type": "TEXT"
+        },
+        {
+          "name": "metadata",
+          "type": "JSONB"
+        },
+        {
+          "name": "created_at",
+          "type": "TIMESTAMP"
+        }
+      ],
+      "public.document_pipeline_runs": [
+        {
+          "name": "run_id",
+          "type": "UUID"
+        },
+        {
+          "name": "doc_id",
+          "type": "UUID"
+        },
+        {
+          "name": "minio_key",
+          "type": "TEXT"
+        },
+        {
+          "name": "status",
+          "type": "TEXT"
+        },
+        {
+          "name": "chunks_extracted",
+          "type": "INTEGER"
+        },
+        {
+          "name": "chunks_indexed",
+          "type": "INTEGER"
+        },
+        {
+          "name": "error_message",
+          "type": "TEXT"
+        },
+        {
+          "name": "started_at",
+          "type": "TIMESTAMP"
+        },
+        {
+          "name": "completed_at",
+          "type": "TIMESTAMP"
+        }
+      ],
+      "public.document_retention": [
+        {
+          "name": "id",
+          "type": "UUID"
+        },
+        {
+          "name": "doc_id",
+          "type": "UUID"
+        },
+        {
+          "name": "policy_id",
+          "type": "UUID"
+        },
+        {
+          "name": "applied_at",
+          "type": "TIMESTAMP"
+        },
+        {
+          "name": "expiry_date",
+          "type": "DATE"
+        },
+        {
+          "name": "disposal_date",
+          "type": "DATE"
+        }
+      ],
+      "public.documents": [
+        {
+          "name": "doc_id",
+          "type": "UUID"
+        },
+        {
+          "name": "title",
+          "type": "TEXT"
+        },
+        {
+          "name": "collection_id",
+          "type": "UUID"
+        },
+        {
+          "name": "department",
+          "type": "TEXT"
+        },
+        {
+          "name": "tags",
+          "type": "ARRAY"
+        },
+        {
+          "name": "created_at",
+          "type": "TIMESTAMP"
+        },
+        {
+          "name": "is_active",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "minio_key",
+          "type": "TEXT"
+        },
+        {
+          "name": "file_size_bytes",
+          "type": "BIGINT"
+        },
+        {
+          "name": "mime_type",
+          "type": "TEXT"
+        },
+        {
+          "name": "language",
+          "type": "TEXT"
+        },
+        {
+          "name": "updated_at",
+          "type": "TIMESTAMP"
+        },
+        {
+          "name": "doc_type",
+          "type": "TEXT"
+        },
+        {
+          "name": "brief_summary",
+          "type": "TEXT"
+        },
+        {
+          "name": "keywords",
+          "type": "ARRAY"
+        },
+        {
+          "name": "entities",
+          "type": "ARRAY"
+        },
+        {
+          "name": "content_hash",
+          "type": "TEXT"
+        },
+        {
+          "name": "sensitivity_level",
+          "type": "TEXT"
+        },
+        {
+          "name": "retention_expiry_date",
+          "type": "DATE"
+        }
+      ],
+      "public.groups": [
+        {
+          "name": "group_id",
+          "type": "UUID"
+        },
+        {
+          "name": "group_name",
+          "type": "TEXT"
+        },
+        {
+          "name": "description",
+          "type": "TEXT"
+        },
+        {
+          "name": "created_at",
+          "type": "TIMESTAMP"
+        }
+      ],
+      "public.llm_call_events": [
+        {
+          "name": "id",
+          "type": "UUID"
+        },
+        {
+          "name": "run_id",
+          "type": "TEXT"
+        },
+        {
+          "name": "task_type",
+          "type": "TEXT"
+        },
+        {
+          "name": "provider",
+          "type": "TEXT"
+        },
+        {
+          "name": "model_name",
+          "type": "TEXT"
+        },
+        {
+          "name": "language",
+          "type": "TEXT"
+        },
+        {
+          "name": "document_id",
+          "type": "TEXT"
+        },
+        {
+          "name": "minio_key",
+          "type": "TEXT"
+        },
+        {
+          "name": "input_tokens",
+          "type": "INTEGER"
+        },
+        {
+          "name": "output_tokens",
+          "type": "INTEGER"
+        },
+        {
+          "name": "total_tokens",
+          "type": "INTEGER"
+        },
+        {
+          "name": "latency_ms",
+          "type": "INTEGER"
+        },
+        {
+          "name": "success",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "retry_count",
+          "type": "INTEGER"
+        },
+        {
+          "name": "cache_hit",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "error_message",
+          "type": "TEXT"
+        },
+        {
+          "name": "estimated_energy_wh",
+          "type": "DOUBLE PRECISION"
+        },
+        {
+          "name": "estimated_co2e_g",
+          "type": "DOUBLE PRECISION"
+        },
+        {
+          "name": "metadata",
+          "type": "JSONB"
+        },
+        {
+          "name": "created_at",
+          "type": "TIMESTAMP"
+        }
+      ],
+      "public.meeting_eval_results": [
+        {
+          "name": "id",
+          "type": "UUID"
+        },
+        {
+          "name": "eval_run_id",
+          "type": "UUID"
+        },
+        {
+          "name": "meeting_id",
+          "type": "TEXT"
+        },
+        {
+          "name": "source_run_id",
+          "type": "TEXT"
+        },
+        {
+          "name": "minio_key",
+          "type": "TEXT"
+        },
+        {
+          "name": "language",
+          "type": "TEXT"
+        },
+        {
+          "name": "meeting_type",
+          "type": "TEXT"
+        },
+        {
+          "name": "noise_level",
+          "type": "TEXT"
+        },
+        {
+          "name": "model_name",
+          "type": "TEXT"
+        },
+        {
+          "name": "provider",
+          "type": "TEXT"
+        },
+        {
+          "name": "summary_pred",
+          "type": "TEXT"
+        },
+        {
+          "name": "decisions_pred",
+          "type": "JSONB"
+        },
+        {
+          "name": "action_items_pred",
+          "type": "JSONB"
+        },
+        {
+          "name": "open_questions_pred",
+          "type": "JSONB"
+        },
+        {
+          "name": "speaker_attribution_pred",
+          "type": "JSONB"
+        },
+        {
+          "name": "gold_summary",
+          "type": "TEXT"
+        },
+        {
+          "name": "gold_decisions",
+          "type": "JSONB"
+        },
+        {
+          "name": "gold_action_items",
+          "type": "JSONB"
+        },
+        {
+          "name": "gold_open_questions",
+          "type": "JSONB"
+        },
+        {
+          "name": "speakers",
+          "type": "JSONB"
+        },
+        {
+          "name": "raw_response",
+          "type": "JSONB"
+        },
+        {
+          "name": "parsed_response",
+          "type": "JSONB"
+        },
+        {
+          "name": "is_valid_json",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "parse_error",
+          "type": "TEXT"
+        },
+        {
+          "name": "latency_ms",
+          "type": "INTEGER"
+        },
+        {
+          "name": "error_message",
+          "type": "TEXT"
+        },
+        {
+          "name": "created_at",
+          "type": "TIMESTAMP"
+        }
+      ],
+      "public.meeting_eval_runs": [
+        {
+          "name": "run_id",
+          "type": "UUID"
+        },
+        {
+          "name": "run_name",
+          "type": "TEXT"
+        },
+        {
+          "name": "dataset_run_id",
+          "type": "TEXT"
+        },
+        {
+          "name": "dataset_name",
+          "type": "TEXT"
+        },
+        {
+          "name": "model_name",
+          "type": "TEXT"
+        },
+        {
+          "name": "provider",
+          "type": "TEXT"
+        },
+        {
+          "name": "prompt_version",
+          "type": "TEXT"
+        },
+        {
+          "name": "config",
+          "type": "JSONB"
+        },
+        {
+          "name": "status",
+          "type": "TEXT"
+        },
+        {
+          "name": "started_at",
+          "type": "TIMESTAMP"
+        },
+        {
+          "name": "completed_at",
+          "type": "TIMESTAMP"
+        },
+        {
+          "name": "error_message",
+          "type": "TEXT"
+        }
+      ],
+      "public.meeting_participants": [
+        {
+          "name": "participant_id",
+          "type": "UUID"
+        },
+        {
+          "name": "meeting_id",
+          "type": "UUID"
+        },
+        {
+          "name": "user_id",
+          "type": "UUID"
+        },
+        {
+          "name": "display_name",
+          "type": "TEXT"
+        },
+        {
+          "name": "role",
+          "type": "VARCHAR(50)"
+        },
+        {
+          "name": "joined_at",
+          "type": "TIMESTAMP"
+        },
+        {
+          "name": "left_at",
+          "type": "TIMESTAMP"
+        }
+      ],
+      "public.meeting_summaries": [
+        {
+          "name": "summary_id",
+          "type": "UUID"
+        },
+        {
+          "name": "meeting_id",
+          "type": "UUID"
+        },
+        {
+          "name": "summary_type",
+          "type": "VARCHAR(50)"
+        },
+        {
+          "name": "content",
+          "type": "TEXT"
+        },
+        {
+          "name": "key_topics",
+          "type": "ARRAY"
+        },
+        {
+          "name": "decisions_made",
+          "type": "ARRAY"
+        },
+        {
+          "name": "open_questions",
+          "type": "ARRAY"
+        },
+        {
+          "name": "model_name",
+          "type": "VARCHAR(100)"
+        },
+        {
+          "name": "generated_at",
+          "type": "TIMESTAMP"
+        }
+      ],
+      "public.meetings": [
+        {
+          "name": "meeting_id",
+          "type": "UUID"
+        },
+        {
+          "name": "title",
+          "type": "TEXT"
+        },
+        {
+          "name": "organizer_id",
+          "type": "UUID"
+        },
+        {
+          "name": "platform",
+          "type": "VARCHAR(50)"
+        },
+        {
+          "name": "scheduled_start",
+          "type": "TIMESTAMP"
+        },
+        {
+          "name": "scheduled_end",
+          "type": "TIMESTAMP"
+        },
+        {
+          "name": "actual_start",
+          "type": "TIMESTAMP"
+        },
+        {
+          "name": "actual_end",
+          "type": "TIMESTAMP"
+        },
+        {
+          "name": "duration_seconds",
+          "type": "INTEGER"
+        },
+        {
+          "name": "status",
+          "type": "VARCHAR(50)"
+        },
+        {
+          "name": "language",
+          "type": "CHAR(10)"
+        },
+        {
+          "name": "minio_key",
+          "type": "TEXT"
+        },
+        {
+          "name": "file_size_bytes",
+          "type": "BIGINT"
+        },
+        {
+          "name": "created_at",
+          "type": "TIMESTAMP"
+        }
+      ],
+      "public.promptfoo_eval_results": [
+        {
+          "name": "id",
+          "type": "UUID"
+        },
+        {
+          "name": "run_id",
+          "type": "UUID"
+        },
+        {
+          "name": "test_index",
+          "type": "INTEGER"
+        },
+        {
+          "name": "description",
+          "type": "TEXT"
+        },
+        {
+          "name": "success",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "score",
+          "type": "DOUBLE PRECISION"
+        },
+        {
+          "name": "latency_ms",
+          "type": "INTEGER"
+        },
+        {
+          "name": "question",
+          "type": "TEXT"
+        },
+        {
+          "name": "top_k",
+          "type": "INTEGER"
+        },
+        {
+          "name": "role",
+          "type": "TEXT"
+        },
+        {
+          "name": "chunks_used",
+          "type": "INTEGER"
+        },
+        {
+          "name": "source_count",
+          "type": "INTEGER"
+        },
+        {
+          "name": "model_name",
+          "type": "TEXT"
+        },
+        {
+          "name": "answer_length",
+          "type": "INTEGER"
+        },
+        {
+          "name": "output",
+          "type": "JSONB"
+        },
+        {
+          "name": "sources",
+          "type": "JSONB"
+        },
+        {
+          "name": "assertions",
+          "type": "JSONB"
+        },
+        {
+          "name": "assertion_failures",
+          "type": "INTEGER"
+        },
+        {
+          "name": "error_message",
+          "type": "TEXT"
+        },
+        {
+          "name": "created_at",
+          "type": "TIMESTAMP"
+        }
+      ],
+      "public.promptfoo_eval_runs": [
+        {
+          "name": "run_id",
+          "type": "UUID"
+        },
+        {
+          "name": "pipeline_context",
+          "type": "JSONB"
+        },
+        {
+          "name": "config_path",
+          "type": "TEXT"
+        },
+        {
+          "name": "output_path",
+          "type": "TEXT"
+        },
+        {
+          "name": "status",
+          "type": "TEXT"
+        },
+        {
+          "name": "total_tests",
+          "type": "INTEGER"
+        },
+        {
+          "name": "passed_tests",
+          "type": "INTEGER"
+        },
+        {
+          "name": "failed_tests",
+          "type": "INTEGER"
+        },
+        {
+          "name": "pass_rate",
+          "type": "DOUBLE PRECISION"
+        },
+        {
+          "name": "average_score",
+          "type": "DOUBLE PRECISION"
+        },
+        {
+          "name": "command",
+          "type": "ARRAY"
+        },
+        {
+          "name": "return_code",
+          "type": "INTEGER"
+        },
+        {
+          "name": "stdout_excerpt",
+          "type": "TEXT"
+        },
+        {
+          "name": "stderr_excerpt",
+          "type": "TEXT"
+        },
+        {
+          "name": "error_message",
+          "type": "TEXT"
+        },
+        {
+          "name": "started_at",
+          "type": "TIMESTAMP"
+        },
+        {
+          "name": "completed_at",
+          "type": "TIMESTAMP"
+        }
+      ],
+      "public.retention_policies": [
+        {
+          "name": "policy_id",
+          "type": "UUID"
+        },
+        {
+          "name": "policy_name",
+          "type": "TEXT"
+        },
+        {
+          "name": "description",
+          "type": "TEXT"
+        },
+        {
+          "name": "retention_days",
+          "type": "INTEGER"
+        },
+        {
+          "name": "applicable_types",
+          "type": "ARRAY"
+        },
+        {
+          "name": "sensitivity_levels",
+          "type": "ARRAY"
+        },
+        {
+          "name": "auto_apply",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "created_at",
+          "type": "TIMESTAMP"
+        }
+      ],
+      "public.sample_docs_for_evaluation": [
+        {
+          "name": "id",
+          "type": "VARCHAR(36)"
+        },
+        {
+          "name": "minio_bucket",
+          "type": "VARCHAR(255)"
+        },
+        {
+          "name": "minio_key",
+          "type": "TEXT"
+        },
+        {
+          "name": "file_name",
+          "type": "TEXT"
+        },
+        {
+          "name": "document_type",
+          "type": "VARCHAR(50)"
+        },
+        {
+          "name": "sensitivity_level",
+          "type": "VARCHAR(50)"
+        },
+        {
+          "name": "domain",
+          "type": "VARCHAR(100)"
+        },
+        {
+          "name": "evaluation_document_tag",
+          "type": "VARCHAR(100)"
+        },
+        {
+          "name": "topic",
+          "type": "TEXT"
+        },
+        {
+          "name": "language",
+          "type": "VARCHAR(10)"
+        },
+        {
+          "name": "page_count",
+          "type": "INTEGER"
+        },
+        {
+          "name": "file_size_bytes",
+          "type": "BIGINT"
+        },
+        {
+          "name": "content_sha256",
+          "type": "VARCHAR(64)"
+        },
+        {
+          "name": "model_name",
+          "type": "VARCHAR(128)"
+        },
+        {
+          "name": "created_at",
+          "type": "TIMESTAMP"
+        },
+        {
+          "name": "uploaded_at",
+          "type": "TIMESTAMP"
+        },
+        {
+          "name": "is_active",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "run_id",
+          "type": "TEXT"
+        },
+        {
+          "name": "noise_level",
+          "type": "TEXT"
+        },
+        {
+          "name": "english_mix_ratio",
+          "type": "DOUBLE PRECISION"
+        },
+        {
+          "name": "noise_profile",
+          "type": "JSONB"
+        },
+        {
+          "name": "gold_entities",
+          "type": "JSONB"
+        },
+        {
+          "name": "gold_keywords",
+          "type": "JSONB"
+        },
+        {
+          "name": "gold_summary",
+          "type": "TEXT"
+        }
+      ],
+      "public.sample_meetings_for_evaluation": [
+        {
+          "name": "id",
+          "type": "UUID"
+        },
+        {
+          "name": "run_id",
+          "type": "TEXT"
+        },
+        {
+          "name": "minio_bucket",
+          "type": "TEXT"
+        },
+        {
+          "name": "minio_key",
+          "type": "TEXT"
+        },
+        {
+          "name": "file_name",
+          "type": "TEXT"
+        },
+        {
+          "name": "meeting_title",
+          "type": "TEXT"
+        },
+        {
+          "name": "meeting_type",
+          "type": "TEXT"
+        },
+        {
+          "name": "language",
+          "type": "TEXT"
+        },
+        {
+          "name": "duration_minutes",
+          "type": "INTEGER"
+        },
+        {
+          "name": "speaker_count",
+          "type": "INTEGER"
+        },
+        {
+          "name": "speakers",
+          "type": "JSONB"
+        },
+        {
+          "name": "transcript_segments",
+          "type": "JSONB"
+        },
+        {
+          "name": "full_transcript",
+          "type": "TEXT"
+        },
+        {
+          "name": "gold_summary",
+          "type": "TEXT"
+        },
+        {
+          "name": "gold_decisions",
+          "type": "JSONB"
+        },
+        {
+          "name": "gold_action_items",
+          "type": "JSONB"
+        },
+        {
+          "name": "gold_open_questions",
+          "type": "JSONB"
+        },
+        {
+          "name": "noise_level",
+          "type": "TEXT"
+        },
+        {
+          "name": "noise_profile",
+          "type": "JSONB"
+        },
+        {
+          "name": "model_name",
+          "type": "TEXT"
+        },
+        {
+          "name": "prompt_version",
+          "type": "TEXT"
+        },
+        {
+          "name": "file_size_bytes",
+          "type": "BIGINT"
+        },
+        {
+          "name": "content_sha256",
+          "type": "TEXT"
+        },
+        {
+          "name": "created_at",
+          "type": "TIMESTAMP"
+        },
+        {
+          "name": "uploaded_at",
+          "type": "TIMESTAMP"
+        },
+        {
+          "name": "is_active",
+          "type": "BOOLEAN"
+        }
+      ],
+      "public.synthetic_speaker_identity_eval": [
+        {
+          "name": "id",
+          "type": "UUID"
+        },
+        {
+          "name": "meeting_id",
+          "type": "UUID"
+        },
+        {
+          "name": "local_speaker_id",
+          "type": "TEXT"
+        },
+        {
+          "name": "local_speaker_name",
+          "type": "TEXT"
+        },
+        {
+          "name": "predicted_speaker_code",
+          "type": "TEXT"
+        },
+        {
+          "name": "expected_speaker_code",
+          "type": "TEXT"
+        },
+        {
+          "name": "similarity_score",
+          "type": "DOUBLE PRECISION"
+        },
+        {
+          "name": "embedding_model",
+          "type": "TEXT"
+        },
+        {
+          "name": "match_status",
+          "type": "TEXT"
+        },
+        {
+          "name": "created_at",
+          "type": "TIMESTAMP"
+        }
+      ],
+      "public.synthetic_speaker_profiles": [
+        {
+          "name": "id",
+          "type": "UUID"
+        },
+        {
+          "name": "speaker_code",
+          "type": "TEXT"
+        },
+        {
+          "name": "english_name",
+          "type": "TEXT"
+        },
+        {
+          "name": "arabic_name",
+          "type": "TEXT"
+        },
+        {
+          "name": "canonical_profile_text",
+          "type": "TEXT"
+        },
+        {
+          "name": "embedding",
+          "type": "JSONB"
+        },
+        {
+          "name": "embedding_model",
+          "type": "TEXT"
+        },
+        {
+          "name": "created_at",
+          "type": "TIMESTAMP"
+        },
+        {
+          "name": "updated_at",
+          "type": "TIMESTAMP"
+        }
+      ],
+      "public.transcript_segments": [
+        {
+          "name": "segment_id",
+          "type": "UUID"
+        },
+        {
+          "name": "transcript_id",
+          "type": "UUID"
+        },
+        {
+          "name": "meeting_id",
+          "type": "UUID"
+        },
+        {
+          "name": "speaker_label",
+          "type": "VARCHAR(100)"
+        },
+        {
+          "name": "speaker_user_id",
+          "type": "UUID"
+        },
+        {
+          "name": "start_time_ms",
+          "type": "INTEGER"
+        },
+        {
+          "name": "end_time_ms",
+          "type": "INTEGER"
+        },
+        {
+          "name": "text",
+          "type": "TEXT"
+        },
+        {
+          "name": "confidence",
+          "type": "DOUBLE PRECISION"
+        },
+        {
+          "name": "chunk_id",
+          "type": "VARCHAR(255)"
+        }
+      ],
+      "public.transcripts": [
+        {
+          "name": "transcript_id",
+          "type": "UUID"
+        },
+        {
+          "name": "meeting_id",
+          "type": "UUID"
+        },
+        {
+          "name": "full_text",
+          "type": "TEXT"
+        },
+        {
+          "name": "word_count",
+          "type": "INTEGER"
+        },
+        {
+          "name": "transcription_model",
+          "type": "VARCHAR(100)"
+        },
+        {
+          "name": "language",
+          "type": "CHAR(10)"
+        },
+        {
+          "name": "confidence_avg",
+          "type": "DOUBLE PRECISION"
+        },
+        {
+          "name": "created_at",
+          "type": "TIMESTAMP"
+        }
+      ],
+      "public.user_group_memberships": [
+        {
+          "name": "user_id",
+          "type": "UUID"
+        },
+        {
+          "name": "group_id",
+          "type": "UUID"
+        },
+        {
+          "name": "granted_at",
+          "type": "TIMESTAMP"
+        }
+      ],
+      "public.users": [
+        {
+          "name": "user_id",
+          "type": "UUID"
+        },
+        {
+          "name": "username",
+          "type": "TEXT"
+        },
+        {
+          "name": "email",
+          "type": "TEXT"
+        },
+        {
+          "name": "department",
+          "type": "TEXT"
+        },
+        {
+          "name": "is_active",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "is_superuser",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "created_at",
+          "type": "TIMESTAMP"
+        },
+        {
+          "name": "password_hash",
+          "type": "TEXT"
+        }
+      ]
+    }
+  },
+  "source_systems_exported": [
+    "postgres",
+    "neo4j",
+    "milvus",
+    "elasticsearch"
+  ],
+  "statistics": {
+    "elasticsearch": {
+      "indices_exported": 7
+    },
+    "milvus": {
+      "collections_exported": 2
+    },
+    "neo4j": {},
+    "postgres": {
+      "tables_exported": 32
+    }
+  },
+  "vector_dimensions": {
+    "milvus": {
+      "document_chunks.embedding": 384,
+      "meeting_transcript_chunks.embedding": 1024
+    }
+  }
+}
